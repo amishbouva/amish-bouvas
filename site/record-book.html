@@ -144,6 +144,16 @@ tbody tr + tr td { border-top: 1px solid var(--line); }
 .r-who .who { color: var(--ink); font-weight: 600; font-size: 15px; }
 .po { font-family: var(--f-label); font-weight: 700; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 1px 6px; border-radius: 4px; background: var(--chip); color: var(--muted); }
 
+.beatdowns { list-style: none; margin: 0; padding: 0 14px; }
+.beatdown { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 3px 10px; align-items: baseline; padding: 12px 0; }
+.beatdown + .beatdown { border-top: 1px solid var(--line); }
+.bd-rank { grid-row: span 2; font: 700 20px/1 var(--f-num); color: var(--muted); }
+.bd-winner { min-width: 0; font-size: 14px; font-weight: 700; line-height: 1.35; }
+.bd-margin { font: 700 22px/1 var(--f-num); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bd-detail { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 3px 9px; font-size: 12px; color: var(--muted); }
+.bd-week { white-space: nowrap; }
+.bd-pending { color: var(--accent); font-weight: 700; }
+
 /* Head-to-head */
 .pick { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: center; }
 .pick select {
@@ -222,6 +232,9 @@ footer { margin-top: 32px; border-top: 1px solid var(--line); padding-block: 16p
     <div class="sec-head"><h2 id="h-records">Records</h2><span class="tag" id="records-tag"></span></div>
     <p class="sub">Single game</p>
     <div class="card recs" id="game-records"></div>
+    <p class="sub">Biggest single-game beatdowns · Since 2013</p>
+    <ol class="card beatdowns" id="beatdown-list" aria-label="Top 10 regular-season victory margins"></ol>
+    <p class="foot">Regular-season matchups only. The 2013–2025 baseline follows the league's original record sheet; 2026 and later update from finalized ESPN results. Pending scores are marked until ESPN makes them official.</p>
     <p class="sub">Season</p>
     <div class="card recs" id="season-records"></div>
     <p class="foot">Single-game records count the regular season and playoffs, not consolation games. Season records are regular-season and finished seasons only.</p>
@@ -257,6 +270,9 @@ __HISTORY__
 <script type="application/json" id="espn-data">
 __ESPN__
 </script>
+<script type="application/json" id="beatdowns-data">
+__BEATDOWNS__
+</script>
 <script type="application/json" id="logo-data">
 __LOGOS__
 </script>
@@ -266,6 +282,7 @@ __LOGOS__
   var NAMES = __NAMES__; // the league's names, from data/league.json
   var H = JSON.parse(document.getElementById("history-data").textContent);
   var E = JSON.parse(document.getElementById("espn-data").textContent);
+  var BEATDOWNS = JSON.parse(document.getElementById("beatdowns-data").textContent);
   var LOGOS = {};
   try { LOGOS = JSON.parse(document.getElementById("logo-data").textContent) || {}; } catch (e) {}
 
@@ -527,6 +544,57 @@ playoffManagers.forEach(function (entry) {
       sr.append(srow("Worst record", worstRec.w + "-" + worstRec.l, worstRec, pct(worstRec.w, worstRec.l, worstRec.t)));
     }
     document.getElementById("records-tag").textContent = sides.length / 2 + " games";
+  })();
+
+  // The league's hand-verified historical top ten, plus every finalized regular-season
+  // matchup from 2026 onward. Scores are read fresh on each site build, so the list
+  // keeps itself ranked as ESPN marks the following weeks final.
+  (function () {
+    var rows = (BEATDOWNS.historical || []).map(function (x) {
+      return Object.assign({}, x, { source: "historical" });
+    });
+    all.forEach(function (season) {
+      if (season.season < 2026 || (season.season === E.season && !season.current)) return;
+      season.games.forEach(function (game) {
+        if (game[6] !== 0 || (game[5] !== "H" && game[5] !== "A")) return;
+        var homeWins = game[5] === "H";
+        var wkey = homeWins ? game[1] : game[3];
+        var lkey = homeWins ? game[3] : game[1];
+        var wp = homeWins ? game[2] : game[4];
+        var lp = homeWins ? game[4] : game[2];
+        if (!Number.isFinite(wp) || !Number.isFinite(lp) || wp <= lp) return;
+        rows.push({
+          year: season.season, week: game[0],
+          winner: teamName[teamOf[wkey]] || nameOf(wkey), winnerManager: nameOf(wkey), winnerKey: wkey, winnerScore: wp,
+          loser: teamName[teamOf[lkey]] || nameOf(lkey), loserManager: nameOf(lkey), loserKey: lkey, loserScore: lp,
+          source: "espn"
+        });
+      });
+    });
+    var p = BEATDOWNS.provisional;
+    if (p && E.season === p.year && E.currentWeek >= p.week && !rows.some(function (x) {
+      return x.year === p.year && x.week === p.week && x.winnerKey === p.winnerKey && x.loserKey === p.loserKey;
+    })) rows.push(Object.assign({}, p, { source: "provisional" }));
+
+    rows.forEach(function (x) { x.margin = Math.round((x.winnerScore - x.loserScore) * 100) / 100; });
+    rows.sort(function (a, b) {
+      return b.margin - a.margin || a.year - b.year || a.week - b.week;
+    });
+    var list = document.getElementById("beatdown-list");
+    rows.slice(0, 10).forEach(function (x, i) {
+      var item = el("li", "beatdown");
+      var name = x.winner + " (" + x.winnerManager + ")";
+      var foe = x.loser + " (" + x.loserManager + ")";
+      item.append(el("span", "bd-rank", String(i + 1)));
+      item.append(el("span", "bd-winner", name));
+      item.append(el("strong", "bd-margin", "+" + pts(x.margin)));
+      var detail = el("div", "bd-detail");
+      detail.append(el("span", null, "beat " + foe + " · " + pts(x.winnerScore) + "–" + pts(x.loserScore)));
+      detail.append(el("span", "bd-week", x.year + " · Week " + x.week));
+      if (x.source === "provisional") detail.append(el("span", "bd-pending", "Pending ESPN final"));
+      item.append(detail);
+      list.append(item);
+    });
   })();
 
   // Head-to-head

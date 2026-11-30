@@ -1,0 +1,116 @@
+{
+  "historical": [
+    {
+      "year": 2019,
+      "week": 12,
+      "winner": "Cow Tippers",
+      "winnerManager": "Doug",
+      "winnerScore": 178.02,
+      "loser": "Wacker's Attackers",
+      "loserManager": "Thatch",
+      "loserScore": 57.34
+    },
+    {
+      "year": 2022,
+      "week": 4,
+      "winner": "Wacker's Attackers",
+      "winnerManager": "Thatch",
+      "winnerScore": 166.04,
+      "loser": "Intercourse Encroach",
+      "loserManager": "Bryan",
+      "loserScore": 59.46
+    },
+    {
+      "year": 2024,
+      "week": 3,
+      "winner": "The Fishsticks",
+      "winnerManager": "Chad",
+      "winnerScore": 204.08,
+      "loser": "Angry Mennonites",
+      "loserManager": "Seth",
+      "loserScore": 111.12
+    },
+    {
+      "year": 2014,
+      "week": 13,
+      "winner": "Wacker's Attackers",
+      "winnerManager": "Thatch",
+      "winnerScore": 181.3,
+      "loser": "The Fishsticks",
+      "loserManager": "Chad",
+      "loserScore": 91.36
+    },
+    {
+      "year": 2016,
+      "week": 3,
+      "winner": "Encroachment",
+      "winnerManager": "Bryan",
+      "winnerScore": 153,
+      "loser": "Wacker's Attackers",
+      "loserManager": "Thatch",
+      "loserScore": 63.28
+    },
+    {
+      "year": 2013,
+      "week": 2,
+      "winner": "Angry Mennonites",
+      "winnerManager": "Seth",
+      "winnerScore": 133.82,
+      "loser": "The Fishsticks",
+      "loserManager": "Chad",
+      "loserScore": 44.68
+    },
+    {
+      "year": 2025,
+      "week": 3,
+      "winner": "Bike Slashers",
+      "winnerManager": "Brandon",
+      "winnerScore": 153.16,
+      "loser": "The Fishsticks",
+      "loserManager": "Chad",
+      "loserScore": 64.9
+    },
+    {
+      "year": 2016,
+      "week": 1,
+      "winner": "The Pig Killers",
+      "winnerManager": "Todd",
+      "winnerScore": 168.12,
+      "loser": "Cow Tippers",
+      "loserManager": "Doug",
+      "loserScore": 83.1
+    },
+    {
+      "year": 2020,
+      "week": 6,
+      "winner": "Bike Slashers",
+      "winnerManager": "Brandon",
+      "winnerScore": 141,
+      "loser": "Burnin Ballers",
+      "loserManager": "Burnie",
+      "loserScore": 56.4
+    },
+    {
+      "year": 2018,
+      "week": 2,
+      "winner": "Angry Mennonites",
+      "winnerManager": "Seth",
+      "winnerScore": 156.38,
+      "loser": "Bike Slashers",
+      "loserManager": "Brandon",
+      "loserScore": 74.04
+    }
+  ],
+  "provisional": {
+    "year": 2026,
+    "week": 12,
+    "winner": "The Fishsticks",
+    "winnerManager": "Chad",
+    "winnerKey": "m5",
+    "winnerScore": 168.74,
+    "loser": "Angry Mennonites",
+    "loserManager": "Seth",
+    "loserKey": "m6",
+    "loserScore": 67.44
+  }
+}

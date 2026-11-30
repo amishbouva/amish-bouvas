@@ -50,6 +50,7 @@ const logos = JSON.parse(read("data/logos.json"));
 const brand = fs.existsSync("data/brand.json") ? JSON.parse(read("data/brand.json")) : { custom: false, iconVersion: "1" };
 // Past seasons for the Record Book, from scripts/fetch-history.mjs. Without it, no Record Book.
 const history = fs.existsSync("data/history.json") ? JSON.parse(read("data/history.json")) : null;
+const beatdowns = JSON.parse(read("data/beatdowns.json"));
 
 if (history) {
   const manual = fs.existsSync("data/manual-champions.json")
@@ -195,7 +196,7 @@ if (fs.existsSync("site/team.html")) {
 // The Record Book: past seasons plus this season so far, on its own page.
 if (history && fs.existsSync("site/record-book.html")) {
   let book = named(read("site/record-book.html"));
-  const bookBlocks = { __HISTORY__: safe(history), __ESPN__: safe(espn), __LOGOS__: safe(logos, true), __ICONV__: brand.iconVersion || "1" };
+  const bookBlocks = { __HISTORY__: safe(history), __ESPN__: safe(espn), __BEATDOWNS__: safe(beatdowns), __LOGOS__: safe(logos, true), __ICONV__: brand.iconVersion || "1" };
   for (const [key, value] of Object.entries(bookBlocks)) {
     if (!book.includes(key)) throw new Error(`record-book.html is missing ${key}`);
     book = book.split(key).join(value);
