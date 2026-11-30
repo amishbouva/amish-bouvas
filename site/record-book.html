@@ -589,7 +589,7 @@ playoffManagers.forEach(function (entry) {
       var foe = x.loser + " (" + x.loserManager + ")";
       item.append(el("span", "bd-rank", String(i + 1)));
       function managerKey(key, manager) {
-        return key || Object.keys(NAME).find(function (k) { return NAME[k] === manager; });
+        return key || Object.keys(NAME).find(function (k) { return NAME[k] === (manager === "Thatch" ? "Thatcher" : manager); });
       }
       var winner = el("span", "bd-winner");
       winner.append(badge(managerKey(x.winnerKey, x.winnerManager)), el("span", null, name));
