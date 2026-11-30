@@ -1,6 +1,51 @@
 {
   "editions": [
     {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "label": "Monday Edition",
+      "week": 12,
+      "publishedAt": "2026-11-30T10:57:45.780Z",
+      "stories": [
+        {
+          "kicker": "Median Watch",
+          "headline": "Bryan’s name is already peeling off the sixth chair",
+          "dek": "Brandon sits below the median at 110.9, but Emeka Egbuka could bump Bryan’s 116.5 out of the top six Monday night.",
+          "body": [
+            "Bryan has 116.5 and nobody left. Brandon has 110.9 and Emeka Egbuka. Bryan’s best move now is to lie across the sixth chair and tell Brandon he’s saving it for somebody.",
+            "Somewhere in Bryan’s imaginary courtroom, the prosecution is pointing out that he’s already ahead of Thatcher and could still lose to a man playing Randy. Bryan objects on the grounds that it sounds stupid when you say it out loud. The judge agrees and asks the clerk to say it again, louder, so Thatcher can hear what a perfectly good 116.5 looks like.",
+            "Brandon gets to spend Monday watching an actual player. Bryan gets to spend it rooting for a game plan in which Tampa Bay uses Egbuka primarily to hold the door open for Bucky Irving. Every time Egbuka lines up wide, Bryan can whisper a little prayer for a screen pass to somebody whose name he has made no effort to learn.",
+            "If Egbuka comes through, the sixth chair should come with a little plaque commemorating Bryan’s time in it. Make the plaque removable. That way Bryan can take it home, put it on his actual chair, and spend Tuesday insisting he owns a piece of league history. It’s a folding chair, Bryan. The only thing you’re entitled to is the pinch mark.",
+            "Egbuka projects for 10.5, enough to put Brandon above the projected median of 119.0. Bryan, if somebody at Auntie Anne’s grabs your order off the counter and walks away with it, at least you get to yell out a number. Tonight the number is 116.5 and everybody heard you the first time."
+          ]
+        },
+        {
+          "kicker": "Monday Night Watch",
+          "headline": "Thatcher asks Chuba Hubbard to haul the whole lumberyard",
+          "dek": "Thatcher trails Bryan 116.5 to 69.8 with only Chuba Hubbard left on Monday night.",
+          "body": [
+            "Thatcher is down 46.7 with Chuba Hubbard projected for 18.1. Thatcher drives a lumber truck for a living, so he ought to recognize the problem when somebody straps an entire deck to a lawn mower.",
+            "Chuba could blow past his projection. He could also show up driving the lumber truck and back it directly through Bryan’s scoreboard. Either way, Thatcher’s contribution to the operation at this point is standing in the driveway in slippers and making that little come-on-back motion with both hands. Chuba has every right to pretend he doesn’t see him.",
+            "Meanwhile, Randy’s defense is projected for 6.1. Thatcher could watch Tampa Bay recover a fumble and demand the league investigate the shape of the football. Of course it bounced toward Randy. Look at it. The thing has two perfectly good ends and apparently both of them are on his payroll. Get that ball a tiny employee badge.",
+            "Here’s a Monday viewing tip for Thatcher. Put a strip of masking tape over the part of the TV that shows the fantasy score. Put another over Randy’s defense. Now you can enjoy the football game in peace, right up until Chuba gets tackled and you realize you’ve been shouting instructions at the only employee who showed up for the night shift.",
+            "Randy is also trailing, 110.9 to 84.2 against Brandon, with the Buccaneers defense still to play. Thatcher usually says Randy gets all the breaks. Tonight he can watch Randy get an entire defense while he hands Chuba a ratchet strap and tells him to avoid the interstate."
+          ]
+        },
+        {
+          "kicker": "High Score Watch",
+          "headline": "Chad brought a whole tackle box to a fish stick fight",
+          "dek": "Chad leads the week at 168.7, but Scott has 152.2 and Bucky Irving still to play Monday night.",
+          "body": [
+            "Chad put up 168.7 against Seth’s 67.4. That’s 101.3 points of overkill. You could take Rhamondre Stevenson’s 44.0 away from Chad and give them to Seth, and Seth would still need to ask for the rest of the receipt.",
+            "Give the imaginary league gift shop a crack at this one. It can sell a commemorative print of the scoreboard with a perforated line down the middle. Chad gets a poster. Seth gets a bookmark. The publisher recommends using it to mark the page where the manual explains what the other roster slots are for.",
+            "Jahmyr Gibbs has already scored 51.7 for Scott. That’s the part of the horror movie where Chad sees the first monster go down and sits back in his seat, only to realize the camera is still pointed at the bushes. The bushes have Bucky Irving in them. They also have a food truck, which raises questions about how closely Chad was paying attention.",
+            "Seth likes to say he cares more about his other leagues. Monday would be a terrific night to check all of them. Open every app. Refresh every matchup. If anybody accidentally lands back on this scoreboard, close it quickly and report a pop-up. Chad and Scott can argue over first while Seth sets his browser to block the entire concept of fantasy football.",
+            "Scott is projected for 174.0 with Bucky Irving left. Imagine being Chad, looking down at the smoking crater where Seth’s lineup used to be, and hearing Scott pull up in the food truck to ask if anybody ordered the week’s high score."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-28",
       "date": "2026-11-28",
       "label": "Saturday Edition",
