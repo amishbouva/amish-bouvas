@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-01T11:43:04.299Z",
+ "fetchedAt": "2026-12-01T14:48:28.313Z",
  "notes": [
   "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
   "The top 6 seeds make the playoffs. The regular season is 14 weeks.",
@@ -2238,7 +2238,7 @@
     "home": "Angry Mennonites",
     "away": "Burnin  Ballers",
     "livePoints": "0-0",
-    "projected": "99.99-76.58",
+    "projected": "117.39-76.58",
     "allTimeHeadToHead": "Seth 12-10 vs Burnie",
     "homeRecord": "8-16",
     "awayRecord": "13-11"
@@ -2256,7 +2256,7 @@
     "home": "Intercourse Encroachment",
     "away": "The Pig  Killers",
     "livePoints": "0-0",
-    "projected": "108.74-104.14",
+    "projected": "114.94-104.14",
     "allTimeHeadToHead": "Bryan 13-5 vs Todd",
     "homeRecord": "15-9",
     "awayRecord": "7-17"

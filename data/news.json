@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "label": "Tuesday Edition",
+      "week": 13,
+      "publishedAt": "2026-12-01T14:48:28.806Z",
+      "stories": [
+        {
+          "kicker": "Week 12 Recap",
+          "headline": "Thatcher’s bench would like to speak to the manager",
+          "dek": "Thatcher lost to Bryan by 0.7 with 26.0 points from the Steelers defense parked on his bench.",
+          "body": [
+            "Thatcher needed 0.7 points to tie Bryan and had 26.0 sitting on the bench in a Steelers uniform. That’s like calling a locksmith while your keys are jingling in your hand. The locksmith should charge you anyway.",
+            "Imagine the Steelers defense at the customer service desk asking to return Thatcher. The clerk asks whether he’s defective. They slide over the scoreboard. The clerk asks whether he came in like that. They slide over the bench. Somewhere in the back a supervisor is studying a photo of Thatcher’s lineup with the same expression you make when somebody sends you a picture of their dishwasher full of firewood. Nobody wants to call it a warranty issue. They would, however, like to know how he got the door shut.",
+            "Bryan won with 116.5, a score that still missed the median. That’s the fantasy equivalent of getting your car out of the mud because the truck behind you got stuck deeper. Bryan, please don’t stand on the hood and wave. The tow truck is here for both of you, and the driver is going to make you sit in the middle so Thatcher can spend the whole ride asking if you thought the Steelers looked good from where you were standing. Tell him the view from slightly farther up the ditch was lovely.",
+            "Thatcher still holds the sixth seed at 12-12, with Doug on the same record in seventh. If Doug passes him, somebody should give the Steelers defense a standing ovation. They’ve been sitting long enough."
+          ]
+        },
+        {
+          "kicker": "Power Rankings",
+          "headline": "Randy takes the express elevator to ninth",
+          "dek": "Randy fell from fourth to ninth in the power rankings after Brandon beat him 131.3 to 80.2.",
+          "body": [
+            "Randy dropped five places in the power rankings so fast the elevator asked him to bend his knees. Bijan Robinson scored 28.3. You can practically hear him asking the rest of the lineup which floor they’re getting on.",
+            "In the imaginary elevator security footage, the doors open on fourth and Randy steps in with a perfectly ordinary fantasy team. By the time they open again, the only person still standing is Bijan, who’s holding everybody else’s little paper cup of coffee. Brandon is out in the lobby with 131.3 points and the relaxed posture of a man who pressed the button ages ago and forgot he’d ordered anything. Randy should hand him the coffee. At least then somebody in that lineup will have completed a delivery before the doors closed.",
+            "Rashee Rice put up 3.9. That’s enough to press the alarm button and tell the operator the elevator appears to be working exactly as designed. You can ask for maintenance, but what are they supposed to do? Install a handrail for the scoreboard? Put a padded mat down where the power rankings end? The poor technician is going to take one look at 80.2, write ‘passenger brought own problem’ on the clipboard and go back upstairs. The next time Bijan gets in, he should hit the button marked ‘door close’ until the rest of them take the hint.",
+            "Randy is eighth in the standings and ninth in the power rankings. Even his rankings are taking turns beating him. Somebody give the man a bye week from being sorted."
+          ]
+        },
+        {
+          "kicker": "Bench Report",
+          "headline": "Roger puts the good pretzels in the display case",
+          "dek": "Roger salvaged a median win with 128.5 points while Jalen Coker scored 29.2 on his bench.",
+          "body": [
+            "Roger left Jalen Coker’s 29.2 on the bench and served up Chase Brown’s 4.0. At the pretzel stand, this is where the customer points through the glass and Roger has to explain that the golden ones are for looking at.",
+            "Burnie put up 144.7, so Roger got to watch the guy next door sell the exact thing people came in for. You can picture Roger turning the little sign around to ‘back in five,’ then standing behind the counter in full view of everybody. A customer asks if Coker is available. Roger points to Chase Brown with the confidence of a man suggesting you buy the laminated picture of a pretzel. The customer asks if it comes with mustard. At this point, Roger, just give him the mustard and stop making eye contact.",
+            "Imagine the imaginary market inspector coming by to check the warmer. He sees Coker behind glass, sees Brown out front and asks which one Roger intended to sell. Roger hands him the median win as proof the business is operating. Fair enough. If the inspector ever comes back, though, somebody should tell Roger to unplug the little rotating rack with the good lineup decisions on it. It’s worse when you can watch the thing come all the way around and see him ignore it again. The best part is he’d probably make you wait in line for that, too.",
+            "Roger cleared the 122.5 median anyway. Put that win in a little paper sleeve and get him out of here before he charges extra for the salt."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30",
       "date": "2026-11-30",
       "label": "Monday Edition",
