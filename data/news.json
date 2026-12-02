@@ -1,6 +1,52 @@
 {
   "editions": [
     {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "label": "Wednesday Edition",
+      "week": 13,
+      "publishedAt": "2026-12-02T12:00:12.639Z",
+      "stories": [
+        {
+          "kicker": "Suspension Watch",
+          "headline": "Todd is two median wins away from having four",
+          "dek": "Todd sits last at 7-17, one win behind Seth and two behind Dwayne with two weeks left.",
+          "body": [
+            "Todd has lost two straight and gone 2-10 against the median. The top six scores get a win every week. Todd approaches that buffet like he’s been invited to refill the ice.",
+            "Todd gets Bryan and Brandon. Sweeping those matchups and clearing both medians would take him to 11 wins, enough to pass Seth or Dwayne if either stalls at 10. Seth has lost four straight and gets Burnie before facing Dwayne, who lost his last game and plays Roger first.",
+            "Dwayne has nine wins already. A win over Roger would give him breathing room before he sees Seth, and a median win would count just as much. Imagine Dwayne sending that update to the group chat. The green bubble is suddenly the one thing Todd would pay extra to have disappear.",
+            "Seth can help himself by beating Burnie and getting into the top six this week. If he leaves it all to the finale, he gets to spend Sunday rooting against Todd while Todd roots against him. These two disagree about practically everything already. The league has finally found a format where each of them can lose an argument to a calculator.",
+            "Todd can also get out with fewer than four wins if the others give him enough help. Imagine drawing up that plan on a whiteboard. At the top it says Control What You Can Control. Beneath it, in Todd’s handwriting, it says Can We Move Bryan’s Team To Another League.",
+            "Seth and Dwayne have to hand somebody a win in Week 14, which is downright inconsiderate to a man trying to avoid a one-year suspension through the power of positive thinking."
+          ]
+        },
+        {
+          "kicker": "Waiver Wire",
+          "headline": "Bryan buys the Eagles defense with the oven money",
+          "dek": "Bryan bid $451 in FAAB for the Eagles defense and dropped the Cowboys defense.",
+          "body": [
+            "Bryan runs Auntie Anne’s franchises. Imagine him explaining this purchase to a cashier. A customer wants to swap one pretzel for another. You take the first pretzel back and ring up $451. If he asks how many pretzels he gets, look him dead in the eye and say one.",
+            "Roger got Jordan Addison for $20 the same morning. Scott got Sam Darnold for $15. Imagine them getting to the register right behind Bryan. Roger has a receiver. Scott has a quarterback. Bryan has the expression of a man who just pressed Yes on a screen that asked whether he wanted to round up to the nearest mortgage payment.",
+            "The football question is whether Philadelphia can do enough in Bryan’s lineup to justify that bill. The waiver screen has only so much room for a player name. It should make an exception here and print Eagles D/ST, Valet Parking Included. At $451, if the defense forces a three-and-out, Bryan should be allowed to keep the football.",
+            "Look at it from the Cowboys defense’s side. You come in expecting a routine Wednesday and find out your old boss paid $451 for the privilege of clearing your locker. Imagine him asking if you’d still be willing to train your replacement. For that price, Bryan, the replacement should train you. Start with the part where the waiver site asks you to confirm the amount.",
+            "Bryan is 15-9 and faces Todd this week. At that price, the Eagles defense had better score, sweep under the warmer and cover somebody’s Saturday shift."
+          ]
+        },
+        {
+          "kicker": "Playoff Shopping",
+          "headline": "Randy and Doug take the playoff race to self-checkout",
+          "dek": "The two 12-12 managers spent a combined $365 in FAAB on four Wednesday claims.",
+          "body": [
+            "Randy spent $143 on Joe Milton III and $112 on Malachi Fields. Doug spent $78 on Cam Ward and $32 on Greg Dulcich. Four players for two men chasing the sixth seed, and the imaginary checkout machine still wants somebody to remove an unexpected loss from the bagging area.",
+            "Doug dropped Geno Smith for Ward after picking up Smith for free on Friday. That’s a five-day test drive that ends with Doug paying $78 to hear a different engine noise.",
+            "Thatcher also has 12 wins and holds sixth. His contribution to Wednesday’s shopping spree was $8 for Will Shipley. Picture him walking past Randy and Doug with one item tucked under his arm. All three are headed for the same exit and there’s room for one cart. Suddenly the man who skipped the cart looks like he planned this.",
+            "Randy dropped Alvin Kamara for Milton and the Panthers defense for Fields. Doug dropped the Commanders defense for Dulcich. Both managers came away with a quarterback and another offensive option. That gives them more lineup choices, which is exactly what you want when the season comes down to two weeks and you’d like to spend both of them reopening the same app.",
+            "Doug faces Scott while Randy gets Chad this week. Then Randy gets Thatcher in the finale. If Randy needs that matchup to pass him, he can save the receipt from Wednesday and wave it at Thatcher through the glass. Thatcher can wave back with the hand he still has free because he only bought Will Shipley."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01",
       "date": "2026-12-01",
       "label": "Tuesday Edition",
