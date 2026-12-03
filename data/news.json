@@ -1,6 +1,52 @@
 {
   "editions": [
     {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "label": "Thursday Edition",
+      "week": 13,
+      "publishedAt": "2026-12-03T12:04:07.823Z",
+      "stories": [
+        {
+          "kicker": "Playoff Positioning",
+          "headline": "Burnie and Brandon share a rental and a playoff problem",
+          "dek": "The brothers sit fourth and fifth at 13-11, one win ahead of three teams trying to get above the playoff line.",
+          "body": [
+            "Burnie and Brandon co-own an Airbnb. At 13-11 apiece, they’re also co-hosting the league’s least relaxing getaway. Check-in is easy. You get the keypad code and immediately discover Thatcher, Doug and Randy are all one win behind you.",
+            "Brandon gets Thatcher this week, so a head-to-head loss would wipe out his lead over him before the median is counted. Burnie is 8-4 head-to-head and 5-7 against the median. The other guest can lose to you and still leave a better review.",
+            "The fifth seed belongs to Brandon, whose lineup has put up 1,393.4 points this season. Burnie has 1,395.9. If you could book either brother’s spot, the listing photos would be identical except Burnie would have a decorative pillow worth 2.5 points. It says Relax. Nobody has.",
+            "Burnie has started Jaxon Smith-Njigba 11 times for 304.5 points. At this point he’s the reason the place has a roof. Imagine him asking Burnie for a late checkout and Burnie explaining that the entire property will be condemned the second he leaves. Brandon has gotten 253.8 from Dak Prescott in 10 starts. Dak can have the good towels. Everybody else gets whatever’s still in the dryer.",
+            "There are two weeks left and a manager can pick up two wins in each. That’s a lot of time to be only one win clear of three guys. Imagine having to hand each of them a tiny bottle of shampoo while you wait to find out who gets your room.",
+            "Imagine the checkout instructions. Strip the beds, take out the trash and please stop letting the sixth-highest score in through the side door."
+          ]
+        },
+        {
+          "kicker": "Trade Desk",
+          "headline": "Roger traded Jaylen Warren and somehow stayed in business",
+          "dek": "Warren has scored 151.4 points in Randy’s starting lineup since Roger swapped him for Jadarian Price.",
+          "body": [
+            "Roger swapped Jaylen Warren for Jadarian Price in September. Warren has since put up 151.4 points in nine starts for Randy. Price has 12.7 in two starts for Roger. If you ever buy a secondhand car from Roger, ask whether he traded the engine separately.",
+            "The trade report credits Price with 12.8 points for Randy before the deal. He’s now produced 12.7 for Roger. If that missing tenth ever turns up between the seats, Roger can roll it into his next offer. Randy, meanwhile, has gotten more starting points from Warren than from Nico Collins. Imagine getting that news on the little slip that asks you to rate the transaction.",
+            "Randy is 12-12, so the points are doing real work. He’s a win behind each of the brothers currently sitting fourth and fifth. If he gets in, Roger might have to look at his own playoff bracket and see a guy he personally helped move in. At least make Randy bring his own folding chair.",
+            "Roger is still third at 15-9. Joe Burrow and CeeDee Lamb have supplied 333.3 and 279.1 points in his starting lineup. Those two are why Roger can open the trade report in public without immediately pretending his phone rang.",
+            "Roger has a better record than Randy, which is exactly the sort of thing you say when somebody asks how the trade went and you’d like to answer a different question. In the imaginary arbitration hearing, Randy brings the two stat lines. Roger brings the standings, sets them directly on top of the stat lines, and asks whether anyone would like to look at the standings again."
+          ]
+        },
+        {
+          "kicker": "Playoff History",
+          "headline": "Chad is making the playoffs check the guest list",
+          "dek": "The league’s leader in past playoff appearances sits ninth at 11-13 with two weeks left.",
+          "body": [
+            "Chad has made the playoffs 13 times, more than any other current manager in the historical records. This year he’s ninth, one win behind sixth. Imagine showing up to a wedding where you’ve been seated at the head table twice and finding your name on a sticker that says Visitor.",
+            "Randy is among the three managers a win ahead, and Chad leads their all-time head-to-head 16-15. Beating Randy this week would erase that one-win gap before the median. Chad has won two titles. It’s rude to make him spell his name for the clipboard.",
+            "Randy has made 12 playoff trips and won five titles. If the bouncer asks him who he knows inside, Randy can point to five framed photos of himself. Chad can point to two and then spend the rest of the evening wondering why they put the coat rack where his chair used to be.",
+            "The problem for Chad is how many people he has to pass. Thatcher, Doug and Randy all have 12 wins, and there are only six spots. Chad can beat Randy and still spend the rest of Sunday keeping tabs on scores he would ordinarily have the good sense to ignore. That’s a long afternoon to spend as the world’s least convincing fan of several other fantasy teams.",
+            "Chad oversees church building projects. Imagine handing him the floor plan for this postseason. There’s room for six, he’s standing ninth in line and nobody has authorized an addition. If he wants a seat, his first order of business is to make Randy get up. Then he can try to explain to Doug and Thatcher that he was saving it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02",
       "date": "2026-12-02",
       "label": "Wednesday Edition",
