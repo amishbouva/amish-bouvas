@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "label": "Saturday Edition",
+      "week": 13,
+      "publishedAt": "2026-12-05T10:42:36.454Z",
+      "stories": [
+        {
+          "kicker": "Game of the Week",
+          "headline": "Doug would like his handicap applied to fantasy football",
+          "dek": "Seventh-place Doug draws his oldest brother Scott, who leads the league and has the week's highest projected score.",
+          "body": [
+            "Doug is 12-12, one spot outside the playoffs, and his assignment this week is to beat his oldest brother. Scott is 17-7 and projected for 143.9. Doug is projected for 116.4. Somewhere on a golf course Doug is already explaining that if you give him a stroke on every hole and let him take the cart home, these two are basically even.",
+            "Doug and Todd went to Bandon Dunes with Bryan this year, and the trip filled up before Scott got a spot. In the imaginary rematch, Scott runs the starter's shack. Doug asks when he tees off. Scott points to the standings and hands him a bucket of range balls. There might be room in the playoffs, Doug, but have you considered calling ahead this time?",
+            "The median gives Doug a second way to win, which is fortunate because his older brother appears to have brought his own scoreboard. The projected cut is 116.5. Doug is a tenth under it. His team is close enough to hear the playoff conversation through the wall and far enough away that if he laughs at a joke, everyone inside will stop talking.",
+            "Scott has 2.5 points so far to Doug's 6.2, so Doug can at least take a screenshot while he has the lead. Print it. Laminate it. Put it on the cart next to the scorecard and insist everybody signs before Scott's remaining starters show up. Zach Charbonnet is still due Monday night for Scott, by which time Doug may be asking whether the league honors the kind of scorecard you can fold so the last hole disappears."
+          ]
+        },
+        {
+          "kicker": "Median Watch",
+          "headline": "Dwayne has installed a tenth of a point of drywall",
+          "dek": "Dwayne projects just above the Week 13 median as Roger brings a six-game winning streak into their matchup.",
+          "body": [
+            "Dwayne hangs drywall for a living. This weekend his fantasy team is trying to hang a whole season on a tenth of a point. The Ramblers project for 116.6 against a projected median of 116.5. If Dwayne put that up in your house, he'd tell you to leave the picture on the floor and try to enjoy the wall from a distance.",
+            "Roger projects for 130.4 and comes in on a six-game winning streak. At 9-15, Dwayne could use a win while he's still ahead of Seth and Todd. He could get it even if Roger beats him, provided he finishes in the top six for the week. In the imaginary inspection report, Roger has a fully finished basement and Dwayne has a load-bearing decimal.",
+            "Jordan Love and Ja'Marr Chase are among Dwayne's remaining starters. What Dwayne needs from them is a score he can live with after his lineup is done, because he has nobody scheduled Monday. Roger still has CeeDee Lamb that night. Dwayne gets to spend Monday like a man who finished a job on Friday and has to watch somebody else walk through the house with a clipboard.",
+            "The real insult is that 116.6 looks perfectly respectable until you see where it sits. Give Dwayne a few more points and he's a guy who spent the weekend watching football. Leave him here and he's a guy staring at his phone hoping the league's other lineups discover what happens when you hang a television with the anchors that came free in the box."
+          ]
+        },
+        {
+          "kicker": "Suspension Watch",
+          "headline": "Seth asks the DJ to play something from his other leagues",
+          "dek": "Seth faces wedding DJ Burnie with a one-win cushion over last place and two of Burnie's receivers still due Monday.",
+          "body": [
+            "Seth likes to remind everybody that he cares more about his other fantasy leagues. Beautiful. This one has him at 8-16 and projects him for 91.2 against Burnie's 114.4. Picture Seth at the DJ booth asking Burnie to put on something from one of those other leagues. Burnie checks the laptop and regretfully informs him that the only file he has is the standings.",
+            "Burnie actually works as a wedding DJ, which is handy because Seth's lineup currently projects for the lowest score on the floor. At this imaginary reception, Burnie invites all the teams above the projected median up for a dance. Seth stays seated and explains that he voted for a different song. Everybody immediately asks to see which button he pressed.",
+            "Seth has Josh Allen left to play, and he can use every point Allen gives him. A single win would give him some breathing room if Todd stumbles, but he's projected to lose both the matchup and the median game. Meanwhile Burnie still has Jaxon Smith-Njigba and Rashid Shaheed scheduled for Monday. Seth's lineup has nobody that night. There is a special kind of silence when you've already handed the DJ your request and he starts taking the speakers down.",
+            "Seth has said he'd never come back if he gets the last-place suspension. He's still a win ahead of Todd, so the league can hold off on commissioning the commemorative slideshow. But if Seth wants to make his exit speech purely hypothetical, Sunday would be an excellent time to give the league he cares about less a lineup worth caring about."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03",
       "date": "2026-12-03",
       "label": "Thursday Edition",
