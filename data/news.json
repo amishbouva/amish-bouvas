@@ -1,6 +1,51 @@
 {
   "editions": [
     {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "label": "Monday Edition",
+      "week": 13,
+      "publishedAt": "2026-12-07T10:57:57.316Z",
+      "stories": [
+        {
+          "kicker": "Median Watch",
+          "headline": "Brandon sends four starters to retrieve one win",
+          "dek": "Brandon sits at 57.7 with four starters left and projects to edge Burnie for the sixth and final median win.",
+          "body": [
+            "Brandon has 57.7 points and four starters going Monday. He has sent Dak Prescott, George Pickens, AJ Barner and the entire Seattle defense to fetch one median win. Imagine watching that crew unload a forklift to pick up a single grape.",
+            "Brandon projects for 108.3, ahead of Burnie at 106.6, Roger at 106.0 and Randy at 105.8. Randy has nobody left, so he gets to watch the forklift reverse toward his toes. Thatcher already has 125.4 against Brandon. Even if the grape makes it home, Thatcher is projected to keep the orchard.",
+            "Burnie has Jaxon Smith-Njigba and Rashid Shaheed left, both playing in the same game as Brandon’s entire road crew. He’s also projected to pass Seth head-to-head. Imagine Burnie pulling up beside his brother at a red light, pointing at the back of the truck and asking if that’s his grape. Brandon locks the doors.",
+            "Roger has CeeDee Lamb left. He also runs a pretzel stand, which makes him uniquely qualified to take an ordinary Monday night and twist it into a shape where somebody else has to lose for him to win. His projection leaves him outside the top six. If he asks whether anyone wants salt, Randy already has plenty.",
+            "The projected median is 107.5. The current median is 103.5. Randy is above the current line, which is a lovely place to sit until you discover the chair is attached to a moving walkway. Brandon’s four starters have a chance to push him off it. All Randy can do is stand there holding his 105.8 like a tray at the airport and hope the machinery breaks."
+          ]
+        },
+        {
+          "kicker": "Monday Night Watch",
+          "headline": "Doug leaves Scott a 73-point cleanup job",
+          "dek": "Doug leads Scott 177.9 to 104.9, with only Scott’s Zach Charbonnet left to play.",
+          "body": [
+            "Doug put up 177.9 against his oldest brother and clocked out. Justin Jefferson scored 42.4 and Brock Purdy added 37.3. Scott owns a restaurant and a food truck, so he should recognize what Doug just handed him. That’s a catering bill.",
+            "Scott trails by 73.0 with Zach Charbonnet projected for 16.8. In the imaginary kitchen, Scott reads the ticket and asks Charbonnet whether he can make one order of 16.8 feed an entire wedding. The projection still puts Scott above the median. Put that win in a takeout box and get him out of here.",
+            "Scott entered the week 17-7. Doug entered at 12-12. The standings suggested Scott could give his younger brother a hard time. The scoreboard suggests Doug should hand Scott a little buzzer and tell him it’ll go off when his points are ready. Keep it on the table, Scott. It reaches the parking lot.",
+            "Doug runs a produce stand, so imagine the two brothers settling this at the market. Scott asks what’s in the box. Doug says Jefferson and Purdy. Scott asks the price. Doug says 177.9. Scott asks whether that’s by the pound. Doug says it’s by the week and puts the box directly on Scott’s side of the scale.",
+            "Doug owns the highest score so far, and Charbonnet is Scott’s only shot at closing the head-to-head gap. Scott’s already above the current median at 104.9, so the takeout order is still very much on the counter. If Doug comes back around asking how everything was, Scott can tell him the side was fine and the main course will be remembered at every family gathering for the rest of the season."
+          ]
+        },
+        {
+          "kicker": "Suspension Watch",
+          "headline": "Todd puts 83.5 in the display case",
+          "dek": "Todd has the lowest score so far and nobody left Monday, while Bryan already has 130.6 and still has Javonte Williams.",
+          "body": [
+            "Todd owns a meat stand. Imagine him putting his 83.5 in the display case and calling it a lean cut. Sir, there’s a difference between trimming the fat and sending the customer home with the butcher paper.",
+            "Todd entered the week 7-17 and has nobody left Monday. Bryan already has 130.6 and still has Javonte Williams. Todd projects to take both losses. Somewhere an imaginary customer asks if there’s anything in the back. Todd checks. It’s the same 83.5 from the other side.",
+            "The next score up is Roger’s 85.2, and he still has CeeDee Lamb coming Monday. Todd’s best move at this point is to turn the little price tag around so nobody can see the number. Unfortunately the league has a scoreboard, and the scoreboard has a much larger window than the meat stand.",
+            "Bryan owns Auntie Anne’s franchises. He already has enough on the board to be comfortably above the current median of 103.5, and Williams is projected for another 15.4. In the imaginary food court, Todd watches the pretzel guy come back for another tray and starts wondering whether he should have gone into a business with fewer public weigh-ins.",
+            "Todd entered the week a win behind Seth, who has 102.1 with nobody left and is projected to lose both games too. This is what passes for encouragement at the bottom of the standings. Imagine Todd taping Seth’s projection to the register and telling customers he’s keeping pace. A customer takes one look at the case and asks whether that means the other store is also out of meat."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05",
       "date": "2026-12-05",
       "label": "Saturday Edition",
