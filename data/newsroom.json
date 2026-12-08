@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-08T10:30:50.846Z",
+ "fetchedAt": "2026-12-08T13:56:44.081Z",
  "notes": [
   "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
   "The top 6 seeds make the playoffs. The regular season is 14 weeks.",
@@ -2324,7 +2324,7 @@
     "home": "Burnin  Ballers",
     "away": "The Fishsticks",
     "livePoints": "0-0",
-    "projected": "99.57-133.22",
+    "projected": "99.57-137.29",
     "allTimeHeadToHead": "Burnie 14-15 vs Chad",
     "homeRecord": "13-13",
     "awayRecord": "11-15"
@@ -2333,7 +2333,7 @@
     "home": "Thatcher's Wackers",
     "away": "Manny's SexPistols",
     "livePoints": "0-0",
-    "projected": "98.16-113.92",
+    "projected": "116.1-113.92",
     "allTimeHeadToHead": "Thatcher 17-17 vs Randy",
     "homeRecord": "14-12",
     "awayRecord": "13-13"
@@ -2351,7 +2351,7 @@
     "home": "Smoketown Rumspringas",
     "away": "VillageRd Buttkickers",
     "livePoints": "0-0",
-    "projected": "106.85-153.27",
+    "projected": "106.85-153.97",
     "allTimeHeadToHead": "Roger 9-12 vs Scott",
     "homeRecord": "16-10",
     "awayRecord": "18-8"

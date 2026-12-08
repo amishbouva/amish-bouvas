@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "label": "Tuesday Edition",
+      "week": 14,
+      "publishedAt": "2026-12-08T13:56:45.065Z",
+      "stories": [
+        {
+          "kicker": "Playoff Race",
+          "headline": "Randy takes the last chair and keeps his coat on it",
+          "dek": "Randy beat Chad despite missing the median and enters the final week sixth, with Brandon and Burnie also at 13-13.",
+          "body": [
+            "Randy scored 105.8, missed the 106.7 median and still beat Chad, who put up 96.1. Chad had a chance to yank the sixth seed closer to the pack and instead served as the little step Randy used to reach it.",
+            "Burnie had 81.4 against Seth, the lowest score of the week. Seth won with 102.1 and missed the median himself. In the imaginary Airbnb reviews, Burnie gives his own lineup one star. Seth gives his two and writes that the heat never came on but at least the guy next door had to sleep in his car. Randy replies as a verified guest to ask that both of them please keep the noise down after ten.",
+            "Brandon gets Todd in the finale, Burnie gets Chad, and Randy gets Thatcher. Picture the brothers trying to get Randy out before the next guests arrive. Burnie puts on his wedding DJ voice and announces that it's time for the last dance. Randy asks for something slow. Brandon starts stripping the bed around him. Randy rolls over and asks if the housekeeping fee includes this. Thatcher is already at the front desk demanding to know how Randy got upgraded in the first place. Randy would like a second towel.",
+            "Brandon and Burnie jointly own an Airbnb. Imagine the brothers opening the app and finding Randy already checked into the last playoff room. All three are 13-13. Randy has a coat on the chair, his feet on the bed and the absolute nerve to ask if late checkout is available."
+          ]
+        },
+        {
+          "kicker": "Week 13 Recap",
+          "headline": "Dwayne makes Roger read the group chat in green",
+          "dek": "Dwayne swept Week 13 with 131.5 points, handing third-place Roger a head-to-head loss.",
+          "body": [
+            "Dwayne beat Roger 131.5 to 107.6 and took the median win too. The league's only Android user finally gave everybody a reason to complain about the green bubble. Imagine the score coming through as a text and Roger holding down on it, looking for an option to mark it as spam.",
+            "The best part is that 107.6 was enough for Roger to beat the median. In the imaginary group chat he posts the split as a defense. That buys him about four seconds before Dwayne circles the head-to-head score and sends it back as a sticker. Roger can now enjoy his one win beside a tiny, reusable version of his loss, suitable for birthdays, holidays and any future occasion on which he makes the mistake of saying hello.",
+            "Roger gets Scott in the finale, a matchup between third and first. Dwayne gets Seth. Imagine Roger trying to switch the conversation to Week 14 by writing that everybody needs to move on. Dwayne reacts to the message. Then he reacts to his own reaction. Then he sends a screen recording of himself finding the PDF. By the time Scott checks his phone, the chat has 40 imaginary unread messages and the only thing anybody knows about Week 14 is that Roger has turned off read receipts.",
+            "Roger still scraped out a median win against a 106.7 cut and sits third at 16-10. Dwayne is 11-15. If Roger wants to mute the chat, he should do it before Dwayne discovers he can send the same screenshot as a PDF."
+          ]
+        },
+        {
+          "kicker": "Power Rankings",
+          "headline": "Thatcher hauls two wins home and checks for damage",
+          "dek": "Thatcher swept Week 13 and climbed from sixth to fourth in the power rankings.",
+          "body": [
+            "Thatcher put up 125.4 against Brandon's 105.4, cleared the median and moved to 14-12. For a lumber truck driver with a permanent bad feeling about his own team, this is like delivering a load intact and asking the customer to check underneath it for a second, worse delivery.",
+            "Brandon missed the 106.7 median too. In the imaginary delivery photo, Thatcher is standing next to both wins with a clipboard and Brandon is in the background holding the pen, trying to work out how he got talked into signing for this. Thatcher checks the picture and asks for a retake. He thinks the angle makes it look like one of the wins could slide off if somebody parks on a hill. The imaginary photo goes straight into Brandon's fantasy football yearbook.",
+            "Doug has the same 14-12 record and sits one spot ahead of Thatcher in the standings, while Thatcher is one spot ahead of Doug in the power rankings. This is an exquisite arrangement for a man who can look at two lists and select whichever one gives him more to worry about. Imagine him printing both out, taping them to opposite sides of the truck and spending his entire lunch break walking around it to see whether things have gotten worse.",
+            "He's fifth in the standings with one week left, and his final matchup is against Randy, the man Thatcher thinks gets all the breaks. If Randy wins the coin toss in Thatcher's imagination, expect him to ask who supplied the coin."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-07",
       "date": "2026-12-07",
       "label": "Monday Edition",
