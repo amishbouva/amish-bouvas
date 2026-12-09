@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "label": "Wednesday Edition",
+      "week": 14,
+      "publishedAt": "2026-12-09T11:29:37.122Z",
+      "stories": [
+        {
+          "kicker": "Suspension Watch",
+          "headline": "Todd’s escape plan requires Seth to be Seth",
+          "dek": "Todd must sweep Brandon and the median while Seth loses twice just to bring the one-year suspension down to a tiebreaker.",
+          "body": [
+            "Todd is 7-19. Seth is 9-17. Last place gets a year off, which is a luxury vacation marketed exclusively to people who have ruined their own Sundays. Todd has to beat Brandon and finish in the top six in scoring, while Seth has to lose to Dwayne and miss the median. Then they can both stand at 9-19 and make the league look up the tiebreaker. Imagine working that hard to earn a meeting with a spreadsheet.",
+            "Todd has beaten the median twice all season. Seth has done it three times. If you asked these two to demonstrate how the median works, they’d both stand underneath it and point up. Todd has missed it in each of his last three games, so asking him to clear it now is like asking the little plastic golfer on top of a trophy to play through.",
+            "Seth did beat Burnie last week, but he still missed the median. The week before that he scored 67.4. Imagine Todd putting that number in a locket and opening it whenever he needs to believe. Dwayne gets to play Seth this week. For one Sunday, the man who hangs drywall for a living gets to decide whether Todd can see daylight through the wall.",
+            "The irritating part for Todd is that a single Seth win closes the whole escape hatch. Imagine Todd finally beating Brandon and the median, then sprinting to the exit just as Seth waddles past with one win and casually leans on the door. The two usually disagree on everything. Even their best possible shared record requires one of them to have a perfect week while the other does absolutely nothing."
+          ]
+        },
+        {
+          "kicker": "Waiver Wire",
+          "headline": "Seth puts $68 on everything",
+          "dek": "Seth spent $204 in FAAB on Keaton Mitchell, Darius Cooper and Shedeur Sanders, bidding exactly $68 on each.",
+          "body": [
+            "Seth made three claims Wednesday and bid $68 on every one. Keaton Mitchell, $68. Darius Cooper, $68. Shedeur Sanders, $68. Imagine a game show where the contestant has taped down one button and the host has to keep pretending he’s making decisions. The man found a price he liked and proceeded to apply it to three different positions.",
+            "Mitchell replaced Kenny Gainwell, Cooper replaced Tyler Allgeier, and Sanders replaced Jack Bech. That’s two running backs and a receiver out, with a running back, a receiver and a quarterback coming back. In the imaginary stockroom, someone asks Seth where the new quarterback goes. He peels the label off the old receiver’s shelf, sticks a fresh $68 on it and goes home before anybody can ask where the running backs went.",
+            "Josh Allen has already scored 300.4 fantasy points in Seth’s starting lineup this season. Now Seth has bought another quarterback in the last week of the regular season. Picture Allen opening his locker to find a tiny receipt taped to his helmet. The receipt has one line for quarterback depth and a second line for the privilege of making Josh Allen read a receipt.",
+            "Seth is facing Dwayne with a one-year suspension still in play, so there’s a reason to shop. The joy is imagining Seth explaining the cart to the other fantasy leagues he says he cares about more. He spent $204 of fantasy money on the league he supposedly keeps around as background noise. Somewhere in that imaginary checkout line, the cashier asks how much he’d like to donate to a good cause. Seth’s thumb is already moving."
+          ]
+        },
+        {
+          "kicker": "Waiver Receipts",
+          "headline": "Thatcher gets the running back Dwayne paid retail for",
+          "dek": "Thatcher claimed Audric Estime for $11 after Dwayne bid $320 for him in Week 10 and dropped him in Week 12.",
+          "body": [
+            "Thatcher paid $11 for Audric Estime on Wednesday and dropped Corey Kiner. Dwayne paid $320 for Estime in Week 10, then dropped him in the Week 12 claim that brought in Brandon Aiyuk for another $258. Imagine Thatcher walking out of the store with Estime and seeing Dwayne still at the register trying to decide whether to print his receipt or have it bound.",
+            "The gap on Estime alone is $309. In an imaginary auction room, Dwayne is the guy who gets really into the bidding, wins the lot and then has to watch Thatcher walk in three weeks later and buy it for the price of the little paddle. The auctioneer doesn’t even warm up his voice for $11. He just makes eye contact with Thatcher and slides the running back across the desk.",
+            "Dwayne has spent $1,000 in FAAB this season across 37 pickups. Thatcher has spent $990 across 32. So picture Thatcher trying to run a seminar on bargain hunting after beating Dwayne’s spending total by ten bucks. The attendees get one photocopied handout. It’s Dwayne’s Estime receipt with the first two digits folded behind the page. Thatcher would still worry somebody in the back got a better deal on the seminar.",
+            "The $11 buys Thatcher running back depth heading into the finale. It also buys him the right to imagine leaving the price tag on. If Estime ever comes up in the group chat, Thatcher can just take a picture of the tag and go about his day. Dwayne can zoom in as far as he wants. The third digit is never coming."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-08",
       "date": "2026-12-08",
       "label": "Tuesday Edition",
