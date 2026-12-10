@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-10T11:07:12.459Z",
+ "fetchedAt": "2026-12-10T11:22:17.957Z",
  "notes": [
   "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
   "The top 6 seeds make the playoffs. The regular season is 14 weeks.",
@@ -2359,7 +2359,7 @@
   ],
   "alreadyPlayedStandouts": [],
   "liveStatus": {
-   "asOf": "2026-12-10T11:07:09.251Z",
+   "asOf": "2026-12-10T11:22:12.258Z",
    "currentMedian": 0,
    "projectedMedian": 114.7,
    "teams": [

@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "label": "Thursday Edition",
+      "week": 14,
+      "publishedAt": "2026-12-10T11:22:18.942Z",
+      "stories": [
+        {
+          "kicker": "Race for the Top Seed",
+          "headline": "Scott runs the league on nine pickups and a tip jar",
+          "dek": "Scott enters the final week a game ahead of Bryan after spending $125 in FAAB to Bryan’s $639.",
+          "body": [
+            "Scott is 18-8 and Bryan is 17-9. They have identical 8-5 head-to-head records. Scott’s extra win came against the median, which means Bryan can spend the entire winter explaining that he fought a man to a draw and lost to the middle of a list. This is the sort of distinction a writer makes right before somebody asks him who’s in first.",
+            "Scott has made nine pickups for $125. Bryan has made 27 for $639. Picture the two of them on a cooking show with their fantasy budgets. Bryan buys every utensil in the building, including something the judges are fairly sure is a shower handle. Scott walks over from his food truck with a tray of Jahmyr Gibbs. The judges ask what’s in it. Gibbs. They ask what else. More Gibbs.",
+            "Gibbs has scored 366.4 points in Scott’s starting lineup. Christian McCaffrey has put up 275.1 in Bryan’s. Bryan can counter with four career titles to Scott’s two, which is a fine thing to mention if Scott ever asks for a tour of Bryan’s house. In the standings, those trophies are about as useful as four coupons for a free pretzel at a restaurant that serves only Gibbs.",
+            "Bryan gets Doug in the finale while Scott gets Roger. Doug is Scott’s brother, so the family dinner has a terrific imaginary seating chart. If Doug helps Bryan catch Scott, Scott can make him eat in the food truck. If Doug helps Scott stay ahead, Scott can still make him eat in the food truck and call it the winner’s table."
+          ]
+        },
+        {
+          "kicker": "Trade Desk",
+          "headline": "Roger’s Jaylen Warren receipt is long enough to wear",
+          "dek": "Jaylen Warren has scored 163.1 points in Randy’s lineup since their Week 3 trade while Jadarian Price has given Roger 12.7.",
+          "body": [
+            "In Week 3, Roger sent Jaylen Warren to Randy for Jadarian Price. Warren has since put up 163.1 fantasy points in Randy’s starting lineup. Price has put up 12.7 in Roger’s. At Roger’s pretzel stand, that exchange would be like handing somebody a hot pretzel and getting back the little paper sleeve. Roger could still salt it. The sleeve has plenty of surface area.",
+            "The gap is 150.4 points, and Randy is sitting sixth at 13-13. Warren has been in his lineup ten times. He’s scored more for Randy this season than Nico Collins has. Imagine Randy trying to thank Roger in the group chat and realizing he can just send the trade screenshot every week until Roger blocks him. Randy rarely talks trash. Apparently he’s comfortable letting the receipt do it.",
+            "Roger is still third at 16-10, so his team has survived the kind of deal that ought to come with an employee watching you sign the screen. Joe Burrow and CeeDee Lamb have both cleared 300 points in his starting lineup. In the imaginary employee handbook, their job descriptions now include quietly replacing whatever Roger gives away while he’s standing by the register.",
+            "The two played high school basketball together. In the imaginary alumni game, Roger throws Randy a perfect pass and finds out after the layup that Randy’s wearing the other jersey. Roger points to the scoreboard, which still has him ahead in the standings. Fair enough. The problem is that Randy gets to keep the ball, and the rest of the league has to spend December hearing it bounce."
+          ]
+        },
+        {
+          "kicker": "Playoff History",
+          "headline": "Burnie’s playoff audition comes with a Chad request",
+          "dek": "Burnie enters the finale eighth at 13-13 and faces Chad, who leads their all-time head-to-head series 15-14.",
+          "body": [
+            "Burnie has won eight head-to-head games and beaten the median five times. He’s eighth at 13-13. For a wedding DJ, this is a remarkably elaborate way to find out that getting one person to dance and getting half the room to dance are different jobs. Chad is the last guy standing by the booth, and he has brought a request Burnie would rather pretend he can’t hear.",
+            "Chad leads their all-time series 15-14. Both have five median wins this season, so the imaginary reception has plenty of available dance floor. Chad is 11-15 and has scored 61.2 more season points than Burnie, which is a rude thing to have in your pocket when the guy across from you is trying to squeeze into the playoffs. Chad can leave the request slip blank and just write down his points.",
+            "Burnie won his title in 2009. Chad won his second in 2023. Chad can take his championship out of the drawer without first moving a stack of instruction manuals for devices he no longer owns. Meanwhile, in Burnie’s imaginary DJ booth, the 2009 trophy is holding down an extension cord. It still has a job in December. Burnie would like the same arrangement.",
+            "There’s a good reason to leave the speakers plugged in. Jaxon Smith-Njigba has put up 309.7 points in Burnie’s starting lineup across 12 games. If Burnie needs a song that fills the floor, he knows exactly which record to play. The trouble with playing your best record all season is that nobody believes you when you reach into the crate and say you’ve got something even better."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-09",
       "date": "2026-12-09",
       "label": "Wednesday Edition",
