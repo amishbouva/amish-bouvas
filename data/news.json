@@ -1,6 +1,54 @@
 {
   "editions": [
     {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "label": "Saturday Edition",
+      "week": 14,
+      "publishedAt": "2026-12-12T10:47:53.922Z",
+      "stories": [
+        {
+          "kicker": "Game of the Week",
+          "headline": "Thatcher gets a whole Sunday to dread Randy’s Monday",
+          "dek": "Fifth-place Thatcher leads sixth-place Randy 8.1–0.0 so far, but the projected margin is just 1.3 points.",
+          "body": [
+            "DeMario Douglas gave Thatcher 8.1 points. By Monday night, Thatcher will be out of starters and Randy will still have Jaylen Warren and Jakobi Meyers. Randy’s tied at 13-13 with both guys directly below him. He may need every catch.",
+            "At 14-12, Thatcher can put Randy out of reach with a head-to-head win. Lose that one and miss the median while Randy clears it, and Randy goes right past him. The Saturday projections have Thatcher winning 115.9 to 114.6 and both of them losing to the median. Even the computer thinks watching this should count as a loss.",
+            "Chuba Hubbard carries Thatcher’s biggest projection at 23.5. Warren and Meyers together project for 23.1. That’s the Monday night number to remember if you’re wondering how big a lead would make Thatcher comfortable. The actual answer is somewhere around the population of Pittsburgh.",
+            "Randy gets Patrick Mahomes and Bijan Robinson first. Between them they’re projected for 39.9, so there’s a perfectly respectable chance Randy takes the lead before Monday and Thatcher gets to spend the evening watching a man who rarely talks trash quietly parallel park on his chest.",
+            "There’s also a playoff consequence to every yard those two pick up for Randy. Get him above the median and suddenly Brandon and Burnie need to check their own scores again.",
+            "Thatcher loves to complain about Randy’s luck. Now he gets to watch two guys run routes against a number that can’t move. Give him a telestrator and by halftime he’ll have circled the exact spot where God interfered."
+          ]
+        },
+        {
+          "kicker": "Median Watch",
+          "headline": "Brandon and Burnie are 0.4 points apart with a playoff spot in play",
+          "dek": "Brandon projects sixth in weekly scoring at 116.2, with Thatcher at 115.9 and Burnie at 115.8.",
+          "body": [
+            "Brandon’s projected to beat Todd. Burnie already trails Chad by 20.5. If those matchups hold, the 116.1 projected median could turn a pair of 13-13 brothers into a 15-13 playoff team and a 13-15 spectator.",
+            "Aaron Jones Sr. has already banked 9.7 for Brandon. Burnie has all nine starters left, which sounds encouraging until you get to Dallas Goedert. His projection is 0.0. In a race this tight, Burnie ought to be checking that spot with the frantic little pat a man gives his pockets when the subway doors close and his pants feel lighter.",
+            "Chad got 13.0 from the Vikings defense and 7.5 from Rhamondre Stevenson. Bo Nix projects for exactly 20.5. Burnie could get a full day’s work out of his quarterback just to get back to where Chad was when he woke up Saturday.",
+            "Brandon has Fernando Mendoza projected for 22.0, plus Jonathan Taylor and Ashton Jeanty for a combined 34.6. His problem is that beating Todd only takes care of one win. Doug projects for 116.8, so even the guy one spot above Brandon in weekly scoring is close enough for both brothers to catch.",
+            "Neither brother has a Monday starter. Randy has two. That gives them an entire evening to sit together and discover whose side the other one is really on.",
+            "The boys own an Airbnb together. If Brandon squeaks over the line by a tenth, Burnie should leave him the kind of review that destroys a man in that business. Four stars. Would stay again."
+          ]
+        },
+        {
+          "kicker": "Suspension Watch",
+          "headline": "Todd needs Trevor Lawrence to throw it to Parker Washington. Repeatedly.",
+          "dek": "Todd projects last at 96.3 and needs a top-six score to keep his hopes of dodging a year off alive.",
+          "body": [
+            "Todd trails Brandon 9.7–3.4 so far. His best argument for staying up is that a Monday night touchdown pass from Lawrence to Washington would score for him at both ends.",
+            "Lawrence projects for 18.6 and Washington for 14.9. Before Todd starts adding those to 96.3, somebody please take the pencil away. They’re already in there. This is how a man who loves golf ends up breaking 80 on the front nine.",
+            "The projected median is 116.1. Todd needs to find another 19.8 points just to reach that mark if it holds. James Cook III and Blake Corum are projected for a combined 36.3. A big Sunday from those two could give Lawrence a chance to spend Monday playing quarterback instead of attempting to multiply bread and fish.",
+            "Over in the game Todd suddenly cares very deeply about, Dwayne projects to beat Seth 114.7 to 101.1. Ja’Marr Chase carries a 20.8 projection for Dwayne. Josh Allen sits at 22.3 for Seth. Todd could get the Sunday of his life and still spend it booing a quarterback in somebody else’s matchup.",
+            "Even a sweep only gets Todd to 9-19. Seth still has Bhayshul Tuten on Monday and needs just one win to bury him. Tuten currently projects for 0.0. Dwayne has Ameer Abdullah projected for 7.4 that night. For once, Todd ought to be thrilled to see a green text bubble from the league’s only Android user.",
+            "Todd usually proposes that the loser of his matchup with Dwayne kiss the winner’s bare backside. This week Todd needs Dwayne to beat Seth. Might be time to go ahead and kiss it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-10",
       "date": "2026-12-10",
       "label": "Thursday Edition",
