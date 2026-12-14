@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "label": "Monday Edition",
+      "week": 14,
+      "publishedAt": "2026-12-14T11:42:05.965Z",
+      "stories": [
+        {
+          "kicker": "Playoff Race",
+          "headline": "Burnie climbs over Randy with a 44.6-point boost from Smith-Njigba",
+          "dek": "Eighth-place Burnie projects to grab the sixth playoff spot while Randy tries to dig out of a 72.5-point hole.",
+          "body": [
+            "Jaxon Smith-Njigba put up 44.6 for Burnie. Chad trails 132.5 to 126.1 with both lineups finished. Of all the things a pastor might reasonably ask a man to do on Sunday, covering Jaxon Smith-Njigba apparently requires a denomination with considerably more funding. Burnie needed 38.2 from his receiver just to draw level with Chad on the displayed scores. Smith-Njigba gave him that and threw in the entire margin for free.",
+            "Burnie, Brandon and Randy came into the regular-season finale at 13-13. So far Burnie is the only one of the three above the 129.0 median. He’s fifth in scoring, half a point ahead of Doug. If the projections hold, Burnie gets to 15-13, Brandon gets to 14-14 and Randy gets to spend the playoffs telling people where he was seeded this morning.",
+            "Randy has 97.8 against Thatcher’s league-high 170.3. Chuba Hubbard scored 41.5 and Bryce Young added 39.2. Those two alone would be leading Todd by 12.2. Todd, if you’re reading this, go ahead and put the paper down. It gets substantially worse for you in the third article.",
+            "Jaylen Warren and Jakobi Meyers project for a combined 26.1 tonight. To pass Doug for sixth in weekly scoring, Randy needs more than 34.2 from the pair. To catch Thatcher he needs 72.5. Somewhere inside Thatcher there’s a tiny, reasonable man who understands the difference between those two numbers. Imagine how loud that poor little guy has to scream to be heard over Thatcher explaining how Randy’s going to get both touchdowns on the same play."
+          ]
+        },
+        {
+          "kicker": "Monday Night Watch",
+          "headline": "Roger needs 7.0 from Jacksonville to tie Scott. Naturally, it projects for 6.8.",
+          "dek": "The Jaguars defense gets the last word on a projected 141.1–140.9 squeaker between first and third.",
+          "body": [
+            "Scott has 141.1 and nobody left. Roger has 134.1 and the Jaguars defense at home against Pittsburgh tonight. If the projection holds, Roger will have scored 140.9 points to earn exactly the same head-to-head reward Bryan’s currently in line to get for 97.9. Bryan, at least, had the decency to take the afternoon off. Doug has 132.0 against him. All nine of Bryan’s starters are done, pending any corrections.",
+            "Here’s the particularly filthy part for Roger. He’s third in the standings at 16-10. Bryan’s second at 17-9 and trails Doug by 34.1 with both lineups done. Roger currently sits above the median and Bryan sits below it. Hold those positions and a win over Scott would put Roger at 18-10, a full game ahead of Bryan. A loss would leave them level at 17-11.",
+            "Meanwhile Scott came into the final week of the regular season at 18-8. Even if Jacksonville gets Roger past him, Scott’s still projected to pick up a median win and finish 19-9. So Roger could spend all night wrestling first place to the ground, stand up to collect his prize and discover he’s beaten Bryan.",
+            "Kickoff is at 8:15 Eastern. Roger drafted two fantasy teams simultaneously this year, so we know he can follow two things at once. Tonight’s a nice little aptitude test. With one eye, watch Jacksonville try to stop Pittsburgh. With the other, watch the decimal point. If the projection lands exactly right, that’s the little hole Scott’s going to squeeze his entire food truck through."
+          ]
+        },
+        {
+          "kicker": "Suspension Watch",
+          "headline": "Seth puts up 142.0 in the league he barely cares about",
+          "dek": "Josh Allen and Jameson Williams have outscored Todd’s entire lineup so far, and one Seth win would leave Todd alone in last.",
+          "body": [
+            "Seth leads Dwayne 142.0 to 116.4 and sits second in weekly scoring. Josh Allen delivered 43.1. Jameson Williams chipped in 32.5. Todd has 68.5. Give Todd every point Williams scored and he’d still be losing to Brandon, who has 102.7 and is presumably wondering how long you have to stand perfectly still before a bear loses interest.",
+            "Todd came in at 7-19, two games behind Seth with two decisions left. A sweep only gets Todd to 9-19. To even force a tie at the bottom and keep the one-year suspension in doubt, he also needs Seth to lose twice. Here’s where we invite the eternal optimist to take a seat and see if he can find anything cheerful in the next paragraph.",
+            "Dwayne has Ameer Abdullah left. He projects for 2.6 and needs more than 25.6 to get past Seth. Even if Abdullah pulls that off, Seth would still be third in weekly scoring if everybody else stayed put. Todd needs him seventh or worse. Trevor Lawrence and Josh Cameron are Todd’s remaining starters. Their first assignment is to erase Brandon’s 34.2-point lead. At a projected 96.8, Todd would still be last in weekly scoring, even behind Bryan. Their second is to somehow score points for several other franchises.",
+            "Seth likes to remind everybody he has other fantasy leagues he cares about more. Imagine being Todd and getting sent away for a year by a guy who might have to pat down all his pockets to figure out which league he did it in."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12",
       "date": "2026-12-12",
       "label": "Saturday Edition",
