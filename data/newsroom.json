@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-14T11:42:05.192Z",
+ "fetchedAt": "2026-12-15T11:06:39.980Z",
  "notes": [
   "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
   "The top 6 seeds make the playoffs. The regular season is 14 weeks.",
@@ -133,8 +133,8 @@
   "thisWeek.liveStatus (when present) is the week in progress as of 'asOf': each team's points so far and projection, how far it sits from the current and projected median (the midpoint of the 6th and 7th scores), and its starters still to play with their NFL games (times Eastern). Nothing in it is final."
  ],
  "season": 2026,
- "currentWeek": 14,
- "lastFinishedWeek": 13,
+ "currentWeek": 15,
+ "lastFinishedWeek": 14,
  "regularSeasonWeeks": 14,
  "playoffTeams": 6,
  "tradeDeadline": "2026-12-02",
@@ -144,18 +144,18 @@
    "name": "VillageRd Buttkickers",
    "manager": "Scott",
    "seed": 1,
-   "record": "18-8",
-   "w": 18,
-   "l": 8,
+   "record": "19-9",
+   "w": 19,
+   "l": 9,
    "t": 0,
-   "pf": 1832.8,
-   "pa": 1715.14,
-   "streak": "W3",
+   "pf": 1973.94,
+   "pa": 1859.22,
+   "streak": "W4",
    "trades": 0,
    "pickups": 9,
    "faabSpent": 125,
-   "h2h": "8-5",
-   "vsMedian": "10-3",
+   "h2h": "8-6",
+   "vsMedian": "11-3",
    "topPlayers": [
     {
      "player": "Jahmyr Gibbs",
@@ -166,52 +166,14 @@
     {
      "player": "Jared Goff",
      "pos": "QB",
-     "ptsWhileStarted": 269.3,
-     "starts": 12
+     "ptsWhileStarted": 299.1,
+     "starts": 13
     },
     {
      "player": "Bucky Irving",
      "pos": "RB",
-     "ptsWhileStarted": 238.1,
-     "starts": 12
-    }
-   ]
-  },
-  {
-   "id": 4,
-   "name": "Intercourse Encroachment",
-   "manager": "Bryan",
-   "seed": 2,
-   "record": "17-9",
-   "w": 17,
-   "l": 9,
-   "t": 0,
-   "pf": 1787.36,
-   "pa": 1618.22,
-   "streak": "W1",
-   "trades": 0,
-   "pickups": 27,
-   "faabSpent": 639,
-   "h2h": "8-5",
-   "vsMedian": "9-4",
-   "topPlayers": [
-    {
-     "player": "Christian McCaffrey",
-     "pos": "RB",
-     "ptsWhileStarted": 275.1,
-     "starts": 12
-    },
-    {
-     "player": "Javonte Williams",
-     "pos": "RB",
-     "ptsWhileStarted": 238.3,
+     "ptsWhileStarted": 247.9,
      "starts": 13
-    },
-    {
-     "player": "Kenneth Walker III",
-     "pos": "RB",
-     "ptsWhileStarted": 226.9,
-     "starts": 9
     }
    ]
   },
@@ -219,25 +181,25 @@
    "id": 2,
    "name": "Smoketown Rumspringas",
    "manager": "Roger",
-   "seed": 3,
-   "record": "16-10",
-   "w": 16,
+   "seed": 2,
+   "record": "18-10",
+   "w": 18,
    "l": 10,
    "t": 0,
-   "pf": 1715.14,
-   "pa": 1537.08,
-   "streak": "W7",
+   "pf": 1859.22,
+   "pa": 1678.22,
+   "streak": "W8",
    "trades": 1,
    "pickups": 18,
    "faabSpent": 930,
-   "h2h": "7-6",
-   "vsMedian": "9-4",
+   "h2h": "8-6",
+   "vsMedian": "10-4",
    "topPlayers": [
     {
      "player": "Joe Burrow",
      "pos": "QB",
-     "ptsWhileStarted": 343.6,
-     "starts": 12
+     "ptsWhileStarted": 358.3,
+     "starts": 13
     },
     {
      "player": "CeeDee Lamb",
@@ -248,8 +210,46 @@
     {
      "player": "Tetairoa McMillan",
      "pos": "WR",
-     "ptsWhileStarted": 188.2,
-     "starts": 12
+     "ptsWhileStarted": 206.3,
+     "starts": 13
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Intercourse Encroachment",
+   "manager": "Bryan",
+   "seed": 3,
+   "record": "17-11",
+   "w": 17,
+   "l": 11,
+   "t": 0,
+   "pf": 1885.24,
+   "pa": 1750.2,
+   "streak": "L1",
+   "trades": 0,
+   "pickups": 27,
+   "faabSpent": 639,
+   "h2h": "8-6",
+   "vsMedian": "9-5",
+   "topPlayers": [
+    {
+     "player": "Christian McCaffrey",
+     "pos": "RB",
+     "ptsWhileStarted": 288.7,
+     "starts": 13
+    },
+    {
+     "player": "Javonte Williams",
+     "pos": "RB",
+     "ptsWhileStarted": 238.3,
+     "starts": 13
+    },
+    {
+     "player": "Kenneth Walker III",
+     "pos": "RB",
+     "ptsWhileStarted": 237.4,
+     "starts": 10
     }
    ]
   },
@@ -258,36 +258,36 @@
    "name": "Cow Tippers",
    "manager": "Doug",
    "seed": 4,
-   "record": "14-12",
-   "w": 14,
+   "record": "16-12",
+   "w": 16,
    "l": 12,
    "t": 0,
-   "pf": 1650,
-   "pa": 1595.5,
-   "streak": "W4",
+   "pf": 1781.98,
+   "pa": 1693.38,
+   "streak": "W5",
    "trades": 0,
    "pickups": 30,
    "faabSpent": 1000,
-   "h2h": "6-7",
-   "vsMedian": "8-5",
+   "h2h": "7-7",
+   "vsMedian": "9-5",
    "topPlayers": [
     {
      "player": "Brock Purdy",
      "pos": "QB",
-     "ptsWhileStarted": 259.2,
-     "starts": 8
+     "ptsWhileStarted": 282.7,
+     "starts": 9
     },
     {
      "player": "Christian Watson",
      "pos": "WR",
-     "ptsWhileStarted": 230.4,
-     "starts": 12
+     "ptsWhileStarted": 247.2,
+     "starts": 13
     },
     {
      "player": "Justin Jefferson",
      "pos": "WR",
-     "ptsWhileStarted": 183.1,
-     "starts": 11
+     "ptsWhileStarted": 198.4,
+     "starts": 12
     }
    ]
   },
@@ -296,24 +296,24 @@
    "name": "Thatcher's Wackers",
    "manager": "Thatcher",
    "seed": 5,
-   "record": "14-12",
-   "w": 14,
+   "record": "16-12",
+   "w": 16,
    "l": 12,
    "t": 0,
-   "pf": 1604.32,
-   "pa": 1519.02,
-   "streak": "W1",
+   "pf": 1774.6,
+   "pa": 1650.04,
+   "streak": "W2",
    "trades": 1,
    "pickups": 33,
    "faabSpent": 990,
-   "h2h": "6-7",
-   "vsMedian": "8-5",
+   "h2h": "7-7",
+   "vsMedian": "9-5",
    "topPlayers": [
     {
      "player": "Chuba Hubbard",
      "pos": "RB",
-     "ptsWhileStarted": 272,
-     "starts": 12
+     "ptsWhileStarted": 313.5,
+     "starts": 13
     },
     {
      "player": "Trey McBride",
@@ -330,40 +330,40 @@
    ]
   },
   {
-   "id": 3,
-   "name": "Manny's SexPistols",
-   "manager": "Randy",
+   "id": 11,
+   "name": "Burnin  Ballers",
+   "manager": "Burnie",
    "seed": 6,
-   "record": "13-13",
-   "w": 13,
+   "record": "15-13",
+   "w": 15,
    "l": 13,
    "t": 0,
-   "pf": 1517.08,
-   "pa": 1486.18,
-   "streak": "L3",
-   "trades": 1,
-   "pickups": 20,
-   "faabSpent": 808,
-   "h2h": "7-6",
-   "vsMedian": "6-7",
+   "pf": 1609.74,
+   "pa": 1581.28,
+   "streak": "W1",
+   "trades": 0,
+   "pickups": 21,
+   "faabSpent": 550,
+   "h2h": "9-5",
+   "vsMedian": "6-8",
    "topPlayers": [
     {
-     "player": "Bijan Robinson",
-     "pos": "RB",
-     "ptsWhileStarted": 248.7,
-     "starts": 12
-    },
-    {
-     "player": "Jaylen Warren",
-     "pos": "RB",
-     "ptsWhileStarted": 163.1,
-     "starts": 10
-    },
-    {
-     "player": "Nico Collins",
+     "player": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "ptsWhileStarted": 154,
-     "starts": 10
+     "ptsWhileStarted": 354.3,
+     "starts": 13
+    },
+    {
+     "player": "Tony Pollard",
+     "pos": "RB",
+     "ptsWhileStarted": 210.6,
+     "starts": 13
+    },
+    {
+     "player": "Derrick Henry",
+     "pos": "RB",
+     "ptsWhileStarted": 202.6,
+     "starts": 13
     }
    ]
   },
@@ -372,18 +372,18 @@
    "name": "The Bike slashers",
    "manager": "Brandon",
    "seed": 7,
-   "record": "13-13",
-   "w": 13,
-   "l": 13,
+   "record": "14-14",
+   "w": 14,
+   "l": 14,
    "t": 0,
-   "pf": 1498.82,
-   "pa": 1476.5,
-   "streak": "L1",
+   "pf": 1601.56,
+   "pa": 1564.1,
+   "streak": "L2",
    "trades": 0,
    "pickups": 17,
    "faabSpent": 254,
-   "h2h": "6-7",
-   "vsMedian": "7-6",
+   "h2h": "7-7",
+   "vsMedian": "7-7",
    "topPlayers": [
     {
      "player": "Dak Prescott",
@@ -394,52 +394,52 @@
     {
      "player": "Jonathan Taylor",
      "pos": "RB",
-     "ptsWhileStarted": 207.5,
-     "starts": 12
+     "ptsWhileStarted": 233,
+     "starts": 13
     },
     {
      "player": "Ashton Jeanty",
      "pos": "RB",
-     "ptsWhileStarted": 194.9,
-     "starts": 12
+     "ptsWhileStarted": 207.4,
+     "starts": 13
     }
    ]
   },
   {
-   "id": 11,
-   "name": "Burnin  Ballers",
-   "manager": "Burnie",
+   "id": 3,
+   "name": "Manny's SexPistols",
+   "manager": "Randy",
    "seed": 8,
-   "record": "13-13",
+   "record": "13-15",
    "w": 13,
-   "l": 13,
+   "l": 15,
    "t": 0,
-   "pf": 1477.28,
-   "pa": 1455.22,
-   "streak": "L1",
-   "trades": 0,
-   "pickups": 21,
-   "faabSpent": 550,
-   "h2h": "8-5",
-   "vsMedian": "5-8",
+   "pf": 1648.1,
+   "pa": 1656.46,
+   "streak": "L4",
+   "trades": 1,
+   "pickups": 20,
+   "faabSpent": 808,
+   "h2h": "7-7",
+   "vsMedian": "6-8",
    "topPlayers": [
     {
-     "player": "Jaxon Smith-Njigba",
+     "player": "Bijan Robinson",
+     "pos": "RB",
+     "ptsWhileStarted": 263.1,
+     "starts": 13
+    },
+    {
+     "player": "Jaylen Warren",
+     "pos": "RB",
+     "ptsWhileStarted": 172.5,
+     "starts": 11
+    },
+    {
+     "player": "Nico Collins",
      "pos": "WR",
-     "ptsWhileStarted": 309.7,
-     "starts": 12
-    },
-    {
-     "player": "Derrick Henry",
-     "pos": "RB",
-     "ptsWhileStarted": 194,
-     "starts": 12
-    },
-    {
-     "player": "Tony Pollard",
-     "pos": "RB",
-     "ptsWhileStarted": 185.8,
-     "starts": 12
+     "ptsWhileStarted": 169.3,
+     "starts": 11
     }
    ]
   },
@@ -448,74 +448,36 @@
    "name": "The Fishsticks",
    "manager": "Chad",
    "seed": 9,
-   "record": "11-15",
+   "record": "11-17",
    "w": 11,
-   "l": 15,
+   "l": 17,
    "t": 0,
-   "pf": 1538.48,
-   "pa": 1488.96,
-   "streak": "L1",
+   "pf": 1664.54,
+   "pa": 1621.42,
+   "streak": "L2",
    "trades": 0,
    "pickups": 17,
    "faabSpent": 233,
-   "h2h": "6-7",
-   "vsMedian": "5-8",
+   "h2h": "6-8",
+   "vsMedian": "5-9",
    "topPlayers": [
     {
      "player": "Amon-Ra St. Brown",
      "pos": "WR",
-     "ptsWhileStarted": 236.4,
-     "starts": 12
+     "ptsWhileStarted": 261.6,
+     "starts": 13
     },
     {
      "player": "C.J. Stroud",
      "pos": "QB",
-     "ptsWhileStarted": 191.1,
-     "starts": 7
+     "ptsWhileStarted": 206.3,
+     "starts": 8
     },
     {
      "player": "Rhamondre Stevenson",
      "pos": "RB",
-     "ptsWhileStarted": 175.3,
-     "starts": 12
-    }
-   ]
-  },
-  {
-   "id": 1,
-   "name": "Elam's Ramblers",
-   "manager": "Dwayne",
-   "seed": 10,
-   "record": "11-15",
-   "w": 11,
-   "l": 15,
-   "t": 0,
-   "pf": 1417.22,
-   "pa": 1673.16,
-   "streak": "W1",
-   "trades": 1,
-   "pickups": 39,
-   "faabSpent": 1000,
-   "h2h": "5-8",
-   "vsMedian": "6-7",
-   "topPlayers": [
-    {
-     "player": "Ja'Marr Chase",
-     "pos": "WR",
-     "ptsWhileStarted": 237.6,
-     "starts": 12
-    },
-    {
-     "player": "Jordan Love",
-     "pos": "QB",
-     "ptsWhileStarted": 158.5,
-     "starts": 6
-    },
-    {
-     "player": "Drake London",
-     "pos": "WR",
-     "ptsWhileStarted": 123.6,
-     "starts": 9
+     "ptsWhileStarted": 182.8,
+     "starts": 13
     }
    ]
   },
@@ -523,25 +485,25 @@
    "id": 7,
    "name": "Angry Mennonites",
    "manager": "Seth",
-   "seed": 11,
-   "record": "9-17",
-   "w": 9,
+   "seed": 10,
+   "record": "11-17",
+   "w": 11,
    "l": 17,
    "t": 0,
-   "pf": 1468.6,
-   "pa": 1662.86,
-   "streak": "L5",
+   "pf": 1610.64,
+   "pa": 1779.44,
+   "streak": "W1",
    "trades": 0,
    "pickups": 17,
    "faabSpent": 554,
-   "h2h": "6-7",
-   "vsMedian": "3-10",
+   "h2h": "7-7",
+   "vsMedian": "4-10",
    "topPlayers": [
     {
      "player": "Josh Allen",
      "pos": "QB",
-     "ptsWhileStarted": 300.4,
-     "starts": 12
+     "ptsWhileStarted": 343.5,
+     "starts": 13
     },
     {
      "player": "Malik Nabers",
@@ -550,10 +512,48 @@
      "starts": 12
     },
     {
-     "player": "Bhayshul Tuten",
-     "pos": "RB",
-     "ptsWhileStarted": 157.8,
-     "starts": 11
+     "player": "Jameson Williams",
+     "pos": "WR",
+     "ptsWhileStarted": 169.2,
+     "starts": 12
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Elam's Ramblers",
+   "manager": "Dwayne",
+   "seed": 11,
+   "record": "11-17",
+   "w": 11,
+   "l": 17,
+   "t": 0,
+   "pf": 1533.8,
+   "pa": 1815.2,
+   "streak": "L1",
+   "trades": 1,
+   "pickups": 39,
+   "faabSpent": 1000,
+   "h2h": "5-9",
+   "vsMedian": "6-8",
+   "topPlayers": [
+    {
+     "player": "Ja'Marr Chase",
+     "pos": "WR",
+     "ptsWhileStarted": 252.6,
+     "starts": 13
+    },
+    {
+     "player": "Jordan Love",
+     "pos": "QB",
+     "ptsWhileStarted": 193.7,
+     "starts": 7
+    },
+    {
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "ptsWhileStarted": 126.3,
+     "starts": 7
     }
    ]
   },
@@ -562,30 +562,30 @@
    "name": "The Pig  Killers",
    "manager": "Todd",
    "seed": 12,
-   "record": "7-19",
+   "record": "7-21",
    "w": 7,
-   "l": 19,
+   "l": 21,
    "t": 0,
-   "pf": 1414.76,
-   "pa": 1694.02,
-   "streak": "L3",
+   "pf": 1502.36,
+   "pa": 1796.76,
+   "streak": "L4",
    "trades": 0,
    "pickups": 20,
    "faabSpent": 933,
-   "h2h": "5-8",
-   "vsMedian": "2-11",
+   "h2h": "5-9",
+   "vsMedian": "2-12",
    "topPlayers": [
     {
      "player": "Trevor Lawrence",
      "pos": "QB",
-     "ptsWhileStarted": 263.7,
-     "starts": 12
+     "ptsWhileStarted": 272.9,
+     "starts": 13
     },
     {
      "player": "James Cook III",
      "pos": "RB",
-     "ptsWhileStarted": 234.6,
-     "starts": 12
+     "ptsWhileStarted": 261.3,
+     "starts": 13
     },
     {
      "player": "Parker Washington",
@@ -601,157 +601,157 @@
    "rank": 1,
    "lastWeek": 1,
    "team": "VillageRd Buttkickers",
-   "score": 89.2,
+   "score": 100,
    "record": 100,
    "scoring": 100,
    "form": 100,
-   "schedule": 28.1,
+   "schedule": null,
    "ppg": 141,
-   "last3ppg": 149,
-   "oppPpgLeft": 131.9
+   "last3ppg": 153.3,
+   "oppPpgLeft": null
   },
   {
    "rank": 2,
    "lastWeek": 3,
-   "team": "Intercourse Encroachment",
-   "score": 76.1,
-   "record": 90.9,
-   "scoring": 89.1,
-   "form": 55.5,
-   "schedule": 43.7,
-   "ppg": 137.5,
-   "last3ppg": 121.4,
-   "oppPpgLeft": 126.9
+   "team": "Smoketown Rumspringas",
+   "score": 76.7,
+   "record": 91.7,
+   "scoring": 75.7,
+   "form": 55.9,
+   "schedule": null,
+   "ppg": 132.8,
+   "last3ppg": 126.8,
+   "oppPpgLeft": null
   },
   {
    "rank": 3,
    "lastWeek": 2,
-   "team": "Smoketown Rumspringas",
-   "score": 62.6,
-   "record": 81.8,
-   "scoring": 71.9,
-   "form": 64.3,
-   "schedule": 0,
-   "ppg": 131.9,
-   "last3ppg": 126.9,
-   "oppPpgLeft": 141
+   "team": "Intercourse Encroachment",
+   "score": 72.4,
+   "record": 83.3,
+   "scoring": 81.2,
+   "form": 40.5,
+   "schedule": null,
+   "ppg": 134.7,
+   "last3ppg": 117.5,
+   "oppPpgLeft": null
   },
   {
    "rank": 4,
-   "lastWeek": 6,
-   "team": "Thatcher's Wackers",
-   "score": 58.6,
-   "record": 63.6,
-   "scoring": 45.3,
-   "form": 61.5,
-   "schedule": 75.5,
-   "ppg": 123.4,
-   "last3ppg": 125.2,
-   "oppPpgLeft": 116.7
+   "lastWeek": 5,
+   "team": "Cow Tippers",
+   "score": 71.7,
+   "record": 75,
+   "scoring": 59.3,
+   "form": 88.4,
+   "schedule": null,
+   "ppg": 127.3,
+   "last3ppg": 146.3,
+   "oppPpgLeft": null
   },
   {
    "rank": 5,
-   "lastWeek": 8,
-   "team": "Cow Tippers",
-   "score": 57.9,
-   "record": 63.6,
-   "scoring": 56.3,
-   "form": 87.4,
-   "schedule": 10.9,
-   "ppg": 126.9,
-   "last3ppg": 141.1,
-   "oppPpgLeft": 137.5
+   "lastWeek": 4,
+   "team": "Thatcher's Wackers",
+   "score": 67.5,
+   "record": 75,
+   "scoring": 57.7,
+   "form": 73.1,
+   "schedule": null,
+   "ppg": 126.8,
+   "last3ppg": 137.2,
+   "oppPpgLeft": null
   },
   {
    "rank": 6,
-   "lastWeek": 4,
-   "team": "The Bike slashers",
-   "score": 51,
-   "record": 54.5,
-   "scoring": 20.1,
-   "form": 63,
-   "schedule": 100,
-   "ppg": 115.3,
-   "last3ppg": 126.1,
-   "oppPpgLeft": 108.8
+   "lastWeek": 8,
+   "team": "Burnin  Ballers",
+   "score": 43.2,
+   "record": 66.7,
+   "scoring": 22.8,
+   "form": 43.9,
+   "schedule": null,
+   "ppg": 115,
+   "last3ppg": 119.5,
+   "oppPpgLeft": null
   },
   {
    "rank": 7,
-   "lastWeek": 5,
+   "lastWeek": 7,
    "team": "The Fishsticks",
-   "score": 43.9,
-   "record": 36.4,
-   "scoring": 29.6,
-   "form": 49.6,
-   "schedule": 85,
-   "ppg": 118.3,
-   "last3ppg": 117.8,
-   "oppPpgLeft": 113.6
+   "score": 40.5,
+   "record": 33.3,
+   "scoring": 34.4,
+   "form": 61.8,
+   "schedule": null,
+   "ppg": 118.9,
+   "last3ppg": 130.3,
+   "oppPpgLeft": null
   },
   {
    "rank": 8,
-   "lastWeek": 7,
-   "team": "Burnin  Ballers",
-   "score": 37.2,
-   "record": 54.5,
-   "scoring": 15,
-   "form": 25.2,
-   "schedule": 70.4,
-   "ppg": 113.6,
-   "last3ppg": 102.7,
-   "oppPpgLeft": 118.3
+   "lastWeek": 6,
+   "team": "The Bike slashers",
+   "score": 37.1,
+   "record": 58.3,
+   "scoring": 21,
+   "form": 33.3,
+   "schedule": null,
+   "ppg": 114.4,
+   "last3ppg": 113.2,
+   "oppPpgLeft": null
   },
   {
    "rank": 9,
    "lastWeek": 9,
    "team": "Manny's SexPistols",
-   "score": 35.2,
-   "record": 54.5,
-   "scoring": 24.5,
-   "form": 10.1,
-   "schedule": 54.7,
-   "ppg": 116.7,
-   "last3ppg": 93.3,
-   "oppPpgLeft": 123.4
+   "score": 35.3,
+   "record": 50,
+   "scoring": 30.9,
+   "form": 20.8,
+   "schedule": null,
+   "ppg": 117.7,
+   "last3ppg": 105.7,
+   "oppPpgLeft": null
   },
   {
    "rank": 10,
-   "lastWeek": 12,
-   "team": "Elam's Ramblers",
-   "score": 33.4,
-   "record": 36.4,
-   "scoring": 0.6,
-   "form": 46,
-   "schedule": 87.1,
-   "ppg": 109,
-   "last3ppg": 115.6,
-   "oppPpgLeft": 113
+   "lastWeek": 11,
+   "team": "Angry Mennonites",
+   "score": 25.4,
+   "record": 33.3,
+   "scoring": 23,
+   "form": 17.8,
+   "schedule": null,
+   "ppg": 115,
+   "last3ppg": 103.9,
+   "oppPpgLeft": null
   },
   {
    "rank": 11,
-   "lastWeek": 11,
-   "team": "Angry Mennonites",
-   "score": 24.9,
-   "record": 18.2,
-   "scoring": 12.9,
-   "form": 0,
-   "schedule": 99.4,
-   "ppg": 113,
-   "last3ppg": 87.1,
-   "oppPpgLeft": 109
+   "lastWeek": 10,
+   "team": "Elam's Ramblers",
+   "score": 23.3,
+   "record": 33.3,
+   "scoring": 6.7,
+   "form": 37.4,
+   "schedule": null,
+   "ppg": 109.6,
+   "last3ppg": 115.6,
+   "oppPpgLeft": null
   },
   {
    "rank": 12,
-   "lastWeek": 10,
+   "lastWeek": 12,
    "team": "The Pig  Killers",
-   "score": 15.3,
+   "score": 0,
    "record": 0,
    "scoring": 0,
-   "form": 16.5,
-   "schedule": 79.9,
-   "ppg": 108.8,
-   "last3ppg": 97.3,
-   "oppPpgLeft": 115.3
+   "form": 0,
+   "schedule": null,
+   "ppg": 107.3,
+   "last3ppg": 93.1,
+   "oppPpgLeft": null
   }
  ],
  "weeks": [
@@ -1638,9 +1638,296 @@
      "awayAboveMedian": true
     }
    ]
+  },
+  {
+   "week": 14,
+   "median": 131.5,
+   "high": {
+    "team": "Thatcher's Wackers",
+    "pts": 170.28
+   },
+   "low": {
+    "team": "The Pig  Killers",
+    "pts": 87.6
+   },
+   "games": [
+    {
+     "home": "The Bike slashers",
+     "away": "The Pig  Killers",
+     "score": "102.74-87.6",
+     "winner": "The Bike slashers",
+     "margin": 15.14,
+     "homeAboveMedian": false,
+     "awayAboveMedian": false
+    },
+    {
+     "home": "Elam's Ramblers",
+     "away": "Angry Mennonites",
+     "score": "116.58-142.04",
+     "winner": "Angry Mennonites",
+     "margin": 25.46,
+     "homeAboveMedian": false,
+     "awayAboveMedian": true
+    },
+    {
+     "home": "Burnin  Ballers",
+     "away": "The Fishsticks",
+     "score": "132.46-126.06",
+     "winner": "Burnin  Ballers",
+     "margin": 6.4,
+     "homeAboveMedian": true,
+     "awayAboveMedian": false
+    },
+    {
+     "home": "Thatcher's Wackers",
+     "away": "Manny's SexPistols",
+     "score": "170.28-131.02",
+     "winner": "Thatcher's Wackers",
+     "margin": 39.26,
+     "homeAboveMedian": true,
+     "awayAboveMedian": false
+    },
+    {
+     "home": "Intercourse Encroachment",
+     "away": "Cow Tippers",
+     "score": "97.88-131.98",
+     "winner": "Cow Tippers",
+     "margin": 34.1,
+     "homeAboveMedian": false,
+     "awayAboveMedian": true
+    },
+    {
+     "home": "Smoketown Rumspringas",
+     "away": "VillageRd Buttkickers",
+     "score": "144.08-141.14",
+     "winner": "Smoketown Rumspringas",
+     "margin": 2.94,
+     "homeAboveMedian": true,
+     "awayAboveMedian": true
+    }
+   ]
   }
  ],
  "recentWeeks": [
+  {
+   "week": 14,
+   "topPerformances": [
+    {
+     "team": "Burnin  Ballers",
+     "player": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "pts": 44.6
+    },
+    {
+     "team": "Angry Mennonites",
+     "player": "Josh Allen",
+     "pos": "QB",
+     "pts": 43.14
+    },
+    {
+     "team": "Thatcher's Wackers",
+     "player": "Chuba Hubbard",
+     "pos": "RB",
+     "pts": 41.5
+    },
+    {
+     "team": "Thatcher's Wackers",
+     "player": "Bryce Young",
+     "pos": "QB",
+     "pts": 39.18
+    },
+    {
+     "team": "Elam's Ramblers",
+     "player": "Jordan Love",
+     "pos": "QB",
+     "pts": 35.28
+    },
+    {
+     "team": "Angry Mennonites",
+     "player": "Jameson Williams",
+     "pos": "WR",
+     "pts": 32.5
+    },
+    {
+     "team": "VillageRd Buttkickers",
+     "player": "Jared Goff",
+     "pos": "QB",
+     "pts": 29.84
+    },
+    {
+     "team": "VillageRd Buttkickers",
+     "player": "Chris Olave",
+     "pos": "WR",
+     "pts": 28.6
+    }
+   ],
+   "duds": [
+    {
+     "team": "Burnin  Ballers",
+     "player": "DeVonta Smith",
+     "pos": "WR",
+     "pts": 0
+    },
+    {
+     "team": "The Pig  Killers",
+     "player": "Eli Raridon",
+     "pos": "TE",
+     "pts": 0
+    },
+    {
+     "team": "Elam's Ramblers",
+     "player": "Ameer Abdullah",
+     "pos": "RB",
+     "pts": 0.2
+    },
+    {
+     "team": "Thatcher's Wackers",
+     "player": "Audric Estime",
+     "pos": "RB",
+     "pts": 1
+    },
+    {
+     "team": "The Bike slashers",
+     "player": "AJ Barner",
+     "pos": "TE",
+     "pts": 2
+    }
+   ],
+   "teams": [
+    {
+     "team": "Elam's Ramblers",
+     "starterPts": 116.58,
+     "benchPts": 31.54,
+     "topStarter": [
+      "Jordan Love (QB) 35.28",
+      "Carnell Tate (WR) 24.2"
+     ],
+     "bestBench": "Jonathon Brooks (RB) 14.9",
+     "lowestFlexStarter": "Ameer Abdullah (RB) 0.2"
+    },
+    {
+     "team": "Smoketown Rumspringas",
+     "starterPts": 144.08,
+     "benchPts": 45.2,
+     "topStarter": [
+      "Chase Brown (RB) 21",
+      "Zay Flowers (WR) 20.3"
+     ],
+     "bestBench": "Jalen Coker (WR) 17",
+     "lowestFlexStarter": "Jonah Coleman (RB) 10.9"
+    },
+    {
+     "team": "Manny's SexPistols",
+     "starterPts": 131.02,
+     "benchPts": 62.42,
+     "topStarter": [
+      "Jakobi Meyers (WR) 23.8",
+      "Isaiah Likely (TE) 19.6"
+     ],
+     "bestBench": "Xavier Hutchinson (WR) 16.7",
+     "lowestFlexStarter": "Rashee Rice (WR) 5.5"
+    },
+    {
+     "team": "Intercourse Encroachment",
+     "starterPts": 97.88,
+     "benchPts": 43,
+     "topStarter": [
+      "Caleb Williams (QB) 23.88",
+      "Luther Burden III (WR) 15.6"
+     ],
+     "bestBench": "Cade Otton (TE) 21.5",
+     "lowestFlexStarter": "Mike Evans (WR) 2.8"
+    },
+    {
+     "team": "The Fishsticks",
+     "starterPts": 126.06,
+     "benchPts": 66.4,
+     "topStarter": [
+      "Amon-Ra St. Brown (WR) 25.2",
+      "Josh Jacobs (RB) 18.1"
+     ],
+     "bestBench": "Ted Hurst III (WR) 25.5",
+     "lowestFlexStarter": "Rhamondre Stevenson (RB) 7.5"
+    },
+    {
+     "team": "Angry Mennonites",
+     "starterPts": 142.04,
+     "benchPts": 56.4,
+     "topStarter": [
+      "Josh Allen (QB) 43.14",
+      "Jameson Williams (WR) 32.5"
+     ],
+     "bestBench": "Shedeur Sanders (QB) 17.7",
+     "lowestFlexStarter": "Keenan Allen (WR) 5.9"
+    },
+    {
+     "team": "VillageRd Buttkickers",
+     "starterPts": 141.14,
+     "benchPts": 73.06,
+     "topStarter": [
+      "Jared Goff (QB) 29.84",
+      "Chris Olave (WR) 28.6"
+     ],
+     "bestBench": "Sam Darnold (QB) 42.36",
+     "lowestFlexStarter": "Kyren Williams (RB) 3.5"
+    },
+    {
+     "team": "Cow Tippers",
+     "starterPts": 131.98,
+     "benchPts": 46.24,
+     "topStarter": [
+      "Brock Purdy (QB) 23.48",
+      "Ladd McConkey (WR) 18"
+     ],
+     "bestBench": "Cam Ward (QB) 25.54",
+     "lowestFlexStarter": "T.J. Hockenson (TE) 9.8"
+    },
+    {
+     "team": "Burnin  Ballers",
+     "starterPts": 132.46,
+     "benchPts": 27.9,
+     "topStarter": [
+      "Jaxon Smith-Njigba (WR) 44.6",
+      "Tony Pollard (RB) 24.8"
+     ],
+     "bestBench": "Kalif Raymond (WR) 15.5",
+     "lowestFlexStarter": "DeVonta Smith (WR) 0"
+    },
+    {
+     "team": "Thatcher's Wackers",
+     "starterPts": 170.28,
+     "benchPts": 56.38,
+     "topStarter": [
+      "Chuba Hubbard (RB) 41.5",
+      "Bryce Young (QB) 39.18"
+     ],
+     "bestBench": "Baker Mayfield (QB) 36.24",
+     "lowestFlexStarter": "Audric Estime (RB) 1"
+    },
+    {
+     "team": "The Bike slashers",
+     "starterPts": 102.74,
+     "benchPts": 53.3,
+     "topStarter": [
+      "Jonathan Taylor (RB) 25.5",
+      "Seahawks D/ST (D/ST) 17"
+     ],
+     "bestBench": "Anthony Richardson Sr. (QB) 33.5",
+     "lowestFlexStarter": "AJ Barner (TE) 2"
+    },
+    {
+     "team": "The Pig  Killers",
+     "starterPts": 87.6,
+     "benchPts": 16.6,
+     "topStarter": [
+      "James Cook III (RB) 26.7",
+      "Blake Corum (RB) 12.1"
+     ],
+     "bestBench": "Pat Freiermuth (TE) 9.2",
+     "lowestFlexStarter": "Eli Raridon (TE) 0"
+    }
+   ]
+  },
   {
    "week": 13,
    "topPerformances": [
@@ -2078,511 +2365,62 @@
      "lowestFlexStarter": "Colston Loveland (TE) -0.5"
     }
    ]
-  },
-  {
-   "week": 11,
-   "topPerformances": [
-    {
-     "team": "The Bike slashers",
-     "player": "Dak Prescott",
-     "pos": "QB",
-     "pts": 43.9
-    },
-    {
-     "team": "Smoketown Rumspringas",
-     "player": "Jonah Coleman",
-     "pos": "RB",
-     "pts": 36.9
-    },
-    {
-     "team": "Smoketown Rumspringas",
-     "player": "CeeDee Lamb",
-     "pos": "WR",
-     "pts": 31.2
-    },
-    {
-     "team": "Manny's SexPistols",
-     "player": "Patrick Mahomes",
-     "pos": "QB",
-     "pts": 30.96
-    },
-    {
-     "team": "The Bike slashers",
-     "player": "Ashton Jeanty",
-     "pos": "RB",
-     "pts": 29.4
-    },
-    {
-     "team": "Cow Tippers",
-     "player": "Brock Purdy",
-     "pos": "QB",
-     "pts": 28.2
-    },
-    {
-     "team": "Thatcher's Wackers",
-     "player": "Chuba Hubbard",
-     "pos": "RB",
-     "pts": 28
-    },
-    {
-     "team": "VillageRd Buttkickers",
-     "player": "Jahmyr Gibbs",
-     "pos": "RB",
-     "pts": 27.8
-    }
-   ],
-   "duds": [
-    {
-     "team": "The Fishsticks",
-     "player": "Juwan Johnson",
-     "pos": "TE",
-     "pts": 0
-    },
-    {
-     "team": "Angry Mennonites",
-     "player": "Brock Bowers",
-     "pos": "TE",
-     "pts": 0
-    },
-    {
-     "team": "Burnin  Ballers",
-     "player": "J.K. Dobbins",
-     "pos": "RB",
-     "pts": 0
-    },
-    {
-     "team": "Smoketown Rumspringas",
-     "player": "DK Metcalf",
-     "pos": "WR",
-     "pts": 1.2
-    },
-    {
-     "team": "Thatcher's Wackers",
-     "player": "Michael Mayer",
-     "pos": "TE",
-     "pts": 1.4
-    }
-   ],
-   "teams": [
-    {
-     "team": "Elam's Ramblers",
-     "starterPts": 116.4,
-     "benchPts": 34.2,
-     "topStarter": [
-      "DJ Moore (WR) 23.1",
-      "Antonio Williams (WR) 22.2"
-     ],
-     "bestBench": "Mike Gesicki (TE) 12.7",
-     "lowestFlexStarter": "Cam Skattebo (RB) 5.8"
-    },
-    {
-     "team": "Smoketown Rumspringas",
-     "starterPts": 144.4,
-     "benchPts": 24.8,
-     "topStarter": [
-      "Jonah Coleman (RB) 36.9",
-      "CeeDee Lamb (WR) 31.2"
-     ],
-     "bestBench": "Jalen Coker (WR) 8.7",
-     "lowestFlexStarter": "DK Metcalf (WR) 1.2"
-    },
-    {
-     "team": "Manny's SexPistols",
-     "starterPts": 93.96,
-     "benchPts": 23.96,
-     "topStarter": [
-      "Patrick Mahomes (QB) 30.96",
-      "Nico Collins (WR) 15.3"
-     ],
-     "bestBench": "Jayden Daniels (QB) 17.06",
-     "lowestFlexStarter": "Xavier Hutchinson (WR) 3.3"
-    },
-    {
-     "team": "Intercourse Encroachment",
-     "starterPts": 109.64,
-     "benchPts": 9.8,
-     "topStarter": [
-      "Javonte Williams (RB) 24.1",
-      "Mike Evans (WR) 23.9"
-     ],
-     "bestBench": "Brian Thomas Jr. (WR) 8.8",
-     "lowestFlexStarter": "Cade Otton (TE) 1.8"
-    },
-    {
-     "team": "The Fishsticks",
-     "starterPts": 88.46,
-     "benchPts": 31.88,
-     "topStarter": [
-      "C.J. Stroud (QB) 27.46",
-      "Amon-Ra St. Brown (WR) 14.7"
-     ],
-     "bestBench": "Fernando Mendoza (QB) 31.88",
-     "lowestFlexStarter": "Juwan Johnson (TE) 0"
-    },
-    {
-     "team": "Angry Mennonites",
-     "starterPts": 91.66,
-     "benchPts": 32.4,
-     "topStarter": [
-      "Jameson Williams (WR) 20.8",
-      "Malik Nabers (WR) 18.5"
-     ],
-     "bestBench": "Kenny Gainwell (RB) 9.9",
-     "lowestFlexStarter": "Brock Bowers (TE) 0"
-    },
-    {
-     "team": "VillageRd Buttkickers",
-     "starterPts": 128.06,
-     "benchPts": 40.98,
-     "topStarter": [
-      "Jahmyr Gibbs (RB) 27.8",
-      "Jared Goff (QB) 27.36"
-     ],
-     "bestBench": "Aaron Rodgers (QB) 17.98",
-     "lowestFlexStarter": "Chris Godwin Jr. (WR) 4.3"
-    },
-    {
-     "team": "Cow Tippers",
-     "starterPts": 116.4,
-     "benchPts": 46.1,
-     "topStarter": [
-      "Brock Purdy (QB) 28.2",
-      "Emmett Johnson (RB) 26.3"
-     ],
-     "bestBench": "Ladd McConkey (WR) 20.7",
-     "lowestFlexStarter": "Seth McGowan (RB) 2.2"
-    },
-    {
-     "team": "Burnin  Ballers",
-     "starterPts": 81.9,
-     "benchPts": 11.46,
-     "topStarter": [
-      "Derrick Henry (RB) 19.1",
-      "Bo Nix (QB) 13.5"
-     ],
-     "bestBench": "Daniel Jones (QB) 4.06",
-     "lowestFlexStarter": "J.K. Dobbins (RB) 0"
-    },
-    {
-     "team": "Thatcher's Wackers",
-     "starterPts": 134.26,
-     "benchPts": 20,
-     "topStarter": [
-      "Chuba Hubbard (RB) 28",
-      "Travis Kelce (TE) 25.4"
-     ],
-     "bestBench": "Bears D/ST (D/ST) 15",
-     "lowestFlexStarter": "Michael Mayer (TE) 1.4"
-    },
-    {
-     "team": "The Bike slashers",
-     "starterPts": 141.5,
-     "benchPts": 62.28,
-     "topStarter": [
-      "Dak Prescott (QB) 43.9",
-      "Ashton Jeanty (RB) 29.4"
-     ],
-     "bestBench": "Justice Hill (RB) 17.6",
-     "lowestFlexStarter": "Emeka Egbuka (WR) 3.8"
-    },
-    {
-     "team": "The Pig  Killers",
-     "starterPts": 100.04,
-     "benchPts": 23.6,
-     "topStarter": [
-      "Parker Washington (WR) 19.3",
-      "James Cook III (RB) 17.2"
-     ],
-     "bestBench": "Devaughn Vele (WR) 14.6",
-     "lowestFlexStarter": "Jordyn Tyson (WR) 2"
-    }
-   ]
   }
  ],
  "thisWeek": {
-  "week": 14,
+  "week": 15,
   "matchups": [
    {
-    "home": "The Bike slashers",
-    "away": "The Pig  Killers",
-    "livePoints": "102.74-68.5",
-    "projected": "102.74-96.84",
-    "allTimeHeadToHead": "Brandon 12-14 vs Todd",
-    "homeRecord": "13-13",
-    "awayRecord": "7-19"
-   },
-   {
-    "home": "Elam's Ramblers",
-    "away": "Angry Mennonites",
-    "livePoints": "116.38-142.04",
-    "projected": "118.93-142.04",
-    "allTimeHeadToHead": "Dwayne 12-14 vs Seth",
-    "homeRecord": "11-15",
-    "awayRecord": "9-17"
-   },
-   {
-    "home": "Burnin  Ballers",
-    "away": "The Fishsticks",
-    "livePoints": "132.46-126.06",
-    "projected": "132.46-126.06",
-    "allTimeHeadToHead": "Burnie 14-15 vs Chad",
-    "homeRecord": "13-13",
-    "awayRecord": "11-15"
-   },
-   {
-    "home": "Thatcher's Wackers",
-    "away": "Manny's SexPistols",
-    "livePoints": "170.28-97.82",
-    "projected": "170.28-123.87",
-    "allTimeHeadToHead": "Thatcher 17-17 vs Randy",
-    "homeRecord": "14-12",
-    "awayRecord": "13-13"
+    "home": "Cow Tippers",
+    "away": "Thatcher's Wackers",
+    "livePoints": "0-0",
+    "projected": "131.22-113.84",
+    "allTimeHeadToHead": "Doug 12-10 vs Thatcher",
+    "homeRecord": "16-12",
+    "awayRecord": "16-12"
    },
    {
     "home": "Intercourse Encroachment",
-    "away": "Cow Tippers",
-    "livePoints": "97.88-131.98",
-    "projected": "97.88-131.98",
-    "allTimeHeadToHead": "Bryan 8-10 vs Doug",
-    "homeRecord": "17-9",
-    "awayRecord": "14-12"
+    "away": "Burnin  Ballers",
+    "livePoints": "0-0",
+    "projected": "131.06-117.54",
+    "allTimeHeadToHead": "Bryan 8-11 vs Burnie",
+    "homeRecord": "17-11",
+    "awayRecord": "15-13"
    },
    {
-    "home": "Smoketown Rumspringas",
-    "away": "VillageRd Buttkickers",
-    "livePoints": "134.08-141.14",
-    "projected": "140.89-141.14",
-    "allTimeHeadToHead": "Roger 9-12 vs Scott",
-    "homeRecord": "16-10",
-    "awayRecord": "18-8"
+    "home": "The Bike slashers",
+    "away": "Manny's SexPistols",
+    "livePoints": "0-0",
+    "projected": "111.81-119.56",
+    "allTimeHeadToHead": "Brandon 8-14 vs Randy",
+    "homeRecord": "14-14",
+    "awayRecord": "13-15"
+   },
+   {
+    "home": "The Fishsticks",
+    "away": "Angry Mennonites",
+    "livePoints": "0-0",
+    "projected": "107.3-98.48",
+    "allTimeHeadToHead": "Chad 13-14 vs Seth",
+    "homeRecord": "11-17",
+    "awayRecord": "11-17"
+   },
+   {
+    "home": "Elam's Ramblers",
+    "away": "The Pig  Killers",
+    "livePoints": "0-0",
+    "projected": "112.49-100.47",
+    "allTimeHeadToHead": "Dwayne 12-17 vs Todd",
+    "homeRecord": "11-17",
+    "awayRecord": "7-21"
    }
   ],
-  "alreadyPlayedStandouts": [
-   {
-    "team": "Burnin  Ballers",
-    "player": "Jaxon Smith-Njigba",
-    "pos": "WR",
-    "pts": 44.6
-   },
-   {
-    "team": "Angry Mennonites",
-    "player": "Josh Allen",
-    "pos": "QB",
-    "pts": 43.14
-   },
-   {
-    "team": "Thatcher's Wackers",
-    "player": "Chuba Hubbard",
-    "pos": "RB",
-    "pts": 41.5
-   },
-   {
-    "team": "Thatcher's Wackers",
-    "player": "Bryce Young",
-    "pos": "QB",
-    "pts": 39.18
-   },
-   {
-    "team": "Elam's Ramblers",
-    "player": "Jordan Love",
-    "pos": "QB",
-    "pts": 35.28
-   },
-   {
-    "team": "Angry Mennonites",
-    "player": "Jameson Williams",
-    "pos": "WR",
-    "pts": 32.5
-   }
-  ],
-  "liveStatus": {
-   "asOf": "2026-12-14T11:42:01.934Z",
-   "currentMedian": 129,
-   "projectedMedian": 129,
-   "teams": [
-    {
-     "team": "Thatcher's Wackers",
-     "opponent": "Manny's SexPistols",
-     "pts": 170.3,
-     "proj": 170.3,
-     "vsCurrentMedian": 41.3,
-     "vsProjectedMedian": 41.3,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "Angry Mennonites",
-     "opponent": "Elam's Ramblers",
-     "pts": 142,
-     "proj": 142,
-     "vsCurrentMedian": 13,
-     "vsProjectedMedian": 13,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "VillageRd Buttkickers",
-     "opponent": "Smoketown Rumspringas",
-     "pts": 141.1,
-     "proj": 141.1,
-     "vsCurrentMedian": 12.1,
-     "vsProjectedMedian": 12.1,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "Smoketown Rumspringas",
-     "opponent": "VillageRd Buttkickers",
-     "pts": 134.1,
-     "proj": 140.9,
-     "vsCurrentMedian": 5.1,
-     "vsProjectedMedian": 11.9,
-     "startersFinished": 8,
-     "startersLeft": [
-      {
-       "player": "Jaguars D/ST",
-       "pos": "D/ST",
-       "nfl": "JAX",
-       "game": "vs PIT, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 6.8
-      }
-     ]
-    },
-    {
-     "team": "Burnin  Ballers",
-     "opponent": "The Fishsticks",
-     "pts": 132.5,
-     "proj": 132.5,
-     "vsCurrentMedian": 3.5,
-     "vsProjectedMedian": 3.5,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "Cow Tippers",
-     "opponent": "Intercourse Encroachment",
-     "pts": 132,
-     "proj": 132,
-     "vsCurrentMedian": 3,
-     "vsProjectedMedian": 3,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "The Fishsticks",
-     "opponent": "Burnin  Ballers",
-     "pts": 126.1,
-     "proj": 126.1,
-     "vsCurrentMedian": -2.9,
-     "vsProjectedMedian": -2.9,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "Manny's SexPistols",
-     "opponent": "Thatcher's Wackers",
-     "pts": 97.8,
-     "proj": 123.9,
-     "vsCurrentMedian": -31.2,
-     "vsProjectedMedian": -5.1,
-     "startersFinished": 7,
-     "startersLeft": [
-      {
-       "player": "Jaylen Warren",
-       "pos": "RB",
-       "nfl": "PIT",
-       "game": "@ JAX, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 13.4
-      },
-      {
-       "player": "Jakobi Meyers",
-       "pos": "WR",
-       "nfl": "JAX",
-       "game": "vs PIT, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 12.7
-      }
-     ]
-    },
-    {
-     "team": "Elam's Ramblers",
-     "opponent": "Angry Mennonites",
-     "pts": 116.4,
-     "proj": 118.9,
-     "vsCurrentMedian": -12.6,
-     "vsProjectedMedian": -10.1,
-     "startersFinished": 8,
-     "startersLeft": [
-      {
-       "player": "Ameer Abdullah",
-       "pos": "RB",
-       "nfl": "JAX",
-       "game": "vs PIT, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 2.6
-      }
-     ]
-    },
-    {
-     "team": "The Bike slashers",
-     "opponent": "The Pig  Killers",
-     "pts": 102.7,
-     "proj": 102.7,
-     "vsCurrentMedian": -26.3,
-     "vsProjectedMedian": -26.3,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "Intercourse Encroachment",
-     "opponent": "Cow Tippers",
-     "pts": 97.9,
-     "proj": 97.9,
-     "vsCurrentMedian": -31.1,
-     "vsProjectedMedian": -31.1,
-     "startersFinished": 9,
-     "startersLeft": []
-    },
-    {
-     "team": "The Pig  Killers",
-     "opponent": "The Bike slashers",
-     "pts": 68.5,
-     "proj": 96.8,
-     "vsCurrentMedian": -60.5,
-     "vsProjectedMedian": -32.2,
-     "startersFinished": 7,
-     "startersLeft": [
-      {
-       "player": "Trevor Lawrence",
-       "pos": "QB",
-       "nfl": "JAX",
-       "game": "vs PIT, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 18.7
-      },
-      {
-       "player": "Josh Cameron",
-       "pos": "WR",
-       "nfl": "JAX",
-       "game": "vs PIT, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 9.7
-      }
-     ]
-    }
-   ]
-  }
+  "alreadyPlayedStandouts": [],
+  "liveStatus": null
  },
  "nextWeek": {
-  "week": 15,
+  "week": 16,
   "matchups": []
  },
  "trades": [
@@ -2621,15 +2459,15 @@
       {
        "player": "Drake London (WR)",
        "from": "Elam's Ramblers",
-       "ptsForNewTeamSince": 58.5,
-       "startsSince": 3,
+       "ptsForNewTeamSince": 86.1,
+       "startsSince": 4,
        "ptsForOldTeamBefore": 123.6
       },
       {
        "player": "Travis Kelce (TE)",
        "from": "Elam's Ramblers",
-       "ptsForNewTeamSince": 47.9,
-       "startsSince": 4,
+       "ptsForNewTeamSince": 71.9,
+       "startsSince": 5,
        "ptsForOldTeamBefore": 90.2
       }
      ]
@@ -2664,8 +2502,8 @@
       {
        "player": "Jaylen Warren (RB)",
        "from": "Smoketown Rumspringas",
-       "ptsForNewTeamSince": 163.1,
-       "startsSince": 10,
+       "ptsForNewTeamSince": 172.5,
+       "startsSince": 11,
        "ptsForOldTeamBefore": 20
       }
      ]
@@ -2851,41 +2689,6 @@
    "dropped": [
     "Calvin Ridley (WR)"
    ]
-  },
-  {
-   "date": "2026-12-06",
-   "week": 13,
-   "type": "free agent",
-   "team": "The Pig  Killers",
-   "bid": 0,
-   "added": [
-    "Eli Raridon (TE)"
-   ],
-   "dropped": []
-  },
-  {
-   "date": "2026-12-06",
-   "week": 13,
-   "type": "free agent",
-   "team": "Cow Tippers",
-   "bid": 0,
-   "added": [
-    "Emanuel Wilson (RB)"
-   ],
-   "dropped": [
-    "Greg Dulcich (TE)"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "week": 13,
-   "type": "free agent",
-   "team": "The Pig  Killers",
-   "bid": 0,
-   "added": [
-    "Devin Singletary (RB)"
-   ],
-   "dropped": []
   }
  ],
  "biggestFaabBids": [
@@ -2998,15 +2801,23 @@
    "team": "The Fishsticks",
    "date": "2026-09-16",
    "bid": 8,
-   "ptsSinceAsStarter": 191.1,
-   "starts": 7
+   "ptsSinceAsStarter": 206.3,
+   "starts": 8
   },
   {
    "player": "Jordan Love (QB)",
    "team": "Elam's Ramblers",
    "date": "2026-10-14",
    "bid": 175,
-   "ptsSinceAsStarter": 158.5,
+   "ptsSinceAsStarter": 193.7,
+   "starts": 7
+  },
+  {
+   "player": "Bryce Young (QB)",
+   "team": "Thatcher's Wackers",
+   "date": "2026-09-16",
+   "bid": 0,
+   "ptsSinceAsStarter": 117.5,
    "starts": 6
   },
   {
@@ -3022,16 +2833,16 @@
    "team": "The Fishsticks",
    "date": "2026-09-23",
    "bid": 10,
-   "ptsSinceAsStarter": 97,
-   "starts": 7
+   "ptsSinceAsStarter": 110,
+   "starts": 8
   },
   {
    "player": "Braelon Allen (RB)",
    "team": "Elam's Ramblers",
    "date": "2026-09-16",
    "bid": 0,
-   "ptsSinceAsStarter": 93.8,
-   "starts": 6
+   "ptsSinceAsStarter": 102.1,
+   "starts": 7
   },
   {
    "player": "Emmett Johnson (RB)",
@@ -3042,20 +2853,12 @@
    "starts": 4
   },
   {
-   "player": "Bryce Young (QB)",
-   "team": "Thatcher's Wackers",
-   "date": "2026-09-16",
+   "player": "Bo Nix (QB)",
+   "team": "Burnin  Ballers",
+   "date": "2026-11-04",
    "bid": 0,
-   "ptsSinceAsStarter": 78.3,
-   "starts": 5
-  },
-  {
-   "player": "Caleb Douglas (WR)",
-   "team": "Cow Tippers",
-   "date": "2026-10-17",
-   "bid": 0,
-   "ptsSinceAsStarter": 66.8,
-   "starts": 6
+   "ptsSinceAsStarter": 80.8,
+   "starts": 4
   }
  ],
  "history": {
