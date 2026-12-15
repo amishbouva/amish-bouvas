@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-15T11:06:39.980Z",
+ "fetchedAt": "2026-12-15T14:33:37.873Z",
  "notes": [
   "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
   "The top 6 seeds make the playoffs. The regular season is 14 weeks.",
@@ -2374,7 +2374,7 @@
     "home": "Cow Tippers",
     "away": "Thatcher's Wackers",
     "livePoints": "0-0",
-    "projected": "131.22-113.84",
+    "projected": "137-127.26",
     "allTimeHeadToHead": "Doug 12-10 vs Thatcher",
     "homeRecord": "16-12",
     "awayRecord": "16-12"
@@ -2401,7 +2401,7 @@
     "home": "The Fishsticks",
     "away": "Angry Mennonites",
     "livePoints": "0-0",
-    "projected": "107.3-98.48",
+    "projected": "121.76-98.48",
     "allTimeHeadToHead": "Chad 13-14 vs Seth",
     "homeRecord": "11-17",
     "awayRecord": "11-17"
@@ -2410,7 +2410,7 @@
     "home": "Elam's Ramblers",
     "away": "The Pig  Killers",
     "livePoints": "0-0",
-    "projected": "112.49-100.47",
+    "projected": "126.7-100.47",
     "allTimeHeadToHead": "Dwayne 12-17 vs Todd",
     "homeRecord": "11-17",
     "awayRecord": "7-21"

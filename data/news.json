@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "label": "Tuesday Edition",
+      "week": 15,
+      "publishedAt": "2026-12-15T14:33:38.681Z",
+      "stories": [
+        {
+          "kicker": "Playoff cut",
+          "headline": "Burnie takes the last playoff spot with one Smith doing both jobs",
+          "dek": "Jaxon Smith-Njigba and DeVonta Smith averaged 22.3 points apiece in a 132.5–126.1 win over Chad.",
+          "body": [
+            "Before anybody offers DeVonta a contract, Jaxon had 44.6. DeVonta had 0.0. Kalif Raymond had 15.5 on Burnie’s bench, which means Burnie actually went out of his way to make this a fair fight. Chad, buddy, at some point you have to meet him halfway.",
+            "Burnie cleared the 131.5 median, finished 15-13 and shut out his brother Brandon by one game. Brandon beat Todd but missed the median with 102.7. That left Brandon seventh at 14-14 and Randy eighth at 13-15. Chad got 25.2 from Amon-Ra St. Brown and left an even bigger afternoon on the bench. Ted Hurst III scored 25.5 there. That’s a rotten way to lose by 6.4 to a man who essentially started a coat hanger at receiver.",
+            "Here’s the part Brandon should probably read somewhere private. Burnie went 6-8 against the median. Brandon went 7-7. Give both brothers the exact same opponent every week and Brandon’s the better team. Give Burnie an actual human being to play and he goes 9-5, a better head-to-head record than anybody else in the league. Even Scott, Roger and Bryan went 8-6. Burnie could walk into a room full of twelve guys, finish in the bottom half and still pick out the exact guy to ask for money.",
+            "As a wedding DJ, Burnie knows exactly how to handle this. Invite Brandon onto the floor, tell everybody what a special guy he is, then ask him to take his seat while the six people who are still in it keep dancing."
+          ]
+        },
+        {
+          "kicker": "Week 14 recap",
+          "headline": "Scott leaves a win over Roger sitting next to the Gatorade",
+          "dek": "Roger edged Scott 144.1–141.1 to finish second at 18-10, one game ahead of Bryan.",
+          "body": [
+            "Jared Goff gave Scott 29.8 points. Perfectly good quarterback performance. Unfortunately, Scott also provided seating for Sam Darnold, who scored 42.4. Chris Olave added 28.6 for Scott. That’s 58.4 between his two best starters, and Roger’s best was Chase Brown at 21.0. Zay Flowers came next at 20.3. Put Roger’s two biggest performances together and they still finish a point and change behind the guy Scott had holding everybody’s car keys.",
+            "Start Darnold and Scott wins by 9.6. Instead, Scott keeps the top seed at 19-9 and Bryan slips to third after losing to Doug. Bryan did contribute to his own demise. Doug beat him 132.0 to 97.9, with Brock Purdy putting up 23.5 and Ladd McConkey adding 18.0. Bryan got 2.8 from Mike Evans. You could give Bryan every last one of Darnold’s points on top of his full starting lineup and he’d still have finished behind Scott and Roger. There’s a limit to how much of this you can reasonably pin on the caterer. Bryan did have 21.5 from Cade Otton tucked away on his bench.",
+            "The top three all went 8-6 head-to-head. Against the median, Scott went 11-3, Roger 10-4 and Bryan 9-5. Fourteen weeks of picking opponents apart and the entire seating chart at the head table came down to how often each guy could beat an average assembled from the middle two scores.",
+            "Bryan owns pretzel franchises. Roger runs a pretzel stand. Somehow Scott’s the one who got to decide which of them got the better spot at the market."
+          ]
+        },
+        {
+          "kicker": "Last place",
+          "headline": "Todd gets a year off after going 2-12 against the median",
+          "dek": "The Pig Killers finished 7-21, four games behind the nearest teams, sealing the one-year suspension.",
+          "body": [
+            "Todd scored a league-low 87.6 in a loss to Brandon. Empty the bench, count all 16.6 points, waive every lineup rule for the man and he’s still 27.3 short of the median. James Cook III supplied 26.7. Blake Corum was second with 12.1. After that you’re down to the part of the receipt where Todd normally asks if you’d like to round up for charity.",
+            "The good news for Todd is that 104.2 would’ve beaten Brandon’s 102.7. Jonathan Taylor scored 25.5 for Brandon and the Seattle defense added 17.0. That defense alone beat everybody on Todd’s bench combined. Pat Freiermuth accounted for 9.2 of those bench points while Todd’s starting tight end, Eli Raridon, put up a beautifully symmetrical 0.0. Make the switch and Todd still loses. It’s comforting to know there was a correct answer available and it was also wrong.",
+            "Todd and Dwayne both finished 5-9 head-to-head. Dwayne went 6-8 against the median. Todd went 2-12. There’s the whole four-game gap between eleventh and twelfth. Five times this season, somebody got a personal invitation to play a team that finished in the top half twice all year and managed to lose. That’s five separate occasions on which the league should have demanded a written explanation. Out of respect for Todd’s privacy, those gentlemen should be required to spend the next year describing exactly how they did it.",
+            "Todd runs a meat stand. He knows exactly what you call a guy who has to put his thumb on the scale to beat 102.7."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-14",
       "date": "2026-12-14",
       "label": "Monday Edition",
