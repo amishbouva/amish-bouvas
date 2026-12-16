@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-15T14:33:37.873Z",
+ "fetchedAt": "2026-12-16T10:35:40.162Z",
  "notes": [
   "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
   "The top 6 seeds make the playoffs. The regular season is 14 weeks.",
@@ -190,8 +190,8 @@
    "pa": 1678.22,
    "streak": "W8",
    "trades": 1,
-   "pickups": 18,
-   "faabSpent": 930,
+   "pickups": 19,
+   "faabSpent": 960,
    "h2h": "8-6",
    "vsMedian": "10-4",
    "topPlayers": [
@@ -228,8 +228,8 @@
    "pa": 1750.2,
    "streak": "L1",
    "trades": 0,
-   "pickups": 27,
-   "faabSpent": 639,
+   "pickups": 29,
+   "faabSpent": 901,
    "h2h": "8-6",
    "vsMedian": "9-5",
    "topPlayers": [
@@ -304,8 +304,8 @@
    "pa": 1650.04,
    "streak": "W2",
    "trades": 1,
-   "pickups": 33,
-   "faabSpent": 990,
+   "pickups": 34,
+   "faabSpent": 1000,
    "h2h": "7-7",
    "vsMedian": "9-5",
    "topPlayers": [
@@ -342,8 +342,8 @@
    "pa": 1581.28,
    "streak": "W1",
    "trades": 0,
-   "pickups": 21,
-   "faabSpent": 550,
+   "pickups": 22,
+   "faabSpent": 750,
    "h2h": "9-5",
    "vsMedian": "6-8",
    "topPlayers": [
@@ -2374,7 +2374,7 @@
     "home": "Cow Tippers",
     "away": "Thatcher's Wackers",
     "livePoints": "0-0",
-    "projected": "137-127.26",
+    "projected": "135.87-129.74",
     "allTimeHeadToHead": "Doug 12-10 vs Thatcher",
     "homeRecord": "16-12",
     "awayRecord": "16-12"
@@ -2383,7 +2383,7 @@
     "home": "Intercourse Encroachment",
     "away": "Burnin  Ballers",
     "livePoints": "0-0",
-    "projected": "131.06-117.54",
+    "projected": "132.72-121.1",
     "allTimeHeadToHead": "Bryan 8-11 vs Burnie",
     "homeRecord": "17-11",
     "awayRecord": "15-13"
@@ -2392,7 +2392,7 @@
     "home": "The Bike slashers",
     "away": "Manny's SexPistols",
     "livePoints": "0-0",
-    "projected": "111.81-119.56",
+    "projected": "111.03-120.54",
     "allTimeHeadToHead": "Brandon 8-14 vs Randy",
     "homeRecord": "14-14",
     "awayRecord": "13-15"
@@ -2401,7 +2401,7 @@
     "home": "The Fishsticks",
     "away": "Angry Mennonites",
     "livePoints": "0-0",
-    "projected": "121.76-98.48",
+    "projected": "123.35-99.88",
     "allTimeHeadToHead": "Chad 13-14 vs Seth",
     "homeRecord": "11-17",
     "awayRecord": "11-17"
@@ -2410,14 +2410,940 @@
     "home": "Elam's Ramblers",
     "away": "The Pig  Killers",
     "livePoints": "0-0",
-    "projected": "126.7-100.47",
+    "projected": "127.72-100.75",
     "allTimeHeadToHead": "Dwayne 12-17 vs Todd",
     "homeRecord": "11-17",
     "awayRecord": "7-21"
    }
   ],
   "alreadyPlayedStandouts": [],
-  "liveStatus": null
+  "liveStatus": {
+   "asOf": "2026-12-16T10:35:33.522Z",
+   "currentMedian": 0,
+   "projectedMedian": 122.2,
+   "teams": [
+    {
+     "team": "Cow Tippers",
+     "opponent": "Thatcher's Wackers",
+     "pts": 0,
+     "proj": 135.9,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": 13.7,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Brock Purdy",
+       "pos": "QB",
+       "nfl": "SF",
+       "game": "@ LAC, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 28.5
+      },
+      {
+       "player": "Travis Etienne Jr.",
+       "pos": "RB",
+       "nfl": "NO",
+       "game": "@ TB, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13
+      },
+      {
+       "player": "Tyler Allgeier",
+       "pos": "RB",
+       "nfl": "ARI",
+       "game": "vs NYJ, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 10.1
+      },
+      {
+       "player": "Justin Jefferson",
+       "pos": "WR",
+       "nfl": "MIN",
+       "game": "vs DET, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20.7
+      },
+      {
+       "player": "Christian Watson",
+       "pos": "WR",
+       "nfl": "GB",
+       "game": "vs MIA, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 16.9
+      },
+      {
+       "player": "George Kittle",
+       "pos": "TE",
+       "nfl": "SF",
+       "game": "@ LAC, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.3
+      },
+      {
+       "player": "Ladd McConkey",
+       "pos": "WR",
+       "nfl": "LAC",
+       "game": "vs SF, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.2
+      },
+      {
+       "player": "T.J. Hockenson",
+       "pos": "TE",
+       "nfl": "MIN",
+       "game": "vs DET, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.7
+      },
+      {
+       "player": "Browns D/ST",
+       "pos": "D/ST",
+       "nfl": "CLE",
+       "game": "@ NYG, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.5
+      }
+     ]
+    },
+    {
+     "team": "Intercourse Encroachment",
+     "opponent": "Burnin  Ballers",
+     "pts": 0,
+     "proj": 132.7,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": 10.5,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Caleb Williams",
+       "pos": "QB",
+       "nfl": "CHI",
+       "game": "@ BUF, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20.1
+      },
+      {
+       "player": "Christian McCaffrey",
+       "pos": "RB",
+       "nfl": "SF",
+       "game": "@ LAC, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 21.9
+      },
+      {
+       "player": "Kenneth Walker III",
+       "pos": "RB",
+       "nfl": "KC",
+       "game": "vs NE, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 23.6
+      },
+      {
+       "player": "Tee Higgins",
+       "pos": "WR",
+       "nfl": "CIN",
+       "game": "@ CAR, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.3
+      },
+      {
+       "player": "Luther Burden III",
+       "pos": "WR",
+       "nfl": "CHI",
+       "game": "@ BUF, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.5
+      },
+      {
+       "player": "Dalton Kincaid",
+       "pos": "TE",
+       "nfl": "BUF",
+       "game": "vs CHI, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.8
+      },
+      {
+       "player": "Javonte Williams",
+       "pos": "RB",
+       "nfl": "DAL",
+       "game": "@ LAR, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 16
+      },
+      {
+       "player": "RJ Harvey",
+       "pos": "RB",
+       "nfl": "DEN",
+       "game": "@ LV, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.2
+      },
+      {
+       "player": "Raiders D/ST",
+       "pos": "D/ST",
+       "nfl": "LV",
+       "game": "vs DEN, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 3.4
+      }
+     ]
+    },
+    {
+     "team": "Thatcher's Wackers",
+     "opponent": "Cow Tippers",
+     "pts": 0,
+     "proj": 129.7,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": 7.5,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Baker Mayfield",
+       "pos": "QB",
+       "nfl": "TB",
+       "game": "vs NO, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 22.3
+      },
+      {
+       "player": "Breece Hall",
+       "pos": "RB",
+       "nfl": "NYJ",
+       "game": "@ ARI, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.1
+      },
+      {
+       "player": "Chuba Hubbard",
+       "pos": "RB",
+       "nfl": "CAR",
+       "game": "vs CIN, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 22.9
+      },
+      {
+       "player": "Khalil Shakir",
+       "pos": "WR",
+       "nfl": "BUF",
+       "game": "vs CHI, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.6
+      },
+      {
+       "player": "Drake London",
+       "pos": "WR",
+       "nfl": "ATL",
+       "game": "@ WSH, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.4
+      },
+      {
+       "player": "Trey McBride",
+       "pos": "TE",
+       "nfl": "ARI",
+       "game": "vs NYJ, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.4
+      },
+      {
+       "player": "Omar Cooper Jr.",
+       "pos": "WR",
+       "nfl": "NYJ",
+       "game": "@ ARI, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.9
+      },
+      {
+       "player": "Travis Kelce",
+       "pos": "TE",
+       "nfl": "KC",
+       "game": "vs NE, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.7
+      },
+      {
+       "player": "Steelers D/ST",
+       "pos": "D/ST",
+       "nfl": "PIT",
+       "game": "vs BAL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.4
+      }
+     ]
+    },
+    {
+     "team": "Elam's Ramblers",
+     "opponent": "The Pig  Killers",
+     "pts": 0,
+     "proj": 127.7,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": 5.5,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Jordan Love",
+       "pos": "QB",
+       "nfl": "GB",
+       "game": "vs MIA, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 25.6
+      },
+      {
+       "player": "Braelon Allen",
+       "pos": "RB",
+       "nfl": "NYJ",
+       "game": "@ ARI, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.4
+      },
+      {
+       "player": "D'Andre Swift",
+       "pos": "RB",
+       "nfl": "CHI",
+       "game": "@ BUF, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.5
+      },
+      {
+       "player": "Ja'Marr Chase",
+       "pos": "WR",
+       "nfl": "CIN",
+       "game": "@ CAR, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 22
+      },
+      {
+       "player": "DJ Moore",
+       "pos": "WR",
+       "nfl": "BUF",
+       "game": "vs CHI, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.2
+      },
+      {
+       "player": "Chig Okonkwo",
+       "pos": "TE",
+       "nfl": "WSH",
+       "game": "vs ATL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.3
+      },
+      {
+       "player": "Carnell Tate",
+       "pos": "WR",
+       "nfl": "TEN",
+       "game": "vs IND, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 17.2
+      },
+      {
+       "player": "Mike Gesicki",
+       "pos": "TE",
+       "nfl": "CIN",
+       "game": "@ CAR, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 6.9
+      },
+      {
+       "player": "Broncos D/ST",
+       "pos": "D/ST",
+       "nfl": "DEN",
+       "game": "@ LV, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.6
+      }
+     ]
+    },
+    {
+     "team": "The Fishsticks",
+     "opponent": "Angry Mennonites",
+     "pts": 0,
+     "proj": 123.4,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": 1.1,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "C.J. Stroud",
+       "pos": "QB",
+       "nfl": "HOU",
+       "game": "vs JAX, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 18.5
+      },
+      {
+       "player": "Quinshon Judkins",
+       "pos": "RB",
+       "nfl": "CLE",
+       "game": "@ NYG, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.5
+      },
+      {
+       "player": "Josh Jacobs",
+       "pos": "RB",
+       "nfl": "GB",
+       "game": "vs MIA, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 18.2
+      },
+      {
+       "player": "Garrett Wilson",
+       "pos": "WR",
+       "nfl": "NYJ",
+       "game": "@ ARI, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.4
+      },
+      {
+       "player": "KC Concepcion",
+       "pos": "WR",
+       "nfl": "CLE",
+       "game": "@ NYG, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.2
+      },
+      {
+       "player": "Sam Roush",
+       "pos": "TE",
+       "nfl": "CHI",
+       "game": "@ BUF, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 6.5
+      },
+      {
+       "player": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "nfl": "DET",
+       "game": "@ MIN, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 17.9
+      },
+      {
+       "player": "Rhamondre Stevenson",
+       "pos": "RB",
+       "nfl": "NE",
+       "game": "@ KC, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.8
+      },
+      {
+       "player": "Chiefs D/ST",
+       "pos": "D/ST",
+       "nfl": "KC",
+       "game": "vs NE, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.3
+      }
+     ]
+    },
+    {
+     "team": "Burnin  Ballers",
+     "opponent": "Intercourse Encroachment",
+     "pts": 0,
+     "proj": 121.1,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": -1.1,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Bo Nix",
+       "pos": "QB",
+       "nfl": "DEN",
+       "game": "@ LV, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 23.1
+      },
+      {
+       "player": "Derrick Henry",
+       "pos": "RB",
+       "nfl": "BAL",
+       "game": "@ PIT, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.8
+      },
+      {
+       "player": "Tony Pollard",
+       "pos": "RB",
+       "nfl": "TEN",
+       "game": "vs IND, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 21
+      },
+      {
+       "player": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "nfl": "SEA",
+       "game": "@ PHI, Sat 5:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 21.5
+      },
+      {
+       "player": "DeVonta Smith",
+       "pos": "WR",
+       "nfl": "PHI",
+       "game": "vs SEA, Sat 5:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.3
+      },
+      {
+       "player": "Kyle Pitts Sr.",
+       "pos": "TE",
+       "nfl": "ATL",
+       "game": "@ WSH, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.9
+      },
+      {
+       "player": "Tre Tucker",
+       "pos": "WR",
+       "nfl": "LV",
+       "game": "vs DEN, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.4
+      },
+      {
+       "player": "Kalif Raymond",
+       "pos": "WR",
+       "nfl": "CHI",
+       "game": "@ BUF, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.3
+      },
+      {
+       "player": "Panthers D/ST",
+       "pos": "D/ST",
+       "nfl": "CAR",
+       "game": "vs CIN, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 3.8
+      }
+     ]
+    },
+    {
+     "team": "Manny's SexPistols",
+     "opponent": "The Bike slashers",
+     "pts": 0,
+     "proj": 120.5,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": -1.7,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Patrick Mahomes",
+       "pos": "QB",
+       "nfl": "KC",
+       "game": "vs NE, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 22.4
+      },
+      {
+       "player": "Bijan Robinson",
+       "pos": "RB",
+       "nfl": "ATL",
+       "game": "@ WSH, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20.2
+      },
+      {
+       "player": "Jaylen Warren",
+       "pos": "RB",
+       "nfl": "PIT",
+       "game": "vs BAL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 16.2
+      },
+      {
+       "player": "Nico Collins",
+       "pos": "WR",
+       "nfl": "HOU",
+       "game": "vs JAX, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.4
+      },
+      {
+       "player": "Rashee Rice",
+       "pos": "WR",
+       "nfl": "KC",
+       "game": "vs NE, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.6
+      },
+      {
+       "player": "Isaiah Likely",
+       "pos": "TE",
+       "nfl": "NYG",
+       "game": "vs CLE, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.7
+      },
+      {
+       "player": "Jakobi Meyers",
+       "pos": "WR",
+       "nfl": "JAX",
+       "game": "@ HOU, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 10.3
+      },
+      {
+       "player": "Dylan Sampson",
+       "pos": "RB",
+       "nfl": "CLE",
+       "game": "@ NYG, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.9
+      },
+      {
+       "player": "Buccaneers D/ST",
+       "pos": "D/ST",
+       "nfl": "TB",
+       "game": "vs NO, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.9
+      }
+     ]
+    },
+    {
+     "team": "The Bike slashers",
+     "opponent": "Manny's SexPistols",
+     "pts": 0,
+     "proj": 111,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": -11.2,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Fernando Mendoza",
+       "pos": "QB",
+       "nfl": "LV",
+       "game": "vs DEN, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 17.1
+      },
+      {
+       "player": "Jonathan Taylor",
+       "pos": "RB",
+       "nfl": "IND",
+       "game": "@ TEN, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20.3
+      },
+      {
+       "player": "Ashton Jeanty",
+       "pos": "RB",
+       "nfl": "LV",
+       "game": "vs DEN, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.4
+      },
+      {
+       "player": "Emeka Egbuka",
+       "pos": "WR",
+       "nfl": "TB",
+       "game": "vs NO, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12
+      },
+      {
+       "player": "Josh Downs",
+       "pos": "WR",
+       "nfl": "KC",
+       "game": "vs NE, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.8
+      },
+      {
+       "player": "AJ Barner",
+       "pos": "TE",
+       "nfl": "SEA",
+       "game": "@ PHI, Sat 5:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.3
+      },
+      {
+       "player": "Aaron Jones Sr.",
+       "pos": "RB",
+       "nfl": "MIN",
+       "game": "vs DET, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 10.5
+      },
+      {
+       "player": "Justice Hill",
+       "pos": "RB",
+       "nfl": "BAL",
+       "game": "@ PIT, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.3
+      },
+      {
+       "player": "Seahawks D/ST",
+       "pos": "D/ST",
+       "nfl": "SEA",
+       "game": "@ PHI, Sat 5:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.3
+      }
+     ]
+    },
+    {
+     "team": "The Pig  Killers",
+     "opponent": "Elam's Ramblers",
+     "pts": 0,
+     "proj": 100.8,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": -21.5,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Trevor Lawrence",
+       "pos": "QB",
+       "nfl": "JAX",
+       "game": "@ HOU, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 19.9
+      },
+      {
+       "player": "James Cook III",
+       "pos": "RB",
+       "nfl": "BUF",
+       "game": "vs CHI, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 18.9
+      },
+      {
+       "player": "Blake Corum",
+       "pos": "RB",
+       "nfl": "LAR",
+       "game": "vs DAL, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20.4
+      },
+      {
+       "player": "Mack Hollins",
+       "pos": "WR",
+       "nfl": "NE",
+       "game": "@ KC, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.8
+      },
+      {
+       "player": "Josh Cameron",
+       "pos": "WR",
+       "nfl": "JAX",
+       "game": "@ HOU, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 5.5
+      },
+      {
+       "player": "Eli Raridon",
+       "pos": "TE",
+       "nfl": "NE",
+       "game": "@ KC, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 6
+      },
+      {
+       "player": "Jaylen Waddle",
+       "pos": "WR",
+       "nfl": "DEN",
+       "game": "@ LV, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.3
+      },
+      {
+       "player": "Jordyn Tyson",
+       "pos": "WR",
+       "nfl": "NO",
+       "game": "@ TB, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.3
+      },
+      {
+       "player": "Texans D/ST",
+       "pos": "D/ST",
+       "nfl": "HOU",
+       "game": "vs JAX, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 4.8
+      }
+     ]
+    },
+    {
+     "team": "Angry Mennonites",
+     "opponent": "The Fishsticks",
+     "pts": 0,
+     "proj": 99.9,
+     "vsCurrentMedian": 0,
+     "vsProjectedMedian": -22.3,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Josh Allen",
+       "pos": "QB",
+       "nfl": "BUF",
+       "game": "vs CHI, Sat 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 25.1
+      },
+      {
+       "player": "Saquon Barkley",
+       "pos": "RB",
+       "nfl": "PHI",
+       "game": "vs SEA, Sat 5:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.6
+      },
+      {
+       "player": "Isiah Pacheco",
+       "pos": "RB",
+       "nfl": "DET",
+       "game": "@ MIN, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 2
+      },
+      {
+       "player": "Jameson Williams",
+       "pos": "WR",
+       "nfl": "DET",
+       "game": "@ MIN, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.4
+      },
+      {
+       "player": "Stefon Diggs",
+       "pos": "WR",
+       "nfl": "WSH",
+       "game": "vs ATL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.2
+      },
+      {
+       "player": "Brock Bowers",
+       "pos": "TE",
+       "nfl": "LV",
+       "game": "vs DEN, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.6
+      },
+      {
+       "player": "Deebo Samuel Sr.",
+       "pos": "WR",
+       "nfl": "SF",
+       "game": "@ LAC, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.5
+      },
+      {
+       "player": "Keenan Allen",
+       "pos": "WR",
+       "nfl": "SF",
+       "game": "@ LAC, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.6
+      },
+      {
+       "player": "Bengals D/ST",
+       "pos": "D/ST",
+       "nfl": "CIN",
+       "game": "@ CAR, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 4.9
+      }
+     ]
+    }
+   ]
+  }
  },
  "nextWeek": {
   "week": 16,
@@ -2512,6 +3438,69 @@
   }
  ],
  "recentPickups": [
+  {
+   "date": "2026-12-16",
+   "week": 15,
+   "type": "waiver claim",
+   "team": "Burnin  Ballers",
+   "bid": 200,
+   "added": [
+    "Justin Herbert (QB)"
+   ],
+   "dropped": [
+    "Bam Knight (RB)"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "week": 15,
+   "type": "waiver claim",
+   "team": "Intercourse Encroachment",
+   "bid": 161,
+   "added": [
+    "Sean Tucker (RB)"
+   ],
+   "dropped": [
+    "Brian Thomas Jr. (WR)"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "week": 15,
+   "type": "waiver claim",
+   "team": "Intercourse Encroachment",
+   "bid": 101,
+   "added": [
+    "Jets D/ST (D/ST)"
+   ],
+   "dropped": [
+    "Eagles D/ST (D/ST)"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "week": 15,
+   "type": "waiver claim",
+   "team": "Smoketown Rumspringas",
+   "bid": 30,
+   "added": [
+    "Adonai Mitchell (WR)"
+   ],
+   "dropped": []
+  },
+  {
+   "date": "2026-12-16",
+   "week": 15,
+   "type": "waiver claim",
+   "team": "Thatcher's Wackers",
+   "bid": 10,
+   "added": [
+    "Raheim Sanders (RB)"
+   ],
+   "dropped": [
+    "Bears D/ST (D/ST)"
+   ]
+  },
   {
    "date": "2026-12-13",
    "week": 14,
