@@ -1,6 +1,52 @@
 {
   "editions": [
     {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "label": "Thursday Edition",
+      "week": 15,
+      "publishedAt": "2026-12-17T10:29:09.316Z",
+      "stories": [
+        {
+          "kicker": "Playoff rivalry",
+          "headline": "Doug and Thatcher agree on everything until somebody opens the trophy case",
+          "dek": "The fourth and fifth seeds spent $1,000 apiece to finish 7-7 head-to-head and 9-5 against the median.",
+          "body": [
+            "Through 14 weeks, Doug outscored Thatcher by 7.4 points. That’s about half a point a week. Doug would ordinarily ask for at least that many strokes per hole.",
+            "They even found different ways to get to 16 wins, with Doug making 31 pickups and Thatcher making 35. Even their all-time series is close. Doug leads 12-10. Give Thatcher one of Doug’s wins and they’re dead even there, too. Fortunately for Doug, the only guy around here willing to give Thatcher everything he asks for is Dwayne.",
+            "On November 11, Thatcher sent D’Andre Swift and TreVeyon Henderson to Dwayne for Drake London and Travis Kelce. London has put up 86.1 points in four starts for Thatcher. Kelce has added 71.9 in five. Dwayne got 44.6 from Swift and hasn’t started Henderson. If you’re wondering why Dwayne’s texts show up green, that’s the little light that tells Thatcher the ATM is working.",
+            "Doug made no trades. His biggest scorer, Brock Purdy, needed just nine starts to pile up 282.7 points. Thatcher’s leader, Chuba Hubbard, had 313.5 in 13. Purdy averaged 31.4 per start to Hubbard’s 24.1. That’s a pretty good argument for letting Doug pick your quarterback and having Thatcher handle any negotiations involving a man who hangs drywall.",
+            "Then December rolls around. Doug has 11 playoff wins in 12 previous trips and titles in 2015 and 2021. Thatcher has four wins in seven trips and one runner-up finish.",
+            "Somewhere in Thatcher’s house there’s a perfectly good bottle of champagne old enough to complain about Randy’s luck."
+          ]
+        },
+        {
+          "kicker": "Trade desk",
+          "headline": "Randy beats Roger by 159.8 points in a contest he’ll have all winter to enjoy",
+          "dek": "Jaylen Warren made 11 starts for eighth-place Randy after the September trade with second-seeded Roger.",
+          "body": [
+            "Warren delivered 172.5 points for Randy. Roger got 12.7 in two starts from Jadarian Price. That’s a spectacular return for Randy, who won the last two championships and missed this year’s playoffs at 13-15.",
+            "Warren finished second on Randy’s team in points as a starter. Only Bijan Robinson, with 263.1, gave him more. Nico Collins made exactly as many starts as Warren and came up 3.2 points short. Roger handed over a guy who walked into the defending champion’s lineup in late September and wound up practically running the place.",
+            "Price scored 12.8 for Randy before the deal. He scored 12.7 for Roger afterward. You have to admire the consistency. Roger could’ve stayed home, looked at the original receipt and gotten within a tenth of a point of knowing exactly how badly he was about to get hosed.",
+            "Luckily for Roger, Joe Burrow and CeeDee Lamb put up 659.8 points between them in 13 starts apiece. Throw in Tetairoa McMillan’s 206.3 and you’ve got three guys who could carry Roger through a lot of questionable decisions. They’ll need to. In five previous playoff trips Roger went 1-5. At that rate, the next time somebody offers him a running back named Price, he ought to ask if it’s possible to get a postseason win instead.",
+            "Roger finished 18-10, five games ahead of the guy who cleaned him out. The man was drafting two fantasy teams at once and still had the presence of mind to send Warren somewhere he couldn’t hurt him in December."
+          ]
+        },
+        {
+          "kicker": "Roster management",
+          "headline": "Scott leaves $875 in the till and takes the top seed",
+          "dek": "Nine pickups and zero trades were enough for Scott to lead the league with 1,973.9 points.",
+          "body": [
+            "Scott made fewer pickups than anybody. Dwayne made 39, spent the full $1,000 and finished 11th. Scott got 366.4 points out of 12 starts from Jahmyr Gibbs alone.",
+            "Gibbs averaged 30.5 points per start. Jared Goff and Bucky Irving chipped in 299.1 and 247.9 respectively. Put those three together and you get 913.4 points. Scott could spend Sunday morning carefully weighing his options or he could hit three buttons with the end of a spatula and get on with the lunch rush.",
+            "Consider what his little brothers went through. Doug made 31 pickups and spent $1,000. Todd made 20 and spent $933. Between them they made 51 pickups to finish a combined 23-33. Scott won 19 games all by himself. The next time those two leave him off a golf trip, they might want to make sure he can’t get into their fantasy accounts while they’re gone.",
+            "Scott’s playoff record gives the rest of the field some hope. He’s won 13 postseason games in 11 previous trips, with championships in 2010 and 2017. He’s also finished second four times. Apparently there is one situation where you can count on Scott to pick up the check and it’s when somebody else is holding the trophy.",
+            "With a 19-9 record, Scott finished a game clear of Roger. The boys at the farmers market like to joke that Scott’s the richest guy in the league. Imagine how much richer he’d be if he could get Dwayne to walk past the food truck 39 times with a thousand dollars that expire."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16",
       "date": "2026-12-16",
       "label": "Wednesday Edition",
