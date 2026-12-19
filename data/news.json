@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "label": "Saturday Edition",
+      "week": 15,
+      "publishedAt": "2026-12-19T15:15:26.659Z",
+      "stories": [
+        {
+          "kicker": "Game of the week",
+          "headline": "Doug leads by 49.7 and still has to spend Monday rooting for a dropped pass",
+          "dek": "Thatcher’s Wackers are projected to edge the Cow Tippers 129.8 to 129.6 in the playoffs.",
+          "body": [
+            "Doug has 49.7 points so far. Thatcher has zero, all his starters left and, in a devastating blow to his plans for the weekend, absolutely no grounds for a complaint.",
+            "Khalil Shakir goes Saturday night. Travis Kelce goes Monday night, when Doug will be out of starters. Both project for 11.7. That leaves seven guys in the middle to try to ruin Doug’s Christmas. Baker Mayfield and Chuba Hubbard alone are projected for 45.1. Give those two their numbers and Shakir his, and there goes the entire lead with enough left over to tip the guy who carried it out.",
+            "Doug’s best shot at getting some sleep Monday is Justin Jefferson, projected for 20.7. Christian Watson adds another 16.9 on paper. Down at the other end of the lineup, the Browns and Steelers defenses each project for 7.4. Imagine trying to explain to a roomful of adults that you need Cleveland to be just a tiny bit more responsible than Pittsburgh.",
+            "Drake London and Trey McBride are each pegged at 15.4 for Thatcher. Even the projections are coming in pairs now, like animals boarding an ark to escape the flood of texts if he loses. Then there’s T.J. Hockenson. Doug’s tight end projects for exactly the same 11.7 as Kelce. The difference is that Thatcher gets to watch Hockenson knowing he still has Kelce. Doug gets to watch Kelce knowing his only remaining move is to stand up and watch from closer to the television. By the fourth quarter the man could be inside the set batting balls down himself."
+          ]
+        },
+        {
+          "kicker": "Playoff preview",
+          "headline": "Burnie needs a big Saturday before Bryan gets hold of the microphone",
+          "dek": "Bryan leads 30.7 to zero so far and still has three starters in Saturday night’s Chicago–Buffalo game.",
+          "body": [
+            "Jaxon Smith-Njigba and DeVonta Smith project for a combined 36.6 in Seattle’s game at Philadelphia. That would put Burnie ahead if Bryan’s score holds. That’s the beauty of having a receiver on each side. Every time somebody catches a pass, Burnie gets to spend a lovely little fraction of a second believing it’s his guy. Then they show the jersey.",
+            "Then Bryan gets Caleb Williams, Luther Burden III and Dalton Kincaid, projected for 40.4 between them. Burnie counters with Kalif Raymond at 8.3. The particularly nasty part is the Williams and Burden combination. One touchdown pass from Caleb to Luther and Bryan gets paid twice. A touchdown pass from Caleb to anybody else and Burnie gets to experience what now qualifies as good news.",
+            "Even a big night from Raymond leaves Burnie with a timing problem. Bo Nix and Tony Pollard project for 44.1 between them, but once Burnie’s done, Bryan still gets Kenneth Walker III on Monday. Walker’s projection of 23.6 is half a point better than Burnie’s highest projection, which belongs to Nix. To get a feel for the size of the job, take Walker out of Bryan’s projected 148.3 entirely. That leaves 124.7. Burnie’s whole lineup projects for 121.8. The poor guy could get his wish, have Bryan unplug the entire sound system a day early and still lose by almost a field goal.",
+            "The wedding DJ knows the drill. You finally get everybody on their feet and here comes an older gentleman with a guitar who’s written something for the occasion."
+          ]
+        },
+        {
+          "kicker": "Lineup watch",
+          "headline": "Seth leads Chad by 4.2 with one thumb still to play",
+          "dek": "The Angry Mennonites are up 12.8 to 8.6 so far, but the Fishsticks are projected to win 118.9 to 88.7.",
+          "body": [
+            "Josh Allen projects for 25.2 Saturday night. Sunday starter Isiah Pacheco projects for zero. Both teams finished 11-17, so this is a rare opportunity for Seth to beat somebody by simply remembering which league he’s in.",
+            "Saquon Barkley goes Saturday too. Give him his projected 8.6 and Allen his 25.2 and Seth would be sitting on 46.6 before Chad gets another starter on the field. That’s a pretty healthy lead to take into Sunday against a man whose Wi-Fi struggled to get a Phillies game all the way through the fantasy draft.",
+            "Unfortunately for Seth, the little spinning circle is going to clear eventually. C.J. Stroud, Josh Jacobs and Amon-Ra St. Brown project for 54.5 combined. Chad could get all the way past that hypothetical 46.6 with those three alone, even if you confiscated the 8.6 he already has. And he’d still have five guys left, including the Chiefs defense on Monday night.",
+            "Pacheco is scheduled for a Sunday game at Minnesota. A zero projection doesn’t guarantee a zero. It does seem worth opening the app for a peek, especially since Seth and Todd, who disagree on practically everything, have somehow settled on the same lineup strategy. Todd has a zero next to Trevor Lawrence at quarterback. Somewhere in the menu is a button that could end this beautiful moment of bipartisan cooperation. Seth blamed a stray finger for his draft lottery vote. If that finger happens to wander across the screen again this weekend, somebody steer it toward the bench."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17",
       "date": "2026-12-17",
       "label": "Thursday Edition",
