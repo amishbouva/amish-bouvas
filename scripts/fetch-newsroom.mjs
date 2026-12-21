@@ -4,6 +4,7 @@
 // history from past seasons. Run by the Newsroom workflow before each edition.
 import fs from "node:fs";
 import { computePower } from "./power.mjs";
+import { isPostseason, newspaperMatchup } from "./newsroom-scope.mjs";
 
 const cfg = JSON.parse(fs.readFileSync("data/league.json", "utf8"));
 const { id: LEAGUE_ID, season: SEASON } = cfg.league;
@@ -85,11 +86,22 @@ const teams = a.teams.map((t) => {
   teamById[t.id] = row;
   return row;
 });
+const qualifierIds = new Set(teams.filter((t) => t.seed > 0 && t.seed <= PLAYOFF_TEAMS).map((t) => t.id));
+const postseason = isPostseason(CUR, REG);
+const inCoverage = (m) => newspaperMatchup(m, REG, qualifierIds);
 const tname = (id) => (teamById[id] ? teamById[id].name : id === 0 ? "free agency" : `team ${id}`);
 
 // Weekly results, medians and head-to-head / median splits
 const finished = a.schedule.filter((m) => m.winner !== "UNDECIDED" && m.away && m.matchupPeriodId <= REG);
 const lastWeek = finished.reduce((mx, m) => Math.max(mx, m.matchupPeriodId), 0);
+const playoffGames = a.schedule.filter((m) => isPostseason(m.matchupPeriodId, REG) && inCoverage(m));
+const playoffResults = playoffGames.filter((m) =>
+  m.winner === "HOME" || m.winner === "AWAY" || m.winner === "TIE"
+);
+const completedPlayoffWeeks = [...new Set(playoffGames.map((m) => m.matchupPeriodId))]
+  .filter((w) => w <= CUR && playoffGames.filter((m) => m.matchupPeriodId === w)
+    .every((m) => playoffResults.includes(m)));
+const lastFinishedWeek = Math.max(lastWeek, ...completedPlayoffWeeks);
 const split = Object.fromEntries(teams.map((t) => [t.id, { h2h: [0, 0, 0], med: [0, 0] }]));
 const weeks = [];
 for (let w = 1; w <= lastWeek; w++) {
@@ -147,16 +159,18 @@ async function boxWeek(w) {
   const d = await get(`${leagueUrl(SEASON)}?view=mMatchupScore&view=mScoreboard&scoringPeriodId=${w}`, { schedule: { filterMatchupPeriodIds: { value: [w] } } });
   const out = {};
   for (const m of d.schedule || []) {
-    if (m.matchupPeriodId !== w) continue;
+    if (m.matchupPeriodId !== w || (isPostseason(w, REG) && !inCoverage(m))) continue;
     for (const side of [m.home, m.away]) if (side) out[side.teamId] = readRoster(side);
   }
   return out;
 }
 const box = {};
-for (let w = 1; w <= Math.max(lastWeek, CUR); w++) {
-  if (w > REG && w > lastWeek) break;
-  box[w] = await boxWeek(w);
-}
+const boxWeeks = new Set([
+  ...Array.from({ length: Math.min(Math.max(lastWeek, CUR), REG) }, (_, i) => i + 1),
+  ...completedPlayoffWeeks,
+  ...(postseason && playoffGames.some((m) => m.matchupPeriodId === CUR) ? [CUR] : []),
+]);
+for (const w of boxWeeks) box[w] = await boxWeek(w);
 const started = (p) => p.slot !== BENCH && p.slot !== IR;
 
 // Season contributors: points each player scored in a team's starting lineup
@@ -207,7 +221,8 @@ function weekDetail(w) {
   };
 }
 const recentWeeks = [];
-for (let w = lastWeek; w >= Math.max(1, lastWeek - 2); w--) recentWeeks.push(weekDetail(w));
+for (const w of [...new Set([...completedPlayoffWeeks, ...weeks.map((row) => row.week)])]
+  .sort((a, b) => b - a).slice(0, 3)) recentWeeks.push(weekDetail(w));
 
 // ---------- Transactions ----------
 const moves = [];
@@ -557,7 +572,7 @@ assumed2004PlayoffWins: playoffStatsByName[t.manager]?.assumed2004Wins ?? 0,
 // ---------- This week and what's next ----------
 const liveSide = (s) => ({ pts: r2(s.totalPointsLive ?? s.totalPoints), proj: r2(s.totalProjectedPointsLive ?? s.totalProjectedPoints) });
 const thisWeek = (live.schedule || [])
-  .filter((m) => m.matchupPeriodId === CUR && m.away)
+  .filter((m) => m.matchupPeriodId === CUR && inCoverage(m))
   .map((m) => {
     const hs = liveSide(m.home), as = liveSide(m.away);
     return {
@@ -570,7 +585,7 @@ const thisWeek = (live.schedule || [])
       awayRecord: teamById[m.away.teamId].record,
     };
   });
-const thisWeekPlayed = CUR > lastWeek && box[CUR] ? weekDetail(CUR).topPerformances.filter((p) => p.pts > 0).slice(0, 6) : [];
+const thisWeekPlayed = CUR > lastFinishedWeek && box[CUR] ? weekDetail(CUR).topPerformances.filter((p) => p.pts > 0).slice(0, 6) : [];
 
 // Where the week stands and who's still to play (for the Monday edition): from data/lineups.json,
 // which the newsroom workflow writes just before this script. Left out if it's missing or stale.
@@ -578,30 +593,34 @@ let liveStatus = null;
 try {
   const L = JSON.parse(fs.readFileSync("data/lineups.json", "utf8"));
   if (L && L.week === CUR && Array.isArray(L.games) && L.games.length) {
-    const sides = L.games.flatMap((g) => [g.h, g.a]);
+    const currentPair = new Set((live.schedule || []).filter((m) => m.matchupPeriodId === CUR && inCoverage(m))
+      .flatMap((m) => [`${m.home.teamId}:${m.away.teamId}`, `${m.away.teamId}:${m.home.teamId}`]));
+    const games = postseason ? L.games.filter((g) => currentPair.has(`${g.h.id}:${g.a.id}`)) : L.games;
+    const sides = games.flatMap((g) => [g.h, g.a]);
     const medianOf = (vals) => {
       const s = vals.slice().sort((x, y) => y - x);
       const h = Math.floor(s.length / 2);
       return r1((s[h - 1] + s[h]) / 2);
     };
-    const curMed = medianOf(sides.map((s) => s.pts));
-    const projMed = medianOf(sides.map((s) => s.proj));
+    const curMed = postseason ? null : medianOf(sides.map((s) => s.pts));
+    const projMed = postseason ? null : medianOf(sides.map((s) => s.proj));
     const kick = (ms) => (ms ? new Date(ms).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" }) : null);
     const left = (p) => p.g === "pre" || p.g === "in";
     const opponentOf = {};
-    for (const g of L.games) { opponentOf[g.h.id] = g.a.id; opponentOf[g.a.id] = g.h.id; }
-    liveStatus = {
+    for (const g of games) { opponentOf[g.h.id] = g.a.id; opponentOf[g.a.id] = g.h.id; }
+    if (sides.length) liveStatus = {
       asOf: L.fetchedAt,
-      currentMedian: curMed,
-      projectedMedian: projMed,
+      ...(!postseason && { currentMedian: curMed, projectedMedian: projMed }),
       teams: sides
         .map((s) => ({
           team: tname(s.id),
           opponent: tname(opponentOf[s.id]),
           pts: r1(s.pts),
           proj: r1(s.proj),
-          vsCurrentMedian: r1(s.pts - curMed),
-          vsProjectedMedian: r1(s.proj - projMed),
+          ...(!postseason && {
+            vsCurrentMedian: r1(s.pts - curMed),
+            vsProjectedMedian: r1(s.proj - projMed),
+          }),
           startersFinished: s.starters.filter((p) => !left(p)).length,
           startersLeft: s.starters.filter(left).map((p) => ({
             player: p.n,
@@ -620,7 +639,7 @@ try {
   // No lineups this run: the Newspaper falls back to the matchup scores
 }
 const nextWeek = a.schedule
-  .filter((m) => m.matchupPeriodId === CUR + 1 && m.away && m.matchupPeriodId <= REG)
+  .filter((m) => m.matchupPeriodId === CUR + 1 && inCoverage(m))
   .map((m) => ({ home: tname(m.home.teamId), away: tname(m.away.teamId), allTimeHeadToHead: rivalry(teamById[m.home.teamId].managerId, teamById[m.away.teamId].managerId) }));
 
 const tradeDeadline = (a.settings.tradeSettings || {}).deadlineDate;
@@ -629,7 +648,8 @@ const out = {
   managerFacts: managerFacts.managers,
   fetchedAt: new Date().toISOString(),
   notes: [
-    "Each week a team plays two games: its head-to-head matchup, plus a game against the league median (the top 6 scores of the week win it). 'record' combines both; 'h2h' and 'vsMedian' split them.",
+    "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
+    "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
     `The top ${PLAYOFF_TEAMS} seeds make the playoffs. The regular season is ${REG} weeks.`,
     "Points are fantasy points. 'ptsWhileStarted' and similar fields only count weeks the player was in that team's starting lineup.",
     "Managers are listed by first name. Past seasons list managers, not team names.",
@@ -637,11 +657,21 @@ const out = {
     "Brandon's 2004 championship is confirmed, but his three playoff wins that season are an assumption approved by the commissioner, not verified individual game results. Do not describe those three wins as independently verified.",
     "allTimeHeadToHead covers every past season plus this one, playoffs included.",
     "Past-season records come from ESPN season records and include median games in seasons that had them; allTimeHeadToHead counts only head-to-head matchups.",
-    "thisWeek.liveStatus (when present) is the week in progress as of 'asOf': each team's points so far and projection, how far it sits from the current and projected median (the midpoint of the 6th and 7th scores), and its starters still to play with their NFL games (times Eastern). Nothing in it is final.",
+    "thisWeek.liveStatus (when present) is the week in progress as of 'asOf': each covered team's points so far and projection, regular-season median comparisons only, and its starters still to play with their NFL games (times Eastern). Nothing in it is final.",
   ],
   season: SEASON,
   currentWeek: CUR,
-  lastFinishedWeek: lastWeek,
+  lastFinishedWeek,
+  seasonPhase: postseason ? "playoffs" : "regular",
+  playoffQualifiers: teams.filter((t) => qualifierIds.has(t.id)).sort((a, b) => a.seed - b.seed)
+    .map(({ name, manager, seed }) => ({ team: name, manager, seed })),
+  playoffResults: playoffResults.map((m) => ({
+    week: m.matchupPeriodId,
+    home: tname(m.home.teamId),
+    away: tname(m.away.teamId),
+    score: `${r2(m.home.totalPoints)}-${r2(m.away.totalPoints)}`,
+    winner: m.winner === "TIE" ? "tie" : tname((m.winner === "HOME" ? m.home : m.away).teamId),
+  })),
   regularSeasonWeeks: REG,
   playoffTeams: PLAYOFF_TEAMS,
   tradeDeadline: tradeDeadline ? day(tradeDeadline) : null,
@@ -663,5 +693,5 @@ const out = {
 
 fs.writeFileSync("data/newsroom.json", JSON.stringify(out, null, 1) + "\n");
 console.log(
-  `Newsroom data saved: week ${CUR}, ${lastWeek} finished weeks, ${tradeList.length} trades, ${recentPickups.length} recent pickups, ${history.length} past seasons (${Math.round(fs.statSync("data/newsroom.json").size / 1024)} KB)`
+  `Newsroom data saved: week ${CUR}, ${lastFinishedWeek} finished weeks, ${tradeList.length} trades, ${recentPickups.length} recent pickups, ${history.length} past seasons (${Math.round(fs.statSync("data/newsroom.json").size / 1024)} KB)`
 );
