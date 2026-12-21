@@ -1,6 +1,55 @@
 {
   "editions": [
     {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "label": "Monday Edition",
+      "week": 15,
+      "publishedAt": "2026-12-21T19:32:09.146Z",
+      "stories": [
+        {
+          "kicker": "Monday Night Watch",
+          "headline": "Kelce could beat the median and still get Thatcher bounced by Doug",
+          "dek": "Thatcher trails Doug 116.1 to 99.1 so far, with Travis Kelce the only starter left in their playoff matchup.",
+          "body": [
+            "Kelce needs 17.0 just to tie Doug. Meanwhile, Brandon leads Thatcher by 2.4 in the median race and still has Josh Downs. Their teams project to land on opposite sides of 111.1, each by 0.3.",
+            "Doug has all nine starters in. Kelce projects for 11.7, which would leave Thatcher 5.3 short. The trouble with telling Doug he’s favored by 5.3 is that he sells produce. He knows exactly how much the number on a scale can change when some idiot puts his hand on it.",
+            "That idiot, for tonight’s purposes, is anybody in Kansas City who puts his hands on a football intended for Kelce. Especially Downs. Every catch he makes helps Brandon protect the tiny piece of real estate immediately above the current median of 100.8.",
+            "Brandon has 101.5 so far against Randy. He could afford to let Thatcher have a few. Then again, this is a man who went 7-7 head-to-head and 7-7 against the median for a 14-14 record. Asking Brandon to surrender his spot right in the middle of the standings is like asking a dog to scoot over on a king bed. Technically there’s room.",
+            "Say Kelce puts up 16.0 and Downs gets his projected 9.8. Thatcher clears Brandon, beats the projected median and loses to Doug by 1.0.",
+            "Somebody please save that scenario for the next time Thatcher says Randy gets all the breaks. Randy has 77.0 and no starters left. Even Thatcher could beat Randy tonight, which is precisely why he’s playing Doug."
+          ]
+        },
+        {
+          "kicker": "Playoff Watch",
+          "headline": "Burnie puts up 140.2 and needs Kenneth Walker to run the wrong way",
+          "dek": "Bryan leads by 11.0 so far and has the only starter left in this playoff matchup.",
+          "body": [
+            "Burnie has the third-highest score on the board. He could lend Doug enough points to cover Kelce’s entire 11.7 projection and still have 12.4 more than Doug started with.",
+            "During the regular season Burnie went 6-8 against the median and 9-5 against actual people. Nobody else in the league won nine head-to-head games. Give Burnie a perfectly ordinary score and he could find you a guy having a worse afternoon before you finished explaining the assignment.",
+            "Now he’s 39.4 above the current median and somehow picked one of the two guys ahead of him. His brother Brandon has 101.5 and leads Randy by 24.5. The brothers own an Airbnb together. Imagine splitting a property with a guy who gets the master suite while you’re outside in your underpants punching the same four numbers into the lock.",
+            "Swap opponents and Burnie would be up 63.2 on Randy. Brandon would be down 49.7 to Bryan. That’s the sort of perfectly reasonable solution a younger version of either brother could have achieved by unplugging the game console and insisting nobody saw what happened.",
+            "Even Dwayne, currently on top at 155.8, is only 4.6 ahead of Bryan. Walker could put Bryan first on the entire board with a fraction of his projected night.",
+            "Unfortunately, Burnie drew Bryan, who’s already at 151.2. Walker projects for another 23.6. For Burnie to pull ahead on Walker’s points alone, the man would have to take a handoff, spot a nice little place back near his own goal line and start moving furniture in."
+          ]
+        },
+        {
+          "kicker": "Monday Night Double Duty",
+          "headline": "Chad needs the Chiefs to stop Todd, who appears to have that covered",
+          "dek": "Chad trails Seth by 10.6 with only Kansas City’s defense and special teams left against New England.",
+          "body": [
+            "The Chiefs project for 8.3, leaving Chad 2.3 short of Seth’s 100.1. Two Patriots standing in his way are Todd’s last hope against Dwayne.",
+            "Todd trails 155.8 to 84.2. Mack Hollins and Eli Raridon project for a combined 13.8. Todd needs 71.6 to tie.",
+            "Split that evenly and it’s 35.8 apiece. Hollins projects for 7.8 and Raridon for 6.0. If both guys triple their projections, Todd still loses by 30.2. At some point you have to quit drawing up plays and see if Dwayne will take a personal check.",
+            "The truly offensive part is that Todd and Dwayne each won five head-to-head games in the regular season. Dwayne picked up six more wins against the median. Todd managed two. Give Todd a choice between beating half the league and beating one specific guy and you can see why he keeps trying to get weird little side bets going with one specific guy.",
+            "Chad would happily settle for both Patriots having a quiet evening. At 89.5 so far, he needs 10.7 from Kansas City to sneak past Seth by a tenth. Seth has nobody left to answer and a well established interest in other fantasy leagues whenever this one gets uncomfortable.",
+            "So at 8:15 Eastern, Chad gets to root for the complete collapse of Todd’s offense. For the sake of good sportsmanship, he should probably offer to help Todd up afterward.",
+            "Todd likes to propose that the loser of this matchup kiss the winner’s bare backside. At this distance he’d have to blow it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-19",
       "date": "2026-12-19",
       "label": "Saturday Edition",
