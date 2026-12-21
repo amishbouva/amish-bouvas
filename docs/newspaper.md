@@ -9,15 +9,22 @@ Three news-style stories about the league, published on the site's News section.
 
 | Day | Edition | Focus |
 | --- | --- | --- |
-| Monday | monday | Where the week stands going into Monday night: close matchups, the median race, and which teams still have players left to play. Use `thisWeek.liveStatus`; nothing is final yet. |
-| Tuesday | recap | The week that just finished: results, upsets, median victories, top performances and duds, playoff implications, and power-ranking moves. |
+| Monday | monday | Where the week stands going into Monday night: close matchups, the median race (regular season only), and which teams still have players left to play. Use `thisWeek.liveStatus`; nothing is final yet. |
+| Tuesday | recap | The week that just finished: results, upsets, regular-season median victories, top performances and duds, playoff implications, and power-ranking moves. |
 | Wednesday | aftermath | **Waiver Wire & Suspension Watch.** Examine waiver additions, FAAB spending, notable roster improvements, and questionable acquisitions. Dedicate at least one of the three stories to Suspension Watch: identify the teams in greatest danger of finishing last and receiving a one-year suspension. Discuss their records, recent performances, remaining schedule, and realistic paths to survival. Use actual suspension probabilities only if provided in the available data. Be candid about teams whose seasons are unraveling; use occasional dry humor when warranted. Avoid repeating Tuesday's game recaps. |
 | Thursday | midweek | **League Intelligence.** Focus on trades, longer-term roster trends, playoff positioning, league history, all-time records, and developing rivalries. Discuss significant waiver moves only when there's a new angle beyond Wednesday's coverage. |
-| Saturday | preview | This week's matchups: the game of the week, the median race, players to watch, playoff stakes, and potentially decisive games in the suspension race. |
+| Saturday | preview | This week's matchups: the game of the week, the median race (regular season only), players to watch, playoff stakes, and potentially decisive games in the suspension race. |
 
 Pick the three most newsworthy stories for that focus. The first story is the lead.
 
-**Wednesday editorial requirement:** One story must focus on Suspension Watch, even if no major standings changes occurred. Another should focus on waiver acquisitions and FAAB activity when that information is available. If waiver activity is limited, substitute the most significant roster or league development supported by the data. Do not invent transactions, probabilities, or future outcomes.
+### Playoff editions (this overrides all day-by-day instructions)
+
+- Use `seasonPhase`, `regularSeasonWeeks` and the week being covered to separate the playoffs from the regular season. A recap of the final regular-season week can discuss its regular-season results; do not carry those rules into any playoff week.
+- The median does **not** count in any playoff game. No playoff median race, median result, projected median, extra win/loss, or median-based stakes. Historical regular-season numbers may be used only if clearly labeled as such.
+- Every playoff story must focus on a team in `playoffQualifiers` or on a championship-bracket game. No consolation games, standalone stories about teams that missed the playoffs, or Suspension Watch during playoff coverage. Apply this to headlines, deks, and story bodies, not just the lead.
+- Use `thisWeek.matchups` and `thisWeek.liveStatus` for playoff games in progress, and `playoffResults` for completed games. If the slate is small, use another angle on the qualifiers: bracket path, a bye team’s preparation, a verified rivalry, or a qualifying team’s roster. Do not fill space with consolation or invented games.
+
+**Regular-season Wednesday editorial requirement:** One story must focus on Suspension Watch, even if no major standings changes occurred. Another should focus on waiver acquisitions and FAAB activity when that information is available. If waiver activity is limited, substitute the most significant roster or league development supported by the data. Do not invent transactions, probabilities, or future outcomes.
 
 All editions must follow the House style, Facts, and Format instructions below.
 
