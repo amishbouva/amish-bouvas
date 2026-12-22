@@ -1,6 +1,55 @@
 {
   "editions": [
     {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "label": "Tuesday Edition",
+      "week": 16,
+      "publishedAt": "2026-12-22T13:43:37.445Z",
+      "stories": [
+        {
+          "kicker": "Week 15 Recap",
+          "headline": "Doug wins by 5.8 and gets a shot at leaving Scott home again",
+          "dek": "The Cow Tippers beat Thatcher’s Wackers 116.1 to 110.3 to set up a semifinal against Doug’s older brother.",
+          "body": [
+            "Thatcher spent the season expecting something awful to happen to his team. Give the man credit. He picked a playoff winner months in advance and only got the name wrong.",
+            "Back in Week 3, Doug beat Thatcher 132.3 to 98.6. Thatcher went home, worked on his game, came back for the playoffs and improved by 11.6 points. Doug did his part by getting considerably worse. Honestly, Thatcher, how much of this project did you expect him to do for you?",
+            "The truly offensive part is that Thatcher already beat Scott. Put up that Week 11 score of 134.3 and he’d have cleared Doug comfortably. Instead he’s out, and the two guys he’d have beaten in that little exercise get to play each other for a trip to the championship.",
+            "Scott took the season opener 150.3 to 136.8. Doug took the rematch 177.9 to 133.4 in Week 13. That’s a 44.5-point beating delivered by a golfer who ordinarily needs a lengthy meeting in the parking lot to establish how far ahead he gets to start.",
+            "Now Doug gets top-seeded Scott. Earlier this year, Doug made the golf trip to Bandon Dunes and Scott got left out because it filled up too fast. Scott’s projected advantage is 7.5 points. Somewhere deep in Doug’s golf bag there’s a little pencil with an eraser worn down to the metal that could take care of that before they even get to the first tee.",
+            "There’s one seat available in the final. Imagine Scott’s face if he gets there and Doug’s got his clubs on it."
+          ]
+        },
+        {
+          "kicker": "Quarterfinals",
+          "headline": "Bryan buries Burnie by 37.8, and even splitting the bill won’t help",
+          "dek": "Intercourse Encroachment knocked out the Burnin Ballers 178.0 to 140.2.",
+          "body": [
+            "Burnie, here’s how badly Bryan beat you.",
+            "Remember Week 3? Burnie beat Bryan 147.7 to 142.4. That was a perfectly sensible way to handle Bryan. Let him get to the low 140s, wait until he turns around to butter something and sneak past him.",
+            "Burnie came within 7.5 points of doing his part again. Bryan apparently spent the intervening weeks figuring out how to score another 35.7. A wedding DJ ought to recognize the exact moment an old guy gets a second wind and everybody needs to get their drinks off the dance floor.",
+            "Here’s the bit that deserves its own little place on Burnie’s refrigerator. In Week 14, Bryan scored 97.9 against Doug. One week later he’d found another 80.2 points. Burnie could reasonably have expected a bounce back. He got the part of the cartoon where the piano hits the pavement and the entire building comes down after it.",
+            "Even a repeat of Burnie’s winning effort from Week 3 would have left him 30.3 short. So let’s try something a little more charitable. Let’s give Burnie the sort of deal you can usually only get when the cashier is your cousin and the security camera is pointed at the ceiling.",
+            "Take 18.0 points off Bryan’s score. Now put them on yours. You still lost.",
+            "That’s 160.0 to 158.2 after the most generous redistribution of wealth ever proposed by a man who owns multiple Auntie Anne’s franchises. At some point you’ve got to quit reaching over the counter for samples and go home."
+          ]
+        },
+        {
+          "kicker": "Semifinals",
+          "headline": "Roger earns the No. 2 seed and draws the guy who just scored 178.0",
+          "dek": "Third-seeded Bryan opens as an 11.8-point favorite over the Smoketown Rumspringas.",
+          "body": [
+            "Roger’s reward for a first-round bye is a fellow pretzel salesman projected to beat him 142.1 to 130.4. Even if Bryan gives back 30.0 points from his quarterfinal total, Roger’s projection still leaves him 17.6 short.",
+            "Before Roger starts checking the return policy on that bye, he might want to dig out Week 2. Smoketown beat Intercourse Encroachment 141.0 to 119.7. Roger could frame that score and hang it at Reading Terminal Market right where Bryan can see it from the back of the line.",
+            "Of course, if Roger scores exactly what he did that week and Bryan hits his current projection, Roger loses by 1.2. That’s a particularly unpleasant way to discover the difference between wholesale and retail.",
+            "Roger does have a gift for making a tiny margin hold up. He beat top-seeded Scott by 3.0 in Week 7 and by 2.9 in Week 14. Give Roger a lead the width of a grain of salt and the man can make you stand there all afternoon watching him fold it over itself.",
+            "Bryan presents a slightly different problem. He just won by enough to cover both of those margins and still have 31.9 points left over. The most encouraging thing Roger can take from the quarterfinals is that Bryan used all 178.0 at once. If that man had any sense at all he’d have wrapped a few up in a little paper bag for the ride home.",
+            "Roger drafted two fantasy teams at the same time this year. Might be a good time to check whether the other one has anybody who can be here in twenty minutes."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21",
       "date": "2026-12-21",
       "label": "Monday Edition",
