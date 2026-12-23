@@ -75,7 +75,7 @@ he has to replace them himself).
 | `takes` | Optional one-line takes per team, shown in Power Rankings. |
 | `podcastFeed` | A podcast RSS feed (e.g. SoundCloud's). Empty hides the Podcast section and its bottom-bar button. |
 | `onesignalAppId` | Phone alerts through OneSignal. Empty hides the Alerts settings and sends nothing. |
-| `seasonSuspension` | Confirmed one-year suspension, with `season` and `team`. Shown for the season it was announced and the suspended season. Update only when the league manager confirms a new decision. |
+| `seasonSuspension` | Confirmed one-year suspension, with `season`, `team`, and optional `rejoining` manager name. Shown for the season it was announced and the suspended season. Update only when the league manager confirms a new decision. |
 | `tradeFaab` | FAAB dollars in trades, which ESPN doesn't record: `{ "player": "...", "from": "team that sent the player", "amount": 3 }`. |
 | `liveEveryMinute` | `false` stops the once-a-minute updates during games (the 5-minute schedule remains). |
 | `newWeekOnWednesday` | Defaults to on: on Tuesdays the pages keep showing last week's final scores. `false` turns it off. |
