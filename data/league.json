@@ -17,5 +17,6 @@
   "podcastFeed": "",
   "liveEveryMinute": true,
   "onesignalAppId": "",
-  "tradeFaab": []
+  "tradeFaab": [],
+  "seasonSuspension": { "season": 2027, "team": "The Pig Killers" }
 }

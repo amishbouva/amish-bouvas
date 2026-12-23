@@ -96,7 +96,7 @@ const safe = (obj, pretty) => JSON.stringify(obj, null, pretty ? 1 : 0).replace(
 const blocks = {
   __ESPN__: safe(shown),
   __PR__: safe(espn), // Power rankings use finished weeks only, so they change when a week goes final.
-  __LEAGUE__: safe({ weights: league.weights, takes: league.takes || {}, offline: league.offlineCopy !== false, names: NAMES }, true),
+  __LEAGUE__: safe({ weights: league.weights, takes: league.takes || {}, offline: league.offlineCopy !== false, names: NAMES, seasonSuspension: league.seasonSuspension || null }, true),
   __POD__: safe(pod, true),
   __NEWS__: safe({ editions: (news.editions || []).slice(0, 6) }),
   __LOGOS__: safe(logos, true),
