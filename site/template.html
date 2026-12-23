@@ -795,6 +795,14 @@ footer { margin-top: 40px; border-top: 1px solid var(--line); padding-block: 18p
   color: var(--muted);
   margin: 0;
 }
+
+.award-card .award-note {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin: 9px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
 </style>
 </head>
 <body>
@@ -923,7 +931,7 @@ footer { margin-top: 40px; border-top: 1px solid var(--line); padding-block: 18p
 <section id="regular-season-points" aria-labelledby="h-regular-season-points">
   <div class="sec-head">
     <h2 id="h-regular-season-points">🏆 Regular Season Points Leader</h2>
-    <span class="tag">REGULAR SEASON ONLY</span>
+    <span class="tag">$100 SEASON PRIZE</span>
   </div>
   <p class="how">Total points scored in regular-season games. Playoff points do not count.</p>
   <div id="regular-season-points-content" class="award-card"></div>
@@ -1467,14 +1475,13 @@ __ESPN__
   var box = document.getElementById("high-score-belt-content");
   if (!box || !E || !E.teams) return;
 
-  var best = null;
+  var scores = new Map();
 
   function consider(id, score, week) {
-    if (id == null || !Number.isFinite(Number(score))) return;
-    score = Number(score);
-    if (!best || score > best.score) {
-      best = { id: id, score: score, week: week };
-    }
+    if (id == null || score == null || !Number.isFinite(Number(score))) return;
+    var key = String(id) + ":" + week;
+    // Finished games are considered first; do not rank a duplicate current-week copy.
+    if (!scores.has(key)) scores.set(key, { id: id, score: Number(score), week: week });
   }
 
   // Completed matchups, including playoff games.
@@ -1489,6 +1496,8 @@ __ESPN__
     if (g.a) consider(g.a[0], g.a[1], E.currentWeek);
   });
 
+  var ranked = Array.from(scores.values()).sort(function (a, b) { return b.score - a.score; });
+  var best = ranked[0], second = ranked[1];
   if (!best) {
     box.textContent = "No scores available yet.";
     return;
@@ -1511,6 +1520,11 @@ __ESPN__
   var details = el("p", "how", "Week " + best.week + " · " + phase);
 
   holder.append(heading, score, details);
+  if (second) {
+    var runner = E.teams.find(function (t) { return String(t.id) === String(second.id); });
+    holder.append(el("p", "award-note", "2nd place: " + (runner ? runner.name : "Unknown Team") +
+      " · " + second.score.toFixed(2) + " points · Week " + second.week));
+  }
   box.append(holder);
 })();
   // Sum finished regular-season scores once per team/week, never playoff scores.
@@ -1540,6 +1554,14 @@ __ESPN__
       holder.append(el("h3", null, names.join(" / ") || "Unknown Team"),
         el("div", "belt-score", (best / 100).toFixed(2) + " points"),
         el("p", "how", "Weeks 1–" + through + " · " + (through >= limit ? "Final regular-season total" : "Completed regular-season games")));
+      var second = Array.from(totals.values()).filter(function (n) { return n < best; })
+        .sort(function (a, b) { return b - a; })[0];
+      if (second !== undefined) {
+        var runners = E.teams.filter(function (t) { return totals.get(String(t.id)) === second; })
+          .map(function (t) { return t.name; });
+        holder.append(el("p", "award-note", "2nd place: " + (runners.join(" / ") || "Unknown Team") +
+          " · " + (second / 100).toFixed(2) + " points"));
+      }
       box.append(holder);
     }
 
@@ -1551,6 +1573,9 @@ __ESPN__
       suspended.append(el("h3", null, suspension.team),
         el("div", "belt-score", suspension.season + " season"),
         el("p", "how", "One-year league suspension"));
+      if (suspension.rejoining) {
+        suspended.append(el("p", "award-note", "Rejoining the league: " + suspension.rejoining));
+      }
       document.getElementById("season-suspension-content").append(suspended);
       section.hidden = false;
     }

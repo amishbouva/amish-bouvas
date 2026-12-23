@@ -18,5 +18,5 @@
   "liveEveryMinute": true,
   "onesignalAppId": "",
   "tradeFaab": [],
-  "seasonSuspension": { "season": 2027, "team": "The Pig Killers" }
+  "seasonSuspension": { "season": 2027, "team": "The Pig Killers", "rejoining": "Reggie Fisher" }
 }
