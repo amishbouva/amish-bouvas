@@ -759,30 +759,30 @@ footer { margin-top: 40px; border-top: 1px solid var(--line); padding-block: 18p
   html { scroll-behavior: smooth; }
   .bnav a, .btn { transition: color .15s, background-color .15s, border-color .15s; }
 }
-/* High Score Belt Holder */
-#high-score-belt-content {
-  background: #fff;
-  border: 1px solid #d9e0eb;
+/* Season award cards */
+.award-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
   border-left: 5px solid #d6a43b;
   border-radius: 10px;
   padding: 24px 28px;
   margin-top: 16px;
 }
 
-#high-score-belt .belt-holder {
+.award-card .belt-holder {
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
 
-#high-score-belt .belt-holder h3 {
+.award-card .belt-holder h3 {
   font-size: 23px;
   font-weight: 800;
-  color: #142747;
+  color: var(--ink);
   margin: 0;
 }
 
-#high-score-belt .belt-score {
+.award-card .belt-score {
   font-size: 36px;
   line-height: 1.2;
   font-weight: 900;
@@ -790,9 +790,9 @@ footer { margin-top: 40px; border-top: 1px solid var(--line); padding-block: 18p
   margin-top: 5px;
 }
 
-#high-score-belt .belt-holder .how {
+.award-card .belt-holder .how {
   font-size: 13px;
-  color: #64748b;
+  color: var(--muted);
   margin: 0;
 }
 </style>
@@ -917,7 +917,24 @@ footer { margin-top: 40px; border-top: 1px solid var(--line); padding-block: 18p
     The highest single-week team score of the season,
     including regular season and playoffs.
   </p>
-  <div id="high-score-belt-content"></div>
+  <div id="high-score-belt-content" class="award-card"></div>
+</section>
+
+<section id="regular-season-points" aria-labelledby="h-regular-season-points">
+  <div class="sec-head">
+    <h2 id="h-regular-season-points">🏆 Regular Season Points Leader</h2>
+    <span class="tag">REGULAR SEASON ONLY</span>
+  </div>
+  <p class="how">Total points scored in regular-season games. Playoff points do not count.</p>
+  <div id="regular-season-points-content" class="award-card"></div>
+</section>
+
+<section id="season-suspension" aria-labelledby="h-season-suspension" hidden>
+  <div class="sec-head">
+    <h2 id="h-season-suspension">Suspended for 2027</h2>
+    <span class="tag">ONE-YEAR SUSPENSION</span>
+  </div>
+  <div id="season-suspension-content" class="award-card"></div>
 </section>
 
   <section id="this-week" aria-labelledby="h-week">
@@ -1496,6 +1513,48 @@ __ESPN__
   holder.append(heading, score, details);
   box.append(holder);
 })();
+  // Sum finished regular-season scores once per team/week, never playoff scores.
+  // Keep the suspension as a confirmed league decision, not a prediction.
+  (function () {
+    var box = document.getElementById("regular-season-points-content");
+    var limit = E.regSeasonWeeks || 14;
+    var totals = new Map(), seen = new Set(), through = 0;
+    (E.games || []).forEach(function (g) {
+      if (g.p < 1 || g.p > limit) return;
+      [g.h, g.a].forEach(function (side) {
+        if (!side || side[0] == null || side[1] == null || !Number.isFinite(Number(side[1]))) return;
+        var id = String(side[0]), key = id + ":" + g.p;
+        if (seen.has(key)) return;
+        seen.add(key);
+        totals.set(id, (totals.get(id) || 0) + Math.round(Number(side[1]) * 100));
+        through = Math.max(through, g.p);
+      });
+    });
+    if (!totals.size) {
+      box.textContent = "No regular-season scores available yet.";
+    } else {
+      var best = Math.max.apply(null, Array.from(totals.values()));
+      var names = E.teams.filter(function (t) { return totals.get(String(t.id)) === best; })
+        .map(function (t) { return t.name; });
+      var holder = el("div", "belt-holder");
+      holder.append(el("h3", null, names.join(" / ") || "Unknown Team"),
+        el("div", "belt-score", (best / 100).toFixed(2) + " points"),
+        el("p", "how", "Weeks 1–" + through + " · " + (through >= limit ? "Final regular-season total" : "Completed regular-season games")));
+      box.append(holder);
+    }
+
+    var suspension = L.seasonSuspension;
+    if (suspension && (E.season === suspension.season - 1 || E.season === suspension.season)) {
+      var section = document.getElementById("season-suspension");
+      document.getElementById("h-season-suspension").textContent = "Suspended for " + suspension.season;
+      var suspended = el("div", "belt-holder");
+      suspended.append(el("h3", null, suspension.team),
+        el("div", "belt-score", suspension.season + " season"),
+        el("p", "how", "One-year league suspension"));
+      document.getElementById("season-suspension-content").append(suspended);
+      section.hidden = false;
+    }
+  })();
   // Playoff odds: a second view of Standings (Table / Playoff odds)
   var stView = "table";
   var ODDS = null;
