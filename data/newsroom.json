@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-24T16:43:30.826Z",
+ "fetchedAt": "2026-12-24T16:54:39.163Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -2353,7 +2353,7 @@
   ],
   "alreadyPlayedStandouts": [],
   "liveStatus": {
-   "asOf": "2026-12-24T16:43:27.625Z",
+   "asOf": "2026-12-24T16:54:34.548Z",
    "teams": [
     {
      "team": "Intercourse Encroachment",
