@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-23T16:55:37.062Z",
+ "fetchedAt": "2026-12-24T16:43:30.826Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -2336,7 +2336,7 @@
     "home": "VillageRd Buttkickers",
     "away": "Cow Tippers",
     "livePoints": "0-0",
-    "projected": "135.83-129.22",
+    "projected": "118.91-129.22",
     "allTimeHeadToHead": "Scott 10-15 vs Doug",
     "homeRecord": "19-9",
     "awayRecord": "16-12"
@@ -2345,7 +2345,7 @@
     "home": "Smoketown Rumspringas",
     "away": "Intercourse Encroachment",
     "livePoints": "0-0",
-    "projected": "132.34-141.86",
+    "projected": "132.46-141.8",
     "allTimeHeadToHead": "Roger 11-12 vs Bryan",
     "homeRecord": "18-10",
     "awayRecord": "17-11"
@@ -2353,13 +2353,13 @@
   ],
   "alreadyPlayedStandouts": [],
   "liveStatus": {
-   "asOf": "2026-12-23T16:55:33.437Z",
+   "asOf": "2026-12-24T16:43:27.625Z",
    "teams": [
     {
      "team": "Intercourse Encroachment",
      "opponent": "Smoketown Rumspringas",
      "pts": 0,
-     "proj": 141.9,
+     "proj": 141.8,
      "startersFinished": 0,
      "startersLeft": [
       {
@@ -2405,7 +2405,7 @@
        "game": "vs GB, Fri 1:00 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 13.4
+       "proj": 13.3
       },
       {
        "player": "Hunter Henry",
@@ -2423,7 +2423,7 @@
        "game": "vs JAX, Sun 8:20 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 16.7
+       "proj": 16.9
       },
       {
        "player": "Sean Tucker",
@@ -2432,7 +2432,7 @@
        "game": "@ ATL, Sun 1:00 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 18.9
+       "proj": 18.8
       },
       {
        "player": "Jets D/ST",
@@ -2446,100 +2446,10 @@
      ]
     },
     {
-     "team": "VillageRd Buttkickers",
-     "opponent": "Cow Tippers",
-     "pts": 0,
-     "proj": 135.8,
-     "startersFinished": 0,
-     "startersLeft": [
-      {
-       "player": "Jared Goff",
-       "pos": "QB",
-       "nfl": "DET",
-       "game": "vs NYG, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 21.6
-      },
-      {
-       "player": "Kyren Williams",
-       "pos": "RB",
-       "nfl": "LAR",
-       "game": "@ SEA, Fri 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 9.3
-      },
-      {
-       "player": "Zach Charbonnet",
-       "pos": "RB",
-       "nfl": "SEA",
-       "game": "vs LAR, Fri 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 16.3
-      },
-      {
-       "player": "Rome Odunze",
-       "pos": "WR",
-       "nfl": "CHI",
-       "game": "vs GB, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 13.5
-      },
-      {
-       "player": "Matthew Golden",
-       "pos": "WR",
-       "nfl": "GB",
-       "game": "@ CHI, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 16.8
-      },
-      {
-       "player": "Sam LaPorta",
-       "pos": "TE",
-       "nfl": "DET",
-       "game": "vs NYG, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 9.9
-      },
-      {
-       "player": "Jahmyr Gibbs",
-       "pos": "RB",
-       "nfl": "DET",
-       "game": "vs NYG, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 27.5
-      },
-      {
-       "player": "Chris Olave",
-       "pos": "WR",
-       "nfl": "NO",
-       "game": "vs ARI, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 15.8
-      },
-      {
-       "player": "49ers D/ST",
-       "pos": "D/ST",
-       "nfl": "SF",
-       "game": "@ KC, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 5.2
-      }
-     ]
-    },
-    {
      "team": "Smoketown Rumspringas",
      "opponent": "Intercourse Encroachment",
      "pts": 0,
-     "proj": 132.3,
+     "proj": 132.5,
      "startersFinished": 0,
      "startersLeft": [
       {
@@ -2603,7 +2513,7 @@
        "game": "vs JAX, Sun 8:20 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 19.9
+       "proj": 20
       },
       {
        "player": "Jalen Coker",
@@ -2712,6 +2622,96 @@
        "status": "not started",
        "ptsSoFar": 0,
        "proj": 7.9
+      }
+     ]
+    },
+    {
+     "team": "VillageRd Buttkickers",
+     "opponent": "Cow Tippers",
+     "pts": 0,
+     "proj": 118.9,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Jared Goff",
+       "pos": "QB",
+       "nfl": "DET",
+       "game": "vs NYG, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 21.6
+      },
+      {
+       "player": "Kyren Williams",
+       "pos": "RB",
+       "nfl": "LAR",
+       "game": "@ SEA, Fri 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.5
+      },
+      {
+       "player": "Zach Charbonnet",
+       "pos": "RB",
+       "nfl": "SEA",
+       "game": "vs LAR, Fri 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 0
+      },
+      {
+       "player": "Rome Odunze",
+       "pos": "WR",
+       "nfl": "CHI",
+       "game": "vs GB, Fri 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.6
+      },
+      {
+       "player": "Matthew Golden",
+       "pos": "WR",
+       "nfl": "GB",
+       "game": "@ CHI, Fri 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 16.8
+      },
+      {
+       "player": "Sam LaPorta",
+       "pos": "TE",
+       "nfl": "DET",
+       "game": "vs NYG, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.9
+      },
+      {
+       "player": "Jahmyr Gibbs",
+       "pos": "RB",
+       "nfl": "DET",
+       "game": "vs NYG, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 27.5
+      },
+      {
+       "player": "Chris Olave",
+       "pos": "WR",
+       "nfl": "NO",
+       "game": "vs ARI, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.8
+      },
+      {
+       "player": "49ers D/ST",
+       "pos": "D/ST",
+       "nfl": "SF",
+       "game": "@ KC, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 5.2
       }
      ]
     }
