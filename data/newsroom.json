@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-24T16:54:39.163Z",
+ "fetchedAt": "2026-12-26T15:49:39.386Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -354,7 +354,7 @@
    "pa": 1650.04,
    "streak": "W2",
    "trades": 1,
-   "pickups": 36,
+   "pickups": 37,
    "faabSpent": 1000,
    "h2h": "7-7",
    "vsMedian": "9-5",
@@ -582,7 +582,7 @@
    "pa": 1815.2,
    "streak": "L1",
    "trades": 1,
-   "pickups": 41,
+   "pickups": 42,
    "faabSpent": 1000,
    "h2h": "5-9",
    "vsMedian": "6-8",
@@ -2335,8 +2335,8 @@
    {
     "home": "VillageRd Buttkickers",
     "away": "Cow Tippers",
-    "livePoints": "0-0",
-    "projected": "118.91-129.22",
+    "livePoints": "36.7-25.96",
+    "projected": "130.64-130.76",
     "allTimeHeadToHead": "Scott 10-15 vs Doug",
     "homeRecord": "19-9",
     "awayRecord": "16-12"
@@ -2344,203 +2344,60 @@
    {
     "home": "Smoketown Rumspringas",
     "away": "Intercourse Encroachment",
-    "livePoints": "0-0",
-    "projected": "132.46-141.8",
+    "livePoints": "8.2-14.6",
+    "projected": "126.21-119.7",
     "allTimeHeadToHead": "Roger 11-12 vs Bryan",
     "homeRecord": "18-10",
     "awayRecord": "17-11"
    }
   ],
-  "alreadyPlayedStandouts": [],
+  "alreadyPlayedStandouts": [
+   {
+    "team": "VillageRd Buttkickers",
+    "player": "Matthew Golden",
+    "pos": "WR",
+    "pts": 16.5
+   },
+   {
+    "team": "Cow Tippers",
+    "player": "Emanuel Wilson",
+    "pos": "RB",
+    "pts": 15.9
+   },
+   {
+    "team": "VillageRd Buttkickers",
+    "player": "Kyren Williams",
+    "pos": "RB",
+    "pts": 10.6
+   },
+   {
+    "team": "Cow Tippers",
+    "player": "Christian Watson",
+    "pos": "WR",
+    "pts": 10.06
+   },
+   {
+    "team": "VillageRd Buttkickers",
+    "player": "Rome Odunze",
+    "pos": "WR",
+    "pts": 9.6
+   },
+   {
+    "team": "Intercourse Encroachment",
+    "player": "Caleb Williams",
+    "pos": "QB",
+    "pts": 9.4
+   }
+  ],
   "liveStatus": {
-   "asOf": "2026-12-24T16:54:34.548Z",
+   "asOf": "2026-12-26T15:49:34.415Z",
    "teams": [
-    {
-     "team": "Intercourse Encroachment",
-     "opponent": "Smoketown Rumspringas",
-     "pts": 0,
-     "proj": 141.8,
-     "startersFinished": 0,
-     "startersLeft": [
-      {
-       "player": "Caleb Williams",
-       "pos": "QB",
-       "nfl": "CHI",
-       "game": "vs GB, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 23.7
-      },
-      {
-       "player": "Christian McCaffrey",
-       "pos": "RB",
-       "nfl": "SF",
-       "game": "@ KC, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 19.6
-      },
-      {
-       "player": "Kenneth Walker III",
-       "pos": "RB",
-       "nfl": "KC",
-       "game": "vs SF, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 20.2
-      },
-      {
-       "player": "Tee Higgins",
-       "pos": "WR",
-       "nfl": "CIN",
-       "game": "@ IND, Sat 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 14.2
-      },
-      {
-       "player": "Luther Burden III",
-       "pos": "WR",
-       "nfl": "CHI",
-       "game": "vs GB, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 13.3
-      },
-      {
-       "player": "Hunter Henry",
-       "pos": "TE",
-       "nfl": "NE",
-       "game": "@ NYJ, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 8.3
-      },
-      {
-       "player": "Javonte Williams",
-       "pos": "RB",
-       "nfl": "DAL",
-       "game": "vs JAX, Sun 8:20 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 16.9
-      },
-      {
-       "player": "Sean Tucker",
-       "pos": "RB",
-       "nfl": "TB",
-       "game": "@ ATL, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 18.8
-      },
-      {
-       "player": "Jets D/ST",
-       "pos": "D/ST",
-       "nfl": "NYJ",
-       "game": "vs NE, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 6.9
-      }
-     ]
-    },
-    {
-     "team": "Smoketown Rumspringas",
-     "opponent": "Intercourse Encroachment",
-     "pts": 0,
-     "proj": 132.5,
-     "startersFinished": 0,
-     "startersLeft": [
-      {
-       "player": "Joe Burrow",
-       "pos": "QB",
-       "nfl": "CIN",
-       "game": "@ IND, Sat 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 23.5
-      },
-      {
-       "player": "Chase Brown",
-       "pos": "RB",
-       "nfl": "CIN",
-       "game": "@ IND, Sat 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 15.4
-      },
-      {
-       "player": "Jonah Coleman",
-       "pos": "RB",
-       "nfl": "DEN",
-       "game": "vs BUF, Fri 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 15.2
-      },
-      {
-       "player": "Zay Flowers",
-       "pos": "WR",
-       "nfl": "BAL",
-       "game": "vs CLE, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 14.3
-      },
-      {
-       "player": "Tetairoa McMillan",
-       "pos": "WR",
-       "nfl": "CAR",
-       "game": "@ PIT, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 13.9
-      },
-      {
-       "player": "Harold Fannin Jr.",
-       "pos": "TE",
-       "nfl": "CLE",
-       "game": "@ BAL, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 11.8
-      },
-      {
-       "player": "CeeDee Lamb",
-       "pos": "WR",
-       "nfl": "DAL",
-       "game": "vs JAX, Sun 8:20 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 20
-      },
-      {
-       "player": "Jalen Coker",
-       "pos": "WR",
-       "nfl": "CAR",
-       "game": "@ PIT, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 11.4
-      },
-      {
-       "player": "Chargers D/ST",
-       "pos": "D/ST",
-       "nfl": "LAC",
-       "game": "@ MIA, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 7
-      }
-     ]
-    },
     {
      "team": "Cow Tippers",
      "opponent": "VillageRd Buttkickers",
-     "pts": 0,
-     "proj": 129.2,
-     "startersFinished": 0,
+     "pts": 26,
+     "proj": 130.8,
+     "startersFinished": 2,
      "startersLeft": [
       {
        "player": "Brock Purdy",
@@ -2561,31 +2418,13 @@
        "proj": 15.3
       },
       {
-       "player": "Tyler Allgeier",
-       "pos": "RB",
-       "nfl": "ARI",
-       "game": "@ NO, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 8.4
-      },
-      {
        "player": "Justin Jefferson",
        "pos": "WR",
        "nfl": "MIN",
        "game": "vs WSH, Sat 8:00 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 20
-      },
-      {
-       "player": "Christian Watson",
-       "pos": "WR",
-       "nfl": "GB",
-       "game": "@ CHI, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 16.6
+       "proj": 20.1
       },
       {
        "player": "George Kittle",
@@ -2594,7 +2433,7 @@
        "game": "@ KC, Sun 4:25 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 12.4
+       "proj": 13.3
       },
       {
        "player": "Ladd McConkey",
@@ -2603,7 +2442,7 @@
        "game": "@ MIA, Sun 1:00 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 13.6
+       "proj": 13.5
       },
       {
        "player": "T.J. Hockenson",
@@ -2621,16 +2460,16 @@
        "game": "vs ARI, Sun 1:00 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 7.9
+       "proj": 7.7
       }
      ]
     },
     {
      "team": "VillageRd Buttkickers",
      "opponent": "Cow Tippers",
-     "pts": 0,
-     "proj": 118.9,
-     "startersFinished": 0,
+     "pts": 36.7,
+     "proj": 130.6,
+     "startersFinished": 3,
      "startersLeft": [
       {
        "player": "Jared Goff",
@@ -2642,40 +2481,13 @@
        "proj": 21.6
       },
       {
-       "player": "Kyren Williams",
+       "player": "Jahmyr Gibbs",
        "pos": "RB",
-       "nfl": "LAR",
-       "game": "@ SEA, Fri 8:15 PM",
+       "nfl": "DET",
+       "game": "vs NYG, Mon 8:15 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 9.5
-      },
-      {
-       "player": "Zach Charbonnet",
-       "pos": "RB",
-       "nfl": "SEA",
-       "game": "vs LAR, Fri 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 0
-      },
-      {
-       "player": "Rome Odunze",
-       "pos": "WR",
-       "nfl": "CHI",
-       "game": "vs GB, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 12.6
-      },
-      {
-       "player": "Matthew Golden",
-       "pos": "WR",
-       "nfl": "GB",
-       "game": "@ CHI, Fri 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 16.8
+       "proj": 27.5
       },
       {
        "player": "Sam LaPorta",
@@ -2687,15 +2499,6 @@
        "proj": 9.9
       },
       {
-       "player": "Jahmyr Gibbs",
-       "pos": "RB",
-       "nfl": "DET",
-       "game": "vs NYG, Mon 8:15 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 27.5
-      },
-      {
        "player": "Chris Olave",
        "pos": "WR",
        "nfl": "NO",
@@ -2705,13 +2508,175 @@
        "proj": 15.8
       },
       {
-       "player": "49ers D/ST",
+       "player": "Elic Ayomanor",
+       "pos": "WR",
+       "nfl": "TEN",
+       "game": "@ LV, Sun 4:05 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.1
+      },
+      {
+       "player": "Lions D/ST",
        "pos": "D/ST",
+       "nfl": "DET",
+       "game": "vs NYG, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.1
+      }
+     ]
+    },
+    {
+     "team": "Smoketown Rumspringas",
+     "opponent": "Intercourse Encroachment",
+     "pts": 8.2,
+     "proj": 126.2,
+     "startersFinished": 1,
+     "startersLeft": [
+      {
+       "player": "Joe Burrow",
+       "pos": "QB",
+       "nfl": "CIN",
+       "game": "@ IND, Sat 4:30 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 23.5
+      },
+      {
+       "player": "Chase Brown",
+       "pos": "RB",
+       "nfl": "CIN",
+       "game": "@ IND, Sat 4:30 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.4
+      },
+      {
+       "player": "Zay Flowers",
+       "pos": "WR",
+       "nfl": "BAL",
+       "game": "vs CLE, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.3
+      },
+      {
+       "player": "Tetairoa McMillan",
+       "pos": "WR",
+       "nfl": "CAR",
+       "game": "@ PIT, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.8
+      },
+      {
+       "player": "Harold Fannin Jr.",
+       "pos": "TE",
+       "nfl": "CLE",
+       "game": "@ BAL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.8
+      },
+      {
+       "player": "CeeDee Lamb",
+       "pos": "WR",
+       "nfl": "DAL",
+       "game": "vs JAX, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20
+      },
+      {
+       "player": "Jordan Addison",
+       "pos": "WR",
+       "nfl": "MIN",
+       "game": "vs WSH, Sat 8:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.5
+      },
+      {
+       "player": "Chargers D/ST",
+       "pos": "D/ST",
+       "nfl": "LAC",
+       "game": "@ MIA, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 6.8
+      }
+     ]
+    },
+    {
+     "team": "Intercourse Encroachment",
+     "opponent": "Smoketown Rumspringas",
+     "pts": 14.6,
+     "proj": 119.7,
+     "startersFinished": 2,
+     "startersLeft": [
+      {
+       "player": "Christian McCaffrey",
+       "pos": "RB",
        "nfl": "SF",
        "game": "@ KC, Sun 4:25 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 5.2
+       "proj": 20
+      },
+      {
+       "player": "Kenneth Walker III",
+       "pos": "RB",
+       "nfl": "KC",
+       "game": "vs SF, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 20.2
+      },
+      {
+       "player": "Tee Higgins",
+       "pos": "WR",
+       "nfl": "CIN",
+       "game": "@ IND, Sat 4:30 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 14.2
+      },
+      {
+       "player": "Hunter Henry",
+       "pos": "TE",
+       "nfl": "NE",
+       "game": "@ NYJ, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 8.3
+      },
+      {
+       "player": "Javonte Williams",
+       "pos": "RB",
+       "nfl": "DAL",
+       "game": "vs JAX, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 16.8
+      },
+      {
+       "player": "Sean Tucker",
+       "pos": "RB",
+       "nfl": "TB",
+       "game": "@ ATL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 18.8
+      },
+      {
+       "player": "Jets D/ST",
+       "pos": "D/ST",
+       "nfl": "NYJ",
+       "game": "vs NE, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 6.9
       }
      ]
     }
@@ -2812,6 +2777,32 @@
  ],
  "recentPickups": [
   {
+   "date": "2026-12-25",
+   "week": 16,
+   "type": "free agent",
+   "team": "Thatcher's Wackers",
+   "bid": 0,
+   "added": [
+    "Reggie Virgil (WR)"
+   ],
+   "dropped": [
+    "Matthew Stafford (QB)"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "week": 16,
+   "type": "free agent",
+   "team": "Elam's Ramblers",
+   "bid": 0,
+   "added": [
+    "Browns D/ST (D/ST)"
+   ],
+   "dropped": [
+    "Sione Vaki (RB)"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "week": 16,
    "type": "waiver claim",
@@ -2898,119 +2889,6 @@
    ],
    "dropped": [
     "Mike Gesicki (TE)"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "week": 15,
-   "type": "free agent",
-   "team": "The Fishsticks",
-   "bid": 0,
-   "added": [
-    "Tyler Higbee (TE)"
-   ],
-   "dropped": []
-  },
-  {
-   "date": "2026-12-17",
-   "week": 15,
-   "type": "free agent",
-   "team": "Elam's Ramblers",
-   "bid": 0,
-   "added": [
-    "J.K. Dobbins (RB)"
-   ],
-   "dropped": [
-    "Ameer Abdullah (RB)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "waiver claim",
-   "team": "Burnin  Ballers",
-   "bid": 200,
-   "added": [
-    "Justin Herbert (QB)"
-   ],
-   "dropped": [
-    "Bam Knight (RB)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "waiver claim",
-   "team": "Intercourse Encroachment",
-   "bid": 161,
-   "added": [
-    "Sean Tucker (RB)"
-   ],
-   "dropped": [
-    "Brian Thomas Jr. (WR)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "waiver claim",
-   "team": "Intercourse Encroachment",
-   "bid": 101,
-   "added": [
-    "Jets D/ST (D/ST)"
-   ],
-   "dropped": [
-    "Eagles D/ST (D/ST)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "waiver claim",
-   "team": "Smoketown Rumspringas",
-   "bid": 30,
-   "added": [
-    "Adonai Mitchell (WR)"
-   ],
-   "dropped": []
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "waiver claim",
-   "team": "Thatcher's Wackers",
-   "bid": 10,
-   "added": [
-    "Raheim Sanders (RB)"
-   ],
-   "dropped": [
-    "Bears D/ST (D/ST)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "free agent",
-   "team": "Cow Tippers",
-   "bid": 0,
-   "added": [
-    "Josh Williams (RB)"
-   ],
-   "dropped": [
-    "Jaylen Wright (RB)"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "week": 15,
-   "type": "free agent",
-   "team": "Thatcher's Wackers",
-   "bid": 0,
-   "added": [
-    "Kaelon Black (RB)"
-   ],
-   "dropped": [
-    "Tank Bigsby (RB)"
    ]
   }
  ],
