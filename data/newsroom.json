@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-26T15:49:39.386Z",
+ "fetchedAt": "2026-12-26T15:57:56.089Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -2390,7 +2390,7 @@
    }
   ],
   "liveStatus": {
-   "asOf": "2026-12-26T15:49:34.415Z",
+   "asOf": "2026-12-26T15:57:49.871Z",
    "teams": [
     {
      "team": "Cow Tippers",

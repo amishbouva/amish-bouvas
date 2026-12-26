@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "label": "Saturday Edition",
+      "week": 16,
+      "publishedAt": "2026-12-26T15:57:56.789Z",
+      "stories": [
+        {
+          "kicker": "Game of the week",
+          "headline": "Doug gets all day Monday to wonder if 66 points is enough",
+          "dek": "Scott leads 36.7 to 26.0 so far, but the Cow Tippers are projected to squeak by 130.8 to 130.6.",
+          "body": [
+            "Doug’s last two starters kick off Sunday at 4:25. His big brother has four Lions going Monday night. Before Doug can start worrying about Monday, he’s got to get past Matthew Golden. Golden already put up 16.5 for Scott. Doug got 15.9 from Emanuel Wilson and 10.1 from Christian Watson, which sounds pretty good until you realize Scott got 10.6 from Kyren Williams and another 9.6 from Rome Odunze. Doug brought two guys to a fight and the third guy punched him right in the calculator.",
+            "Tonight at 8 Eastern, Justin Jefferson and T.J. Hockenson get first crack at that 10.7-point deficit. They project for 31.7 combined against Washington. Hit those numbers and Doug’s up 21.0 with Scott still waiting for Sunday. Enjoy that lead, buddy. Take a picture with it. Get one vertical for the lock screen.",
+            "Jared Goff, Jahmyr Gibbs, Sam LaPorta and the Detroit defense project for 66.1 points combined. Doug could go to bed Sunday up 66 and still wake up the underdog. And imagine trying to put this game away with Detroit on its own one-yard line. Goff drops back. Doug wants a handoff. It goes to Gibbs. Doug wants the pass back. By halftime he’ll be rooting for the punter to take the snap on first down. Then he’ll remember he still needs the Giants to score on Scott’s defense.",
+            "This is going to be particularly hard on Doug. Usually when he’s sitting on an enormous handicap, he gets to spend the whole afternoon telling everybody how he got it."
+          ]
+        },
+        {
+          "kicker": "Saturday at 4:30 ET",
+          "headline": "Roger needs Joe Burrow to quit throwing to Bryan’s guy",
+          "dek": "Bryan leads 14.6 to 8.2 so far, with Tee Higgins up next against Roger’s Burrow and Chase Brown.",
+          "body": [
+            "Caleb Williams gave Bryan 9.4 points. Burrow projects for 23.5. There goes Bryan’s entire lead, twice over, if Roger can just get his quarterback to cooperate. That’s the easy part. Now try drawing up a play for Cincinnati that makes Roger happy. Start with Brown, who projects for 15.4 in Indianapolis. Give him the ball at the one. Roger gets a touchdown and Burrow gets a lovely view of it.",
+            "A touchdown pass to Brown pays Roger at both ends. A touchdown pass to Higgins puts points on Bryan’s side too. Higgins projects for 14.2, almost exactly the 14.1 Roger expects to pick up at quarterback. Bryan could get the entire dent pulled out of his car at the very same intersection where Roger hit him.",
+            "Here’s the Saturday math. Give everybody in Indianapolis his projection and Roger comes out ahead 47.1 to 28.8. Then Jordan Addison gets Washington at 8 Eastern. Another 11.5 puts Smoketown up 29.8 overnight. Even with that kind of cushion, Roger’s projected to have just 6.5 left by the time this thing ends. Imagine spending all Saturday blowing up an air mattress and hearing that little whistle the second you lie down.",
+            "So if Burrow spends the afternoon feeding Higgins, show a little professional courtesy. Before you start yelling at the man, take a second to appreciate how much you two have in common. Roger drafted two fantasy teams at once this year. He ought to be thrilled to finally see somebody else trying to run both offenses."
+          ]
+        },
+        {
+          "kicker": "Sunday at 4:25 ET",
+          "headline": "Bryan needs both teams to establish the run in Kansas City",
+          "dek": "Christian McCaffrey and Kenneth Walker III project for 40.2 of Bryan’s 119.7 points against Roger’s projected 126.2.",
+          "body": [
+            "Bryan has McCaffrey carrying the ball for San Francisco and Walker carrying it for Kansas City. Doug has Brock Purdy throwing to George Kittle for the 49ers. That gives Bryan a rooting interest in pretty much every snap. Kansas City gets the ball, give it to Walker. San Francisco gets the ball, give it to McCaffrey. Third and forever? Bryan would like to see how the fellas do with a little more room.",
+            "Picture Purdy finding Kittle wide open at the goal line. Doug’s up off the couch. Bryan’s screaming for Kittle to go down at the one. Purdy and Kittle project for 36.6 combined against Scott. McCaffrey’s share of Bryan’s haul is 20.0. Try explaining to Doug that the very best thing his tight end can do for the league is fall flat on his face.",
+            "Bryan could use the extra trip into the end zone before Sunday night. His last starter is Javonte Williams, projected for 16.8 against Jacksonville. Roger closes with CeeDee Lamb in the same game at 20.0. So even if Bryan pulls dead even by dinner, he’s still got to find another 3.2 just to keep pace on paper. And then he gets to spend the evening trying to tackle Lamb with the remote.",
+            "Give Kittle some incentive, Bryan. Offer him free pretzels for life and throw in the cheese sauce. The poor guy could get tackled six inches short of a touchdown and have a standing ovation waiting for him at every Auntie Anne’s Bryan owns."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-24",
       "date": "2026-12-24",
       "label": "Thursday Edition",
