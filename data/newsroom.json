@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-26T15:57:56.089Z",
+ "fetchedAt": "2026-12-28T20:15:11.213Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -2335,8 +2335,8 @@
    {
     "home": "VillageRd Buttkickers",
     "away": "Cow Tippers",
-    "livePoints": "36.7-25.96",
-    "projected": "130.64-130.76",
+    "livePoints": "60.8-84.5",
+    "projected": "126.98-84.5",
     "allTimeHeadToHead": "Scott 10-15 vs Doug",
     "homeRecord": "19-9",
     "awayRecord": "16-12"
@@ -2344,8 +2344,8 @@
    {
     "home": "Smoketown Rumspringas",
     "away": "Intercourse Encroachment",
-    "livePoints": "8.2-14.6",
-    "projected": "126.21-119.7",
+    "livePoints": "108.58-97.2",
+    "projected": "108.58-97.2",
     "allTimeHeadToHead": "Roger 11-12 vs Bryan",
     "homeRecord": "18-10",
     "awayRecord": "17-11"
@@ -2353,123 +2353,51 @@
   ],
   "alreadyPlayedStandouts": [
    {
+    "team": "Smoketown Rumspringas",
+    "player": "Joe Burrow",
+    "pos": "QB",
+    "pts": 29.48
+   },
+   {
+    "team": "Intercourse Encroachment",
+    "player": "Sean Tucker",
+    "pos": "RB",
+    "pts": 23.9
+   },
+   {
+    "team": "Smoketown Rumspringas",
+    "player": "Tetairoa McMillan",
+    "pos": "WR",
+    "pts": 22.7
+   },
+   {
+    "team": "Intercourse Encroachment",
+    "player": "Kenneth Walker III",
+    "pos": "RB",
+    "pts": 17.1
+   },
+   {
+    "team": "VillageRd Buttkickers",
+    "player": "Chris Olave",
+    "pos": "WR",
+    "pts": 16.9
+   },
+   {
     "team": "VillageRd Buttkickers",
     "player": "Matthew Golden",
     "pos": "WR",
     "pts": 16.5
-   },
-   {
-    "team": "Cow Tippers",
-    "player": "Emanuel Wilson",
-    "pos": "RB",
-    "pts": 15.9
-   },
-   {
-    "team": "VillageRd Buttkickers",
-    "player": "Kyren Williams",
-    "pos": "RB",
-    "pts": 10.6
-   },
-   {
-    "team": "Cow Tippers",
-    "player": "Christian Watson",
-    "pos": "WR",
-    "pts": 10.06
-   },
-   {
-    "team": "VillageRd Buttkickers",
-    "player": "Rome Odunze",
-    "pos": "WR",
-    "pts": 9.6
-   },
-   {
-    "team": "Intercourse Encroachment",
-    "player": "Caleb Williams",
-    "pos": "QB",
-    "pts": 9.4
    }
   ],
   "liveStatus": {
-   "asOf": "2026-12-26T15:57:49.871Z",
+   "asOf": "2026-12-28T20:15:05.882Z",
    "teams": [
-    {
-     "team": "Cow Tippers",
-     "opponent": "VillageRd Buttkickers",
-     "pts": 26,
-     "proj": 130.8,
-     "startersFinished": 2,
-     "startersLeft": [
-      {
-       "player": "Brock Purdy",
-       "pos": "QB",
-       "nfl": "SF",
-       "game": "@ KC, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 23.3
-      },
-      {
-       "player": "Travis Etienne Jr.",
-       "pos": "RB",
-       "nfl": "NO",
-       "game": "vs ARI, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 15.3
-      },
-      {
-       "player": "Justin Jefferson",
-       "pos": "WR",
-       "nfl": "MIN",
-       "game": "vs WSH, Sat 8:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 20.1
-      },
-      {
-       "player": "George Kittle",
-       "pos": "TE",
-       "nfl": "SF",
-       "game": "@ KC, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 13.3
-      },
-      {
-       "player": "Ladd McConkey",
-       "pos": "WR",
-       "nfl": "LAC",
-       "game": "@ MIA, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 13.5
-      },
-      {
-       "player": "T.J. Hockenson",
-       "pos": "TE",
-       "nfl": "MIN",
-       "game": "vs WSH, Sat 8:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 11.6
-      },
-      {
-       "player": "Saints D/ST",
-       "pos": "D/ST",
-       "nfl": "NO",
-       "game": "vs ARI, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 7.7
-      }
-     ]
-    },
     {
      "team": "VillageRd Buttkickers",
      "opponent": "Cow Tippers",
-     "pts": 36.7,
-     "proj": 130.6,
-     "startersFinished": 3,
+     "pts": 60.8,
+     "proj": 127,
+     "startersFinished": 5,
      "startersLeft": [
       {
        "player": "Jared Goff",
@@ -2478,7 +2406,7 @@
        "game": "vs NYG, Mon 8:15 PM",
        "status": "not started",
        "ptsSoFar": 0,
-       "proj": 21.6
+       "proj": 21.7
       },
       {
        "player": "Jahmyr Gibbs",
@@ -2499,24 +2427,6 @@
        "proj": 9.9
       },
       {
-       "player": "Chris Olave",
-       "pos": "WR",
-       "nfl": "NO",
-       "game": "vs ARI, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 15.8
-      },
-      {
-       "player": "Elic Ayomanor",
-       "pos": "WR",
-       "nfl": "TEN",
-       "game": "@ LV, Sun 4:05 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 12.1
-      },
-      {
        "player": "Lions D/ST",
        "pos": "D/ST",
        "nfl": "DET",
@@ -2530,155 +2440,26 @@
     {
      "team": "Smoketown Rumspringas",
      "opponent": "Intercourse Encroachment",
-     "pts": 8.2,
-     "proj": 126.2,
-     "startersFinished": 1,
-     "startersLeft": [
-      {
-       "player": "Joe Burrow",
-       "pos": "QB",
-       "nfl": "CIN",
-       "game": "@ IND, Sat 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 23.5
-      },
-      {
-       "player": "Chase Brown",
-       "pos": "RB",
-       "nfl": "CIN",
-       "game": "@ IND, Sat 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 15.4
-      },
-      {
-       "player": "Zay Flowers",
-       "pos": "WR",
-       "nfl": "BAL",
-       "game": "vs CLE, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 14.3
-      },
-      {
-       "player": "Tetairoa McMillan",
-       "pos": "WR",
-       "nfl": "CAR",
-       "game": "@ PIT, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 14.8
-      },
-      {
-       "player": "Harold Fannin Jr.",
-       "pos": "TE",
-       "nfl": "CLE",
-       "game": "@ BAL, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 11.8
-      },
-      {
-       "player": "CeeDee Lamb",
-       "pos": "WR",
-       "nfl": "DAL",
-       "game": "vs JAX, Sun 8:20 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 20
-      },
-      {
-       "player": "Jordan Addison",
-       "pos": "WR",
-       "nfl": "MIN",
-       "game": "vs WSH, Sat 8:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 11.5
-      },
-      {
-       "player": "Chargers D/ST",
-       "pos": "D/ST",
-       "nfl": "LAC",
-       "game": "@ MIA, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 6.8
-      }
-     ]
+     "pts": 108.6,
+     "proj": 108.6,
+     "startersFinished": 9,
+     "startersLeft": []
     },
     {
      "team": "Intercourse Encroachment",
      "opponent": "Smoketown Rumspringas",
-     "pts": 14.6,
-     "proj": 119.7,
-     "startersFinished": 2,
-     "startersLeft": [
-      {
-       "player": "Christian McCaffrey",
-       "pos": "RB",
-       "nfl": "SF",
-       "game": "@ KC, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 20
-      },
-      {
-       "player": "Kenneth Walker III",
-       "pos": "RB",
-       "nfl": "KC",
-       "game": "vs SF, Sun 4:25 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 20.2
-      },
-      {
-       "player": "Tee Higgins",
-       "pos": "WR",
-       "nfl": "CIN",
-       "game": "@ IND, Sat 4:30 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 14.2
-      },
-      {
-       "player": "Hunter Henry",
-       "pos": "TE",
-       "nfl": "NE",
-       "game": "@ NYJ, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 8.3
-      },
-      {
-       "player": "Javonte Williams",
-       "pos": "RB",
-       "nfl": "DAL",
-       "game": "vs JAX, Sun 8:20 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 16.8
-      },
-      {
-       "player": "Sean Tucker",
-       "pos": "RB",
-       "nfl": "TB",
-       "game": "@ ATL, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 18.8
-      },
-      {
-       "player": "Jets D/ST",
-       "pos": "D/ST",
-       "nfl": "NYJ",
-       "game": "vs NE, Sun 1:00 PM",
-       "status": "not started",
-       "ptsSoFar": 0,
-       "proj": 6.9
-      }
-     ]
+     "pts": 97.2,
+     "proj": 97.2,
+     "startersFinished": 9,
+     "startersLeft": []
+    },
+    {
+     "team": "Cow Tippers",
+     "opponent": "VillageRd Buttkickers",
+     "pts": 84.5,
+     "proj": 84.5,
+     "startersFinished": 9,
+     "startersLeft": []
     }
    ]
   }
@@ -2850,45 +2631,6 @@
    ],
    "dropped": [
     "Packers D/ST (D/ST)"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "week": 15,
-   "type": "free agent",
-   "team": "The Pig  Killers",
-   "bid": 0,
-   "added": [
-    "Geno Smith (QB)"
-   ],
-   "dropped": [
-    "Ryan Flournoy (WR)"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "week": 15,
-   "type": "free agent",
-   "team": "Burnin  Ballers",
-   "bid": 0,
-   "added": [
-    "Commanders D/ST (D/ST)"
-   ],
-   "dropped": [
-    "Panthers D/ST (D/ST)"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "week": 15,
-   "type": "free agent",
-   "team": "Elam's Ramblers",
-   "bid": 0,
-   "added": [
-    "Tommy Tremble (TE)"
-   ],
-   "dropped": [
-    "Mike Gesicki (TE)"
    ]
   }
  ],
