@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "label": "Monday Edition",
+      "week": 16,
+      "publishedAt": "2026-12-28T20:25:06.016Z",
+      "stories": [
+        {
+          "kicker": "Monday night watch",
+          "headline": "Jahmyr Gibbs could erase Doug’s lead all by himself",
+          "dek": "The Cow Tippers lead 84.5 to 60.8, and Scott has four Lions left against the Giants at 8:15 Eastern.",
+          "body": [
+            "Doug, you know how at the produce stand you put a nice big tomato on the scale and then take your hand off so the customer can see what it actually weighs? Go ahead and leave your hand on there tonight.",
+            "All nine Cow Tippers are done. That 23.7-point lead is everything Doug could scrape together for the semifinal. Jahmyr Gibbs alone projects for 27.5. Give him that and Scott could get a combined zero from Jared Goff, Sam LaPorta and the Detroit defense and still sneak past his little brother by 3.8. Imagine how gracious Scott would be about getting to the championship game with three guys tied for last on his own team.",
+            "Maybe Doug can keep Gibbs to half his projection. Terrific. Now do it to Goff, too. Give LaPorta and the defense the same haircut. That takes Scott’s remaining projection from 66.2 down to 33.1 and leaves Doug down 9.4. You just got half off everything in the store, buddy. Your card still declined.",
+            "Here’s the particularly rotten part for Doug. Last week he put up 116.1 to get past Thatcher. Even if he could bring that whole lineup’s score back for the semifinal, he’d still be looking up at Scott’s projected 127.0. At this point the fairest thing would be to let Doug pick which of Scott’s four starters gets to play tonight. And for the love of God, somebody stand next to him when he does it. He could still pick the wrong one."
+          ]
+        },
+        {
+          "kicker": "Semifinal scoreboard",
+          "headline": "Half of McMillan’s points would still leave Roger ahead by a whisker",
+          "dek": "Smoketown leads Intercourse 108.6 to 97.2 so far, with all 18 starters finished.",
+          "body": [
+            "Tetairoa McMillan put up 22.7 for Roger. Take half of that away and both teams round to 97.2, with Roger still ahead by three hundredths of a point. You’d have to turn the scoreboard sideways and smack it against the kitchen counter to get the last little bit of Roger’s lead out.",
+            "Luckily for Roger, he gets the whole thing. McMillan and Joe Burrow, who threw in 29.5, have supplied 52.2 of Smoketown’s 108.6 points so far. The other seven starters chipped in 56.4. Picture seven grown men carrying one end of a couch and periodically asking the two guys at the other end if they need a break.",
+            "Bryan had a pretty good pair of his own. Sean Tucker put up 23.9 and Kenneth Walker III added 17.1. That’s 41.0 between them. Take those two off Bryan’s side and Burrow and McMillan off Roger’s and you’ve got Smoketown ahead 56.4 to 56.2. Seven guys apiece, a trip to the final on the line, and the entire difference between them could fit in the little paper cup Roger puts the mustard in.",
+            "Both teams are out of starters, so the projected margin going into Monday night is still 11.4. Roger’s pretzel stand once got a few seconds of national television during an NFL game. If the cameras ever come back, I’d like to see them spend a little time with the seven guys who protected that two-tenths of a point. Get everybody in the shot. Have them hold up the cup. One at a time, like they do with the Stanley Cup."
+          ]
+        },
+        {
+          "kicker": "The quarterfinal hangover",
+          "headline": "Bryan’s missing 80.8 points, and Burnie knows where they went",
+          "dek": "Intercourse scored 178.0 in the quarterfinals and has 97.2 so far against Smoketown.",
+          "body": [
+            "Of all the people who might look at Bryan’s score this Monday and wonder where the rest of it is, Burnie has the most compelling reason to drive over there and check under the cushions himself.",
+            "Last week Burnie put up 140.2 in the quarterfinals. Bryan beat him by 37.8. This week Bryan’s out of starters at 97.2, trailing Roger by 11.4 with a spot in the championship game at stake. Burnie, a wedding DJ, ought to recognize what happened here. Bryan played every song anybody wanted to hear while the caterers were still putting the forks out.",
+            "Here’s how spectacularly Bryan mistimed the whole thing. Take 12.0 points off last week’s score and slide them over to this week. He’d have beaten Burnie by 25.8 and he’d be sitting on a 109.2 to 108.6 lead over Roger right now. Take another 12.0 off last week just for the fun of it. Still enough to beat Burnie. Do it a third time. Still enough to beat Burnie.",
+            "That’s how much extra Bryan piled on a guy he only had to eliminate once. And now he gets to sit through an entire Monday night game with nobody left to give him so much as a tenth of a point. If I’m Burnie, I’m setting up the speakers right out on Bryan’s lawn tonight. Take requests all evening. Even if Bryan comes out and offers you cash, play absolutely nothing. Then at eight o’clock next Monday morning, blow the windows out of the house."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-26",
       "date": "2026-12-26",
       "label": "Saturday Edition",
