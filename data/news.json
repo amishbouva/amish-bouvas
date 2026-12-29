@@ -1,6 +1,48 @@
 {
   "editions": [
     {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "label": "Tuesday Edition",
+      "week": 17,
+      "publishedAt": "2026-12-29T20:30:05.916Z",
+      "stories": [
+        {
+          "kicker": "Championship matchup",
+          "headline": "Scott earns a third crack at Roger’s lousy three points",
+          "dek": "The top two seeds advanced, and Smoketown has already beaten VillageRd twice by a combined 5.9 points.",
+          "body": [
+            "Scott won his semifinal by 28.2. Roger won his by 11.4. Now we can get back to the delicate business of Roger beating Scott by the width of a toenail. VillageRd took care of the Cow Tippers, 112.7 to 84.5. Smoketown beat Intercourse, 108.6 to 97.2. Put the winners across from each other this weekend and Scott wins by 4.1. I’d like to congratulate Scott on his impeccable choice of weekends to play Doug.",
+            "In Week 7, Roger won 124.6 to 121.6. In Week 14, Scott went all the way up to 141.1. Roger went to 144.1. Look at the trouble Scott went to for that rematch. He found another 19.5 points. Roger found another 19.5 points. Imagine passing a guy on the highway, driving like an absolute lunatic for forty minutes and pulling into your driveway just in time to see him getting the mail in your bathrobe.",
+            "Here’s the truly obnoxious part. Give Scott a field goal’s worth of extra points in each game and he wins both. You’d need the full scoreboard to see it, but he wins both. Now Roger’s projected to win the championship game 132.9 to 118.8. Fourteen whole points. Please. This is a man who’d come into Scott’s restaurant, order a glass of water, ask for a lemon, make lemonade at the table and take the rest of the sugar packets home in his sock.",
+            "Scott, buddy, just this once, try scoring six. I’m dying to see if this little creep stops at nine."
+          ]
+        },
+        {
+          "kicker": "The brothers’ semifinal",
+          "headline": "Doug could’ve borrowed Thatcher’s entire lineup and still lost to Scott",
+          "dek": "The Cow Tippers knocked out Thatcher by 5.8, then scored 31.6 fewer points in the semifinal.",
+          "body": [
+            "Doug hung 177.9 on Scott in Week 13. Three weeks later, with a trip to the championship on the line, he couldn’t get halfway back. Cut that Week 13 team clean down the middle and either half beats the collection of loose change Doug brought to the semifinal.",
+            "Thatcher’s 110.3 from the quarterfinals would’ve gotten Doug within 2.4 of his big brother. Doug’s own 116.1 would’ve beaten Scott by 3.4. That’s how easy Scott made this. He beat Doug 150.3 to 136.8 in the opener, then scored 133.4 in that Week 13 beating. Now he’s down to 112.7. Every time these two play, Scott takes a little more off until eventually he’s going to be standing there in the driveway rolling a football to Doug underhand.",
+            "And Doug still lost by 28.2. You know what’s going to bother him about that 44.5-point win in Week 13? Try telling your older brother you beat him by more. Go ahead. Get a pencil, write down all three scores, add them up and show Scott how you actually outscored him over the three games. You’ve got him by 2.8 points, Doug. You’re the undisputed champion of addition. He’ll give it the careful consideration it deserves, fold it into a little airplane and fly it directly into your eye. Instead, Doug put up 84.5. Remember when that golf trip to Bandon Dunes filled up before Scott could get in?",
+            "Awfully sweet of Doug to get there early this time and save Scott a spot in the championship."
+          ]
+        },
+        {
+          "kicker": "The pretzel rematch",
+          "headline": "Roger beats Bryan twice and gets the second one wholesale",
+          "dek": "Smoketown spent 32.4 fewer points on the rematch and still sent Intercourse home by double digits.",
+          "body": [
+            "Back in Week 2, Roger needed to clear Bryan’s 119.7 and put up 141.0. In the semifinal, Roger would’ve lost that game by 11.1. That’s the beauty of getting the same opponent twice. You can spend the entire regular season studying film, fine-tuning your lineup and figuring out how to squeeze another point out of every position. Or you can knock off early and see if Bryan has a better offer.",
+            "Fortunately, he knows a guy in the pretzel business who can do it cheaper.",
+            "Bryan came down to 97.2. That’s a discount of 22.5 points off the original price. Roger took every bit of it and still nearly got himself in trouble. His winning margin went from 21.3 to 11.4. Give these two another couple rounds of negotiations and they’ll be down at Reading Terminal Market haggling over who gets to lick the salt off the inside of the bag.",
+            "And please appreciate what Roger got for his money. In Week 2, 141.0 bought him a regular-season win. This time he walked out with a date with Scott for the league championship and enough points left over to give Bryan ten back. Go ahead, Roger. Give him the ten. Let him get all excited when he sees the extra digit pop up on the front of his score. Then let him do the math. All that excitement and he’s still going home by 1.4. Bryan, buddy, when another franchise owner asks how low you can go, you’re allowed to hang up."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28",
       "date": "2026-12-28",
       "label": "Monday Edition",

@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-29T17:28:25.608Z",
+ "fetchedAt": "2026-12-29T20:30:05.154Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -2262,7 +2262,7 @@
     "home": "VillageRd Buttkickers",
     "away": "Smoketown Rumspringas",
     "livePoints": "0-0",
-    "projected": "119.61-133.02",
+    "projected": "118.84-132.87",
     "allTimeHeadToHead": "Scott 12-10 vs Roger",
     "homeRecord": "19-9",
     "awayRecord": "18-10"
