@@ -120,7 +120,7 @@
    ]
   }
  },
- "fetchedAt": "2026-12-29T20:30:05.154Z",
+ "fetchedAt": "2026-12-30T21:55:06.062Z",
  "notes": [
   "Only regular-season weeks count the league median. Playoff results are head-to-head only. The standings record, h2h and vsMedian fields describe regular-season results.",
   "During the postseason, feature only the original championship playoff qualifiers. Do not cover consolation games, non-qualifying teams, or a new suspension race. Use playoffResults for completed playoff matchups; weeks contains regular-season results only.",
@@ -254,7 +254,7 @@
    "pa": 1678.22,
    "streak": "W8",
    "trades": 1,
-   "pickups": 20,
+   "pickups": 21,
    "faabSpent": 1000,
    "h2h": "8-6",
    "vsMedian": "10-4",
@@ -368,7 +368,7 @@
    "pa": 1650.04,
    "streak": "W2",
    "trades": 1,
-   "pickups": 37,
+   "pickups": 38,
    "faabSpent": 1000,
    "h2h": "7-7",
    "vsMedian": "9-5",
@@ -596,7 +596,7 @@
    "pa": 1815.2,
    "streak": "L1",
    "trades": 1,
-   "pickups": 42,
+   "pickups": 44,
    "faabSpent": 1000,
    "h2h": "5-9",
    "vsMedian": "6-8",
@@ -2262,14 +2262,198 @@
     "home": "VillageRd Buttkickers",
     "away": "Smoketown Rumspringas",
     "livePoints": "0-0",
-    "projected": "118.84-132.87",
+    "projected": "118.86-132.95",
     "allTimeHeadToHead": "Scott 12-10 vs Roger",
     "homeRecord": "19-9",
     "awayRecord": "18-10"
    }
   ],
   "alreadyPlayedStandouts": [],
-  "liveStatus": null
+  "liveStatus": {
+   "asOf": "2026-12-30T21:55:02.907Z",
+   "teams": [
+    {
+     "team": "Smoketown Rumspringas",
+     "opponent": "VillageRd Buttkickers",
+     "pts": 0,
+     "proj": 133,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Joe Burrow",
+       "pos": "QB",
+       "nfl": "CIN",
+       "game": "vs BAL, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 25.3
+      },
+      {
+       "player": "Chase Brown",
+       "pos": "RB",
+       "nfl": "CIN",
+       "game": "vs BAL, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13.3
+      },
+      {
+       "player": "Jonah Coleman",
+       "pos": "RB",
+       "nfl": "DEN",
+       "game": "@ NE, Sun 8:20 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 13
+      },
+      {
+       "player": "Zay Flowers",
+       "pos": "WR",
+       "nfl": "BAL",
+       "game": "@ CIN, Thu 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.3
+      },
+      {
+       "player": "Tetairoa McMillan",
+       "pos": "WR",
+       "nfl": "CAR",
+       "game": "vs SEA, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.2
+      },
+      {
+       "player": "Harold Fannin Jr.",
+       "pos": "TE",
+       "nfl": "CLE",
+       "game": "vs IND, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 12.3
+      },
+      {
+       "player": "CeeDee Lamb",
+       "pos": "WR",
+       "nfl": "DAL",
+       "game": "vs NYG, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 19.9
+      },
+      {
+       "player": "Jordan Addison",
+       "pos": "WR",
+       "nfl": "MIN",
+       "game": "@ NYJ, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.2
+      },
+      {
+       "player": "Bills D/ST",
+       "pos": "D/ST",
+       "nfl": "BUF",
+       "game": "@ MIA, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 7.5
+      }
+     ]
+    },
+    {
+     "team": "VillageRd Buttkickers",
+     "opponent": "Smoketown Rumspringas",
+     "pts": 0,
+     "proj": 118.9,
+     "startersFinished": 0,
+     "startersLeft": [
+      {
+       "player": "Jared Goff",
+       "pos": "QB",
+       "nfl": "DET",
+       "game": "@ CHI, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 19.2
+      },
+      {
+       "player": "Jahmyr Gibbs",
+       "pos": "RB",
+       "nfl": "DET",
+       "game": "@ CHI, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 25.5
+      },
+      {
+       "player": "Kyren Williams",
+       "pos": "RB",
+       "nfl": "LAR",
+       "game": "@ TB, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.1
+      },
+      {
+       "player": "Rome Odunze",
+       "pos": "WR",
+       "nfl": "CHI",
+       "game": "vs DET, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 11.8
+      },
+      {
+       "player": "Matthew Golden",
+       "pos": "WR",
+       "nfl": "GB",
+       "game": "vs HOU, Mon 8:15 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15.2
+      },
+      {
+       "player": "Sam LaPorta",
+       "pos": "TE",
+       "nfl": "DET",
+       "game": "@ CHI, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 9.7
+      },
+      {
+       "player": "Chris Olave",
+       "pos": "WR",
+       "nfl": "NO",
+       "game": "@ ATL, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 15
+      },
+      {
+       "player": "Elic Ayomanor",
+       "pos": "WR",
+       "nfl": "TEN",
+       "game": "vs PIT, Sun 1:00 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 6.9
+      },
+      {
+       "player": "Lions D/ST",
+       "pos": "D/ST",
+       "nfl": "DET",
+       "game": "@ CHI, Sun 4:25 PM",
+       "status": "not started",
+       "ptsSoFar": 0,
+       "proj": 4.5
+      }
+     ]
+    }
+   ]
+  }
  },
  "nextWeek": {
   "week": 18,
@@ -2364,6 +2548,58 @@
   }
  ],
  "recentPickups": [
+  {
+   "date": "2026-12-30",
+   "week": 17,
+   "type": "waiver claim",
+   "team": "Thatcher's Wackers",
+   "bid": 0,
+   "added": [
+    "Savion Williams (WR)"
+   ],
+   "dropped": [
+    "Michael Mayer (TE)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "week": 17,
+   "type": "waiver claim",
+   "team": "Elam's Ramblers",
+   "bid": 0,
+   "added": [
+    "Ja'Kobi Lane (WR)"
+   ],
+   "dropped": [
+    "Brandon Aiyuk (WR)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "week": 17,
+   "type": "waiver claim",
+   "team": "Smoketown Rumspringas",
+   "bid": 0,
+   "added": [
+    "Bills D/ST (D/ST)"
+   ],
+   "dropped": [
+    "Jaguars D/ST (D/ST)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "week": 17,
+   "type": "waiver claim",
+   "team": "Elam's Ramblers",
+   "bid": 0,
+   "added": [
+    "Juwan Johnson (TE)"
+   ],
+   "dropped": [
+    "Chig Okonkwo (TE)"
+   ]
+  },
   {
    "date": "2026-12-25",
    "week": 16,
