@@ -1,6 +1,54 @@
 {
   "editions": [
     {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "label": "Thursday Edition",
+      "week": 17,
+      "publishedAt": "2026-12-31T17:34:53.115Z",
+      "stories": [
+        {
+          "kicker": "Championship history",
+          "headline": "Roger doubles his career playoff wins in time to meet a four-time runner-up",
+          "dek": "Scott has won two titles, but Roger will be especially interested in the other four finals.",
+          "body": [
+            "Roger went 1–5 across five playoff trips through 2025. Then he beat Bryan in the semifinal and doubled his lifetime supply of postseason wins. Now he gets Scott, who finished second in 2006, 2007, 2012 and 2023.",
+            "Chad did the honors in 2018, the last time Roger got this far. Chad also beat Scott in the 2023 final. Imagine those two getting together to study film and slowly realizing they’ve each brought a wedding video of the same man marrying somebody else.",
+            "The really impressive stretch was Scott’s first two trips to the final. Randy beat him in 2006. Scott went right back the following year and lost to Josh Harter. You know how hard it is to get back there in consecutive seasons? Scott pulled it off just to make absolutely sure it wasn’t something Randy was doing.",
+            "Then came the breakthrough against Randy in 2010, followed by another loss to Randy in 2012. Three finals together. At that point you can just leave the good folding chairs up in the garage.",
+            "Scott came into this postseason with 13 playoff wins in 11 trips. Roger could win the whole thing Monday and still have fewer career playoff wins than Scott has little silver medals. Imagine trying to talk trash to a guy and having to stop halfway through to borrow some of his fingers.",
+            "Scott also won in 2010 and 2017. Still, if you’re Roger, you’ve got to love walking into your second championship game and seeing a guy who knows exactly how to get the lid off the champagne without disturbing the fellow drinking it."
+          ]
+        },
+        {
+          "kicker": "Trade desk",
+          "headline": "Roger spots Randy 159.8 points and makes the final anyway",
+          "dek": "Jaylen Warren outscored Jadarian Price by 159.8 points in starts for their new teams after the September swap.",
+          "body": [
+            "Jaylen Warren scored 172.5 points in 11 starts for Randy after the trade. Price gave Roger 12.7 in two. Roger heads into the championship starting Chase Brown and Jonah Coleman at running back.",
+            "Here’s what Roger had to go on back on Sept. 24. Warren had put up 20.0 points in his starts for Smoketown. Price had contributed 12.8 for Randy. A difference of 7.2 points. You can see how a reasonable man might figure he was getting in on the ground floor.",
+            "Roger, the elevator opened on the other side. You’ve been standing in there facing the wall since Week 3.",
+            "Warren averaged 15.7 per start for Randy. Give Randy just one average Warren start and he’s already 3.0 points ahead of everything Roger got out of the deal. Now picture Randy coming back through the line ten more times wearing a different fake mustache. By November he’s down to a caterpillar stuck to his upper lip with a dab of yellow mustard and Roger’s still punching his loyalty card.",
+            "Brown projects for 13.3 tonight and Coleman for 13.0 Sunday night. Either could pass Price’s entire contribution in a single game. If both do it and Smoketown wins the title, Roger gets to spend the offseason explaining that the trade worked out perfectly. Somebody please check on Thatcher before that speech.",
+            "Thatcher likes to complain that Randy gets all the breaks. Buddy, this one came with a return address. You could’ve driven down to Reading Terminal Market and watched Roger twist it into a little knot and hand it across the counter."
+          ]
+        },
+        {
+          "kicker": "New Year’s Eve",
+          "headline": "Roger puts 54.0 projected points on the clock before Scott gets a turn",
+          "dek": "Joe Burrow, Chase Brown and Zay Flowers open Smoketown’s title bid tonight at 8:15 Eastern.",
+          "body": [
+            "Scott’s first starters go Sunday. By midnight Roger could have a lovely big lead to screenshot, crop just below the score and send around with a heartfelt wish for a happy New Year.",
+            "Burrow projects for 25.3 against Baltimore. Brown adds another 13.3 for Cincinnati, and Flowers projects for 15.4 coming the other way. That’s more than 43 percent of Smoketown’s projection riding on one game. The ideal evening for Roger involves two defenses standing around in little paper hats asking each other how long you’re supposed to keep kissing.",
+            "Then comes the really dangerous part for Roger. Friday. An entire day with no starters going on either side and a perfectly good group chat sitting right there. Saturday is also available if anybody missed Friday’s presentation or would like to see the pie chart again.",
+            "By Sunday night the audience participation portion begins. Coleman is scheduled for 8:20 at New England, the last man up for Smoketown. After that Roger gets to sit through Monday night watching Matthew Golden try to collect his projected 15.2 against Houston for Scott.",
+            "Imagine Roger nursing a tiny lead into Monday, watching Golden catch a short pass and frantically trying to unsend a picture he distributed last year. Even better if somebody’s already had it printed on a coffee mug. Make sure the handle’s on the correct side so he can see it while he drinks.",
+            "Save the original, Scott. You’re projected to win 132.1 to 125.1. If that holds up, hit reply Monday night and ask Roger how to get your phone to show the rest of the picture."
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-30",
       "date": "2026-12-30",
       "label": "Wednesday Edition",
